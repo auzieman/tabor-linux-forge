@@ -1,5 +1,14 @@
 # Tabor Linux Forge
 
+## Progress checkpoint — 2026-11-16
+
+See the [current build waves and target status](docs/builds/progress-checkpoint-20261116/README.md)
+and [receipt inventory](docs/builds/progress-checkpoint-20261116/waves.json).
+Physical Xorg/xterm and Enlightenment menus work; native EFL client rendering
+remains unresolved. The dated checkpoint supersedes older status statements below.
+This tag records progress, not a release-ready desktop or complete source export.
+
+
 Build and hardware-validation exports for A1222/Tabor Linux.
 
 The SDK/toolchain and driver changes are authoritative in
