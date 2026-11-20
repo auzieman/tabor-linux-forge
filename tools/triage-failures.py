@@ -6,7 +6,7 @@
 Each failed or dependency-blocked item is matched against known failure signatures
 from its retained sbuild log or dose fallout. Classes:
 
-  configure-cache      autoconf run-test while cross compiling; add a cache value backed by probe evidence
+  configure-cache      build tries to run target code while cross compiling; examine, then answer or disable it
   host-python          python3 resolved for the target; cross-role override (docs/cross-build-roles.md)
   indep-dependency     Build-Depends-Indep needed for the target; covered by the arch/indep split
   waiting-producer     a dependency is built by another source in the plan; reschedule after it lands
@@ -86,7 +86,7 @@ for x in json.loads(fallout.read_text()) if fallout.is_file() else []:
                   'class': 'dependency', 'evidence': deps})
 
 ACTION = {
-    'configure-cache': 'add the probed autoconf cache value for this check and list the source in configure_cache_sources',
+    'configure-cache': 'examine the check; answer it with a known e500v2 value or disable it (cache value, build option or patch), then continue',
     'host-python': 'add a cross-role override so Python build tooling resolves :native',
     'indep-dependency': 'covered by the arch/indep split from recondition-20261120-003 onward',
     'compile-error': 'needs review: read the log excerpt and patch the source or toolchain',
