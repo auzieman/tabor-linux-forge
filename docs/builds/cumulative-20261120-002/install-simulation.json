@@ -1,0 +1,28 @@
+{
+ "x11-apps": {
+  "installable": false,
+  "blockers": [
+   "man-db : Depends: groff-base but it is not installable"
+  ]
+ },
+ "xterm": {
+  "installable": true,
+  "new_packages": 0
+ },
+ "mousepad": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ },
+ "galculator": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ },
+ "terminology": {
+  "installable": true,
+  "new_packages": 0
+ }
+}

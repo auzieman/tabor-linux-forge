@@ -81,16 +81,22 @@ def main():
     seeds = sorted({n for names in rep.get('frozen_arch_all_needed', {}).values() for n in names})
     if seeds:
         cache = f'work/frozen-arch-all-{ident}'
-        out = subprocess.run(SSH + [SERVER, 'python3 ' + ' '.join(map(shlex.quote, [
+        out = subprocess.run(SSH + [SERVER, 'sudo -n python3 ' + ' '.join(map(shlex.quote, [
             f'{project}/scripts/cache-frozen-architecture-all.py', '--base', BASE,
             '--audit', f'{BASE}/{a.native_audit}', '--archive', f'{ARCHIVE}/snapshots/{a.previous}',
             '--output', f'{BASE}/{cache}', '--exact-file-cdn', '--seeds', *seeds]))],
             capture_output=True, text=True)
-        print('Frozen Architecture: all cache:', (out.stdout.strip().splitlines() or ['?'])[-1])
+        print('Frozen Architecture: all cache:', (out.stdout.strip().splitlines() or out.stderr.strip().splitlines() or ['?'])[-1])
         if out.returncode == 0:
             digest = ssh(SERVER, f'sha256sum {BASE}/{cache}/receipt.json').split()[0]
-            sel['manifest']['inputs'].append({'receipt': f'{cache}/receipt.json', 'receipt_sha256': digest,
-                                              'kind': 'frozen-debian-architecture-all', 'component': 'main'})
+            item = {'receipt': f'{cache}/receipt.json', 'receipt_sha256': digest,
+                    'kind': 'frozen-debian-architecture-all', 'component': 'main'}
+            # The cache also brings the seeds' dependencies; ones built from source win.
+            cached = json_out(ssh(SERVER, f'cat {BASE}/{cache}/receipt.json'))['packages']
+            shadowed = sorted({n.split('_')[0] for n in cached} & set(rep['selected_binaries']))
+            if shadowed:
+                item.update(exclude_packages=shadowed, exclusion_reason='binary built from source in this snapshot')
+            sel['manifest']['inputs'].append(item)
         else:
             sys.exit('Architecture: all cache incomplete; not publishing split sources without their data half')
         (record / 'manifest.json').write_text(json.dumps(sel['manifest'], indent=1) + '\n')

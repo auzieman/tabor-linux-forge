@@ -103,7 +103,16 @@ for source, half in sorted(paired.items()):
     inputs.append({'receipt': str(half['receipt'].relative_to(base)), 'receipt_sha256': sha(half['receipt']),
                    'kind': 'debian-build', 'component': 'main'})
 prior = json.loads(previous.read_text())
-frozen = [i for i in prior['inputs'] if i['kind'] == 'frozen-debian-architecture-all']
+frozen = []
+for item in (i for i in prior['inputs'] if i['kind'] == 'frozen-debian-architecture-all'):
+    # A binary now built from source supersedes Debian's frozen copy (tzdata, fonts, ...).
+    held = json.loads((base / item['receipt']).read_text()).get('packages', {})
+    shadowed = sorted({n.split('_')[0] for n in held if n.endswith('.deb')} & set(owner))
+    item = {k: v for k, v in item.items() if k not in ('exclude_packages', 'exclusion_reason')}
+    if shadowed:
+        item.update(exclude_packages=shadowed, exclusion_reason='binary built from source in this snapshot')
+    if len(shadowed) < sum(n.endswith('.deb') for n in held):
+        frozen.append(item)
 prior_sources = {i['receipt'] for i in prior['inputs']}
 
 manifest = {'schema': 1, 'architectures': ['powerpcspe'], 'suite': prior['suite'], 'components': ['main'],
@@ -121,6 +130,7 @@ json.dump({
         'frozen_arch_all_needed': frozen_needed,
         'split_sources_waiting': waiting,
         'cross_source_exclusions': {k: sorted(v) for k, v in sorted(exclusions.items())},
+        'selected_binaries': sorted(owner),
         'rejected_receipts': {k: len(v) for k, v in sorted(rejected.items(), key=lambda kv: -len(kv[1]))},
         'rejected_examples': {k: v[:5] for k, v in rejected.items()},
     },
