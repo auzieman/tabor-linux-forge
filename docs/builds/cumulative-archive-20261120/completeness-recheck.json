@@ -1,0 +1,4405 @@
+{
+ "tally": {
+  "complete": 193,
+  "arch-specific-missing": 105,
+  "arch-all-only-missing": 111,
+  "source not in frozen metadata": 7
+ },
+ "sources": {
+  "aalib": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-aalib/receipt.json",
+   "version": "1.4p5-51.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "abseil": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-abseil/receipt.json",
+   "version": "20240722.0-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "acl": {
+   "receipt": "work/debian-acl-503/receipt.json",
+   "version": "2.3.2-2+b1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "acl-udeb",
+    "libacl1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "acpid": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-acpid/receipt.json",
+   "version": "1:2.0.34-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "adduser": {
+   "receipt": "work/debian-adduser-101/receipt.json",
+   "version": "3.152+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "adwaita-icon-theme": {
+   "receipt": "work/desktop-full-indep-20261116-001-adwaita-icon-theme/receipt.json",
+   "version": "48.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "alsa-lib": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-alsa-lib/receipt.json",
+   "version": "1.2.14-1+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libasound2-udeb"
+   ],
+   "missing_all": [
+    "libasound2-data",
+    "libasound2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "alsa-topology-conf": {
+   "receipt": "work/desktop-full-indep-20261116-001-alsa-topology-conf/receipt.json",
+   "version": "1.2.5.1-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "alsa-ucm-conf": {
+   "receipt": "work/desktop-full-indep-20261116-001-alsa-ucm-conf/receipt.json",
+   "version": "1.2.14-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "apt": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-apt/receipt.json",
+   "version": "3.0.3+spe1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "apt-doc",
+    "apt-transport-https",
+    "libapt-pkg-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "architecture-properties": {
+   "receipt": "work/efl-wrapper-prerequisite-20261116-001-desktop-services-architecture-properties/receipt.json",
+   "version": "0.2.6",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "native-architecture"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "attr": {
+   "receipt": "work/debian-attr-001/receipt.json",
+   "version": "1:2.5.2-3+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "attr-udeb",
+    "libattr1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "audit": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-audit/receipt.json",
+   "version": "1:4.0.2-2+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-audit"
+   ],
+   "missing_all": [
+    "golang-redhat-audit-dev",
+    "libaudit-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "avahi": {
+   "receipt": "work/demo-preflight-complete-20261119-001-desktop-services-avahi/receipt.json",
+   "version": "0.8-16+spe1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "avahi-ui-utils",
+    "gir1.2-avahi-0.6",
+    "libavahi-gobject-dev",
+    "libavahi-ui-gtk3-0",
+    "libavahi-ui-gtk3-dev",
+    "python3-avahi"
+   ],
+   "missing_all": [
+    "avahi-discover"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "base-files": {
+   "receipt": "work/debian-base-files-001/receipt.json",
+   "version": "13.8+deb13u7+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "base-passwd": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-base-passwd/receipt.json",
+   "version": "3.6.7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "bash": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-bash/receipt.json",
+   "version": "5.2.37-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "bash-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "bc": {
+   "receipt": "work/all-pinned-factory-reconciled-20261119-001-desktop-services-bc/receipt.json",
+   "version": "1.07.1-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "binutils": {
+   "receipt": "work/demo-preflight-complete-20261119-004-desktop-services-binutils/receipt.json",
+   "version": "2.44-3+spe1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libgprofng0",
+    "libgprofng0-dbg"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "blt": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-blt/receipt.json",
+   "version": "2.5.3+dfsg-8",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "blt-demo"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "brotli": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-brotli/receipt.json",
+   "version": "1.1.0-2+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-brotli"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "bubblewrap": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-bubblewrap/receipt.json",
+   "version": "0.12.0-1~deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "busybox": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-busybox/receipt.json",
+   "version": "1:1.37.0-6",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "busybox-udeb"
+   ],
+   "missing_all": [
+    "busybox-syslogd",
+    "udhcpc",
+    "udhcpd"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "bzip2": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-bzip2/receipt.json",
+   "version": "1.0.8-6",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "bzip2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "c-ares": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-c-ares/receipt.json",
+   "version": "1.34.5-1+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libc-ares2"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ca-certificates": {
+   "receipt": "work/debian-ca-certificates-102/receipt.json",
+   "version": "20250419+deb13u1+tabor1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "ca-certificates-udeb"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "cairo": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-cairo/receipt.json",
+   "version": "1.18.4-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libcairo2-udeb"
+   ],
+   "missing_all": [
+    "libcairo2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "cdebconf": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-cdebconf/receipt.json",
+   "version": "0.280",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "cdebconf-gtk",
+    "cdebconf-gtk-udeb",
+    "cdebconf-newt-udeb",
+    "cdebconf-text-udeb",
+    "cdebconf-udeb",
+    "libdebconfclient0-udeb"
+   ],
+   "missing_all": [
+    "cdebconf-priority"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cdparanoia": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-cdparanoia/receipt.json",
+   "version": "3.10.2+debian-14",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "check": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-check/receipt.json",
+   "version": "0.15.2-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cjson": {
+   "receipt": "work/port-base-codecs-20261114-001-desktop-services-cjson/receipt.json",
+   "version": "1.7.18-3.1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cmocka": {
+   "receipt": "work/port-netinstall-base-20261113-001-desktop-services-cmocka/receipt.json",
+   "version": "1.1.7-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "cmocka-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "coreutils": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-coreutils/receipt.json",
+   "version": "9.7-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cpio": {
+   "receipt": "work/port-standard-base-gaps-20261114-002-desktop-services-cpio/receipt.json",
+   "version": "2.15+dfsg-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "cppunit": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-cppunit/receipt.json",
+   "version": "1.15.1-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libcppunit-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cpputest": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-cpputest/receipt.json",
+   "version": "4.0-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "cpputest"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cracklib2": {
+   "receipt": "work/port-post-python-20261115-003-desktop-services-cracklib2/receipt.json",
+   "version": "2.9.6-5.2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libcrack2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "cron": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-cron/receipt.json",
+   "version": "3.0pl1-197",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "cron-daemon-common"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "cryptsetup": {
+   "receipt": "work/port-local-storage-base-20261114-002-desktop-services-cryptsetup/receipt.json",
+   "version": "2:2.7.5-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "cryptsetup-udeb",
+    "libcryptsetup12-udeb"
+   ],
+   "missing_all": [
+    "cryptsetup-initramfs"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "cunit": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-cunit/receipt.json",
+   "version": "2.1-3-dfsg-2.7",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libcunit1-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "curl": {
+   "receipt": "work/port-base-init-20261114-005-desktop-services-curl/receipt.json",
+   "version": "8.14.1-2+deb13u7",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libcurl4-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "cyrus-sasl2": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-cyrus-sasl2/receipt.json",
+   "version": "2.1.28+dfsg1-9",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libsasl2-modules-gssapi-heimdal",
+    "libsasl2-modules-gssapi-mit",
+    "libsasl2-modules-ldap",
+    "libsasl2-modules-sql"
+   ],
+   "missing_all": [
+    "cyrus-sasl2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dash": {
+   "receipt": "work/debian-dash-002/receipt.json",
+   "version": "0.5.12-12+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "dav1d": {
+   "receipt": "work/port-base-codecs-20261114-001-desktop-services-dav1d/receipt.json",
+   "version": "1.5.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "db-defaults": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-db-defaults/receipt.json",
+   "version": "5.3.4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "db-util"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "db5.3": {
+   "receipt": "work/port-gcc14-failure-retry-20261113-002-desktop-services-db5.3/receipt.json",
+   "version": "5.3.28+dfsg2-9",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "db5.3-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dbus": {
+   "receipt": "work/port-netinstall-base-20261113-001-desktop-services-dbus/receipt.json",
+   "version": "1.16.2-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "dbus-tests",
+    "dbus-udeb",
+    "libdbus-1-3-udeb"
+   ],
+   "missing_all": [
+    "dbus-1-doc",
+    "dbus-session-bus-common",
+    "dbus-system-bus-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dbus-glib": {
+   "receipt": "work/port-dependency-repair-20261115-001-desktop-services-dbus-glib/receipt.json",
+   "version": "0.114-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libdbus-glib-1-doc"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "ddcutil": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-ddcutil/receipt.json",
+   "version": "2.2.0-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "debconf": {
+   "receipt": "work/debian-debconf-003/receipt.json",
+   "version": "1.5.91+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "debian-archive-keyring": {
+   "receipt": "work/debian-debian-archive-keyring-102/receipt.json",
+   "version": "2025.1+tabor1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "debian-archive-keyring-udeb"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "debianutils": {
+   "receipt": "work/debian-debianutils-003/receipt.json",
+   "version": "5.23.2+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "desktop-base": {
+   "receipt": "work/desktop-full-indep-20261116-001-desktop-base/receipt.json",
+   "version": "13.0.4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "desktop-file-utils": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-desktop-file-utils/receipt.json",
+   "version": "0.28-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dh-golang": {
+   "receipt": "work/sbuild-dh-golang-host-001/receipt.json",
+   "version": "1.63+spe1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "dhcpcd": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-dhcpcd/receipt.json",
+   "version": "1:10.1.0-11+deb13u4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "dhcpcd",
+    "dhcpcd5"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "diffstat": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-diffstat/receipt.json",
+   "version": "1.67-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "diffutils": {
+   "receipt": "work/debian-diffutils-002/receipt.json",
+   "version": "1:3.10-4+tabor1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "diffutils-doc"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "ding-libs": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-ding-libs/receipt.json",
+   "version": "0.6.2-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dosfstools": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-dosfstools/receipt.json",
+   "version": "4.2-1.2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "dosfstools-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "dpkg": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-dpkg/receipt.json",
+   "version": "1.22.22",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "dpkg-dev",
+    "libdpkg-perl"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "dracut": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-dracut/receipt.json",
+   "version": "106-6",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "dracut",
+    "dracut-config-generic",
+    "dracut-config-rescue",
+    "dracut-live",
+    "dracut-network",
+    "dracut-squash",
+    "dracut-test"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "duktape": {
+   "receipt": "work/port-base-init-20261114-012-desktop-services-duktape/receipt.json",
+   "version": "2.7.0-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "e17": {
+   "receipt": "work/e17-spe6-indep-20261116-001/receipt.json",
+   "version": "0.27.1-1+spe6",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "enlightenment",
+    "enlightenment-dev"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "e2fsprogs": {
+   "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+   "version": "1.47.2-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "e2fsprogs-udeb"
+   ],
+   "missing_all": [
+    "e2fsprogs-l10n",
+    "fuseext2"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "efl": {
+   "receipt": "work/efl-spe6-indep-20261116-001/receipt.json",
+   "version": "1.28.1-1+spe6",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libecore-audio1",
+    "libecore-bin",
+    "libecore-con1t64",
+    "libecore-drm2-1",
+    "libecore-evas1",
+    "libecore-fb1",
+    "libecore-file1",
+    "libecore-imf1",
+    "libecore-input1",
+    "libecore-ipc1",
+    "libecore-wl2-1",
+    "libecore-x1",
+    "libecore1",
+    "libector1",
+    "libedje-bin",
+    "libedje1",
+    "libeet-bin",
+    "libeet1",
+    "libeeze-bin",
+    "libeeze1",
+    "libefl-all-dev",
+    "libefreet-bin",
+    "libefreet1a",
+    "libeina-bin",
+    "libeina1t64",
+    "libeio1",
+    "libelementary-bin",
+    "libelementary1",
+    "libelput1",
+    "libembryo-bin",
+    "libembryo1",
+    "libemile1",
+    "libemotion1",
+    "libeolian-bin",
+    "libeolian1",
+    "libethumb-client-bin",
+    "libethumb-client1",
+    "libethumb1",
+    "libevas-loaders",
+    "libevas1",
+    "libevas1-engines-drm",
+    "libevas1-engines-fb",
+    "libevas1-engines-wayland",
+    "libevas1-engines-x"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "elfutils": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-elfutils/receipt.json",
+   "version": "0.192-4",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "debuginfod",
+    "libdebuginfod-dev",
+    "libdebuginfod1t64"
+   ],
+   "missing_all": [
+    "libdebuginfod-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ell": {
+   "receipt": "work/port-prerequisite-reconciliation-20261114-001-desktop-services-ell/receipt.json",
+   "version": "0.77-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "exfatprogs": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-exfatprogs/receipt.json",
+   "version": "1.2.9-1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "expat": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-expat/receipt.json",
+   "version": "2.9.0-1~deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libexpat1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "file": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-file/receipt.json",
+   "version": "1:5.46-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "findutils": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-findutils/receipt.json",
+   "version": "4.10.0-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "flac": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-flac/receipt.json",
+   "version": "1.5.0+ds-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libflac-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "flex": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-flex/receipt.json",
+   "version": "2.6.4-8.2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "flex-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "fltk1.3": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-fltk1.3/receipt.json",
+   "version": "1.3.11-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "fltk1.3-doc",
+    "libfltk1.3-compat-headers"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "fontconfig": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-fontconfig/receipt.json",
+   "version": "2.15.0-2.3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "fontconfig-udeb"
+   ],
+   "missing_all": [
+    "libfontconfig-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "fonts-android": {
+   "receipt": "work/desktop-full-indep-20261116-001-fonts-android/receipt.json",
+   "version": "1:8.1.0r7-1~1.gbp36536b",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "fonts-android-udeb"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "fonts-dejavu": {
+   "receipt": "work/sbuild-indep-20261103-003-fonts-dejavu/receipt.json",
+   "version": "2.37-8",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "fonts-dejavu-mono-udeb",
+    "fonts-dejavu-udeb"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "fonts-quicksand": {
+   "receipt": "work/desktop-full-indep-20261116-001-fonts-quicksand/receipt.json",
+   "version": "0.2016-2.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "fonts-urw-base35": {
+   "receipt": "work/desktop-full-indep-20261116-001-fonts-urw-base35/receipt.json",
+   "version": "20200910-8",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "freeglut": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-freeglut/receipt.json",
+   "version": "3.4.0-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "freetype": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-freetype/receipt.json",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libfreetype6-udeb"
+   ],
+   "missing_all": [
+    "freetype2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "fribidi": {
+   "receipt": "work/e-desktop-chain-20261116-002-fribidi/receipt.json",
+   "version": "1.0.16-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libfribidi0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "fstrm": {
+   "receipt": "work/port-blocker-retry-20261114-001-desktop-services-fstrm/receipt.json",
+   "version": "0.6.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "fuse3": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-fuse3/receipt.json",
+   "version": "3.17.2-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "fuse3-udeb",
+    "libfuse3-4-udeb"
+   ],
+   "missing_all": [
+    "fuse"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "gdbm": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-gdbm/receipt.json",
+   "version": "1.24-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "gdbm-l10n"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gettext": {
+   "receipt": "work/port-blocker-retry-20261114-001-desktop-services-gettext/receipt.json",
+   "version": "0.23.1-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "autopoint",
+    "gettext-doc",
+    "gettext-el"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "giflib": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-giflib/receipt.json",
+   "version": "5.2.2-1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "glib2.0": {
+   "receipt": "work/efl-glib-qualification-20261119-003-desktop-services-glib2.0/receipt.json",
+   "version": "2.84.4-3~deb13u5",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libglib2.0-tests",
+    "libglib2.0-udeb"
+   ],
+   "missing_all": [
+    "libglib2.0-data",
+    "libglib2.0-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "glibc": {
+   "receipt": "work/glibc-return-address-20261114-002/receipt.json",
+   "version": "2.41-12+deb13u4",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libc-devtools",
+    "locales-all"
+   ],
+   "missing_all": [
+    "glibc-doc",
+    "glibc-source",
+    "libc-l10n",
+    "locales"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "gmp": {
+   "receipt": "work/debian-gmp-301/receipt.json",
+   "version": "2:6.3.0+dfsg-3+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "gnupg2": {
+   "receipt": "work/port-base-init-20261114-010-desktop-services-gnupg2/receipt.json",
+   "version": "2.4.7-21+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "dirmngr",
+    "gnupg-utils",
+    "gpg",
+    "gpg-agent",
+    "gpg-wks-client",
+    "gpg-wks-server",
+    "gpgconf",
+    "gpgsm",
+    "gpgv-static",
+    "gpgv-udeb",
+    "scdaemon",
+    "tpm2daemon"
+   ],
+   "missing_all": [
+    "gnupg",
+    "gnupg-agent",
+    "gnupg-l10n",
+    "gnupg2",
+    "gpgv-win32"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gnutls28": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-gnutls28/receipt.json",
+   "version": "3.8.9-3+deb13u4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "gnutls-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gobject-introspection": {
+   "receipt": "work/apps-factory-20261119-001-desktop-services-gobject-introspection/receipt.json",
+   "version": "1.84.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libgirepository1.0-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "googletest": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-googletest/receipt.json",
+   "version": "1.16.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "googletest"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gpm": {
+   "receipt": "work/debian-gpm-507/receipt.json",
+   "version": "1.20.7-11+b2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "graphite2": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-graphite2/receipt.json",
+   "version": "1.3.14-2+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libgraphite2-doc",
+    "python3-graphite2"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "grep": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-grep/receipt.json",
+   "version": "3.11-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gsettings-desktop-schemas": {
+   "receipt": "work/factory-native-gir-retry-20261119-001-desktop-services-gsettings-desktop-schemas/receipt.json",
+   "version": "48.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "gsettings-desktop-schemas"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "gzip": {
+   "receipt": "work/debian-gzip-004/receipt.json",
+   "version": "1.13-1+deb13u1+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "hicolor-icon-theme": {
+   "receipt": "work/desktop-full-indep-20261116-001-hicolor-icon-theme/receipt.json",
+   "version": "0.18-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "highway": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-highway/receipt.json",
+   "version": "1.2.0-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "highway-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "hostname": {
+   "receipt": "work/port-standard-base-gaps-20261114-002-desktop-services-hostname/receipt.json",
+   "version": "3.25",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "http-parser": {
+   "receipt": "work/chromium-toolchain-producers-20261119-001-desktop-services-http-parser/receipt.json",
+   "version": "2.9.4-6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "i2c-tools": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-i2c-tools/receipt.json",
+   "version": "4.4-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "icu": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-icu/receipt.json",
+   "version": "76.1-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "icu-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ifupdown": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ifupdown/receipt.json",
+   "version": "0.8.44+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ijs": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-ijs/receipt.json",
+   "version": "0.35-15.2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libijs-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "init-system-helpers": {
+   "receipt": "work/debian-init-system-helpers-005/receipt.json",
+   "version": "1.69~deb13u1+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "init"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "initramfs-tools": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-initramfs-tools/receipt.json",
+   "version": "0.148.4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "initramfs-tools",
+    "initramfs-tools-core"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "iproute2": {
+   "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-iproute2/receipt.json",
+   "version": "6.15.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "iptables": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-iptables/receipt.json",
+   "version": "1.8.11-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "iputils": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-iputils/receipt.json",
+   "version": "3:20240905-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "isc-dhcp": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-isc-dhcp/receipt.json",
+   "version": "4.4.3-P1-8",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "isc-dhcp-client-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "isl": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-isl/receipt.json",
+   "version": "0.27-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "iso-codes": {
+   "receipt": "work/desktop-full-indep-20261116-001-iso-codes/receipt.json",
+   "version": "4.18.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "jansson": {
+   "receipt": "work/port-base-init-20261114-004-binary-rebuilds-jansson/receipt.json",
+   "version": "2.14-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libjansson-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "javatools": {
+   "receipt": "work/desktop-full-indep-20261116-001-javatools/receipt.json",
+   "version": "0.80",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "jbig2dec": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-jbig2dec/receipt.json",
+   "version": "0.20-1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "jbigkit": {
+   "receipt": "work/all-pinned-factory-reconciled-20261119-001-desktop-services-jbigkit/receipt.json",
+   "version": "2.1-6.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "jemalloc": {
+   "receipt": "work/port-base-init-20261114-003-desktop-services-jemalloc/receipt.json",
+   "version": "5.3.0-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "json-c": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-json-c/receipt.json",
+   "version": "0.18+ds-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libjson-c5-udeb"
+   ],
+   "missing_all": [
+    "libjson-c-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "json-glib": {
+   "receipt": "work/factory-gir-e500-retry-20261119-001-desktop-services-json-glib/receipt.json",
+   "version": "1.10.6+ds-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libjson-glib-1.0-common",
+    "libjson-glib-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "keyutils": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-keyutils/receipt.json",
+   "version": "1.6.3-6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "klibc": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-klibc/receipt.json",
+   "version": "2.0.14-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "kmod": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-kmod/receipt.json",
+   "version": "34.2-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "kmod-udeb",
+    "libkmod2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "krb5": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-krb5/receipt.json",
+   "version": "1.21.3-5+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "krb5-doc",
+    "krb5-locales"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "kronosnet": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-kronosnet/receipt.json",
+   "version": "1.31-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libknet-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "less": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-less/receipt.json",
+   "version": "668-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libaio": {
+   "receipt": "work/port-gcc14-workstation-blockers-20261113-003-desktop-services-libaio/receipt.json",
+   "version": "0.3.113-8",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libaio1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libarchive": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libarchive/receipt.json",
+   "version": "3.7.4-4+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libassuan": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libassuan/receipt.json",
+   "version": "3.0.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libassuan-mingw-w64-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libasyncns": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libasyncns/receipt.json",
+   "version": "0.8-6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libatasmart": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libatasmart/receipt.json",
+   "version": "0.19-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libavc1394": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libavc1394/receipt.json",
+   "version": "0.5.4-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libbpf": {
+   "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-libbpf/receipt.json",
+   "version": "1.5.0-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libbsd": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libbsd/receipt.json",
+   "version": "0.12.2-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libbsd0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libbytesize": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libbytesize/receipt.json",
+   "version": "2.11-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libbytesize-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libcap-ng": {
+   "receipt": "work/debian-libcap-ng-002/receipt.json",
+   "version": "0.8.5-4+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-cap-ng"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libcap2": {
+   "receipt": "work/gcc14-header-libcap2-20261113-001/receipt.json",
+   "version": "1:2.75-10+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libcap2-udeb"
+   ],
+   "missing_all": [
+    "golang-kernel-pub-linux-libs-security-libcap-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libcbor": {
+   "receipt": "work/port-netinstall-base-20261113-002-desktop-services-libcbor/receipt.json",
+   "version": "0.10.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libcbor-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libconfig": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libconfig/receipt.json",
+   "version": "1.7.3-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libconfig-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libconfuse": {
+   "receipt": "work/port-base-init-20261114-012-desktop-services-libconfuse/receipt.json",
+   "version": "3.3-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libconfuse-common",
+    "libconfuse-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libdaemon": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libdaemon/receipt.json",
+   "version": "0.14-7.1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libdaemon-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libdatrie": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libdatrie/receipt.json",
+   "version": "0.2.13-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libdatrie1-udeb"
+   ],
+   "missing_all": [
+    "libdatrie-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libdebian-installer": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libdebian-installer/receipt.json",
+   "version": "0.125",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libdebian-installer-extra4-udeb",
+    "libdebian-installer4-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libdeflate": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libdeflate/receipt.json",
+   "version": "1.23-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libdrm": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libdrm/receipt.json",
+   "version": "2.4.124-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libdrm2-udeb"
+   ],
+   "missing_all": [
+    "libdrm-common"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libdv": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libdv/receipt.json",
+   "version": "1.0.0-17.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libebur128": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libebur128/receipt.json",
+   "version": "1.2.6-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libedit": {
+   "receipt": "work/port-gcc14-workstation-blockers-20261113-003-desktop-services-libedit/receipt.json",
+   "version": "3.1-20250104-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libepoxy": {
+   "receipt": "work/desktop-repair-20261115-001-desktop-services-libepoxy/receipt.json",
+   "version": "1.5.10-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libepoxy0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libev": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libev/receipt.json",
+   "version": "1:4.33-2.1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libev-libevent-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libevdev": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libevdev/receipt.json",
+   "version": "1.13.4+dfsg-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libevdev2-udeb"
+   ],
+   "missing_all": [
+    "libevdev-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libevent": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libevent/receipt.json",
+   "version": "2.1.13-stable-1~deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libexif": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-libexif/receipt.json",
+   "version": "0.6.25-1+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libexif-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libffi": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libffi/receipt.json",
+   "version": "3.4.8-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libffi8-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libfido2": {
+   "receipt": "work/port-netinstall-base-20261113-002-desktop-services-libfido2/receipt.json",
+   "version": "1.15.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libfido2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libfontenc": {
+   "receipt": "work/debian-libfontenc-507/receipt.json",
+   "version": "1:1.1.8-1+b2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libfontenc1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libgcrypt20": {
+   "receipt": "work/gcrypt-lock-consumer-20261115-001-desktop-services-libgcrypt20/receipt.json",
+   "version": "1.11.0-7+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libgcrypt20-udeb"
+   ],
+   "missing_all": [
+    "libgcrypt-mingw-w64-dev",
+    "libgcrypt20-doc"
+   ],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libgit2": {
+   "receipt": "work/chromium-factory-recheck-20261119-001-desktop-services-libgit2/receipt.json",
+   "version": "1.9.0+ds-2+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libgit2-fixtures"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libglu": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libglu/receipt.json",
+   "version": "9.0.2-1.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libglvnd": {
+   "receipt": "work/xorg-glvnd-20261115-001-desktop-services-libglvnd/receipt.json",
+   "version": "1.7.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libgpg-error": {
+   "receipt": "work/gpg-error-lock-20261115-004-desktop-services-libgpg-error/receipt.json",
+   "version": "1.51-4",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libgpg-error0-udeb"
+   ],
+   "missing_all": [
+    "libgpg-error-l10n",
+    "libgpg-error-mingw-w64-dev"
+   ],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libgudev": {
+   "receipt": "work/factory-gir-e500-retry-20261119-001-desktop-services-libgudev/receipt.json",
+   "version": "238-6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libiberty": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libiberty/receipt.json",
+   "version": "20250315-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libice": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libice/receipt.json",
+   "version": "2:1.1.1-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libice-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libidn": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libidn/receipt.json",
+   "version": "1.43-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libidn2": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libidn2/receipt.json",
+   "version": "2.3.8-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libidn2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libiec61883": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libiec61883/receipt.json",
+   "version": "1.2.0-7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libjpeg-turbo": {
+   "receipt": "work/debian-libjpeg-turbo-507/receipt.json",
+   "version": "1:2.1.5-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libturbojpeg-java"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libjsoncpp": {
+   "receipt": "work/chromium-toolchain-producers-20261119-001-desktop-services-libjsoncpp/receipt.json",
+   "version": "1.9.6-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libjsoncpp-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libksba": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libksba/receipt.json",
+   "version": "1.6.7-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libksba-mingw-w64-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "liblocale-gettext-perl": {
+   "receipt": "work/x-smoke-locale-gettext-20261115-001/receipt.json",
+   "version": "1.07-7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libmaxminddb": {
+   "receipt": "work/port-prerequisite-reconciliation-20261114-001-desktop-services-libmaxminddb/receipt.json",
+   "version": "1.12.2-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libmd": {
+   "receipt": "work/debian-libmd-006/receipt.json",
+   "version": "1.1.0-2+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libmd0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libmicrohttpd": {
+   "receipt": "work/port-base-init-20261114-007-desktop-services-libmicrohttpd/receipt.json",
+   "version": "1.0.1-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libmnl": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libmnl/receipt.json",
+   "version": "1.0.5-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libmnl-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libmysofa": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libmysofa/receipt.json",
+   "version": "1.3.3+dfsg-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libndp": {
+   "receipt": "work/port-dependency-repair-20261115-001-desktop-services-libndp/receipt.json",
+   "version": "1.9-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libnetfilter-conntrack": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libnetfilter-conntrack/receipt.json",
+   "version": "1.1.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libnetfilter-conntrack-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libnfnetlink": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libnfnetlink/receipt.json",
+   "version": "1.0.2-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libnftnl": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libnftnl/receipt.json",
+   "version": "1.2.9-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libnftnl-dev-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libnl3": {
+   "receipt": "work/port-storage-closure-20261114-001-desktop-services-libnl3/receipt.json",
+   "version": "3.7.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libnl-3-200-udeb",
+    "libnl-genl-3-200-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libnsl": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libnsl/receipt.json",
+   "version": "1.3.0-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libogg": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libogg/receipt.json",
+   "version": "1.3.5-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libonig": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libonig/receipt.json",
+   "version": "6.9.9-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libpaper": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libpaper/receipt.json",
+   "version": "2.2.5-0.3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libpciaccess": {
+   "receipt": "work/debian-libpciaccess-507/receipt.json",
+   "version": "0.17-3+b3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpciaccess0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libpfm4": {
+   "receipt": "work/chromium-toolchain-producers-20261119-001-desktop-services-libpfm4/receipt.json",
+   "version": "4.13.0+git99-gc5587f9-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libpipeline": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libpipeline/receipt.json",
+   "version": "1.5.8-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libpng1.6": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libpng1.6/receipt.json",
+   "version": "1.6.48-1+deb13u6",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpng16-16-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libpsl": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libpsl/receipt.json",
+   "version": "0.21.2-1.1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "psl-make-dafsa"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libpthread-stubs": {
+   "receipt": "work/debian-libpthread-stubs-202/receipt.json",
+   "version": "0.5-1+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libpwquality": {
+   "receipt": "work/port-post-python-20261115-003-desktop-services-libpwquality/receipt.json",
+   "version": "1.4.5-5",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libpwquality-common"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libqb": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-libqb/receipt.json",
+   "version": "2.0.8-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libraw1394": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libraw1394/receipt.json",
+   "version": "2.1.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libraw1394-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libseccomp": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-libseccomp/receipt.json",
+   "version": "2.6.0-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libselinux": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libselinux/receipt.json",
+   "version": "3.8.1-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libselinux1-udeb",
+    "python3-selinux",
+    "ruby-selinux"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libsemanage": {
+   "receipt": "work/port-base-init-20261114-008-desktop-services-libsemanage/receipt.json",
+   "version": "3.8.1-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-semanage",
+    "ruby-semanage"
+   ],
+   "missing_all": [
+    "libsemanage-common",
+    "semanage-utils"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libsepol": {
+   "receipt": "work/debian-libsepol-001/receipt.json",
+   "version": "3.8.1-1+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libsigc++-2.0": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libsigc++-2.0/receipt.json",
+   "version": "2.12.1-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libsigc++-2.0-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libsm": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libsm/receipt.json",
+   "version": "2:1.2.6-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libsm-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libsoxr": {
+   "receipt": "work/port-dependency-repair-20261115-001-desktop-services-libsoxr/receipt.json",
+   "version": "0.1.3-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libssh": {
+   "receipt": "work/port-gcc14-workstation-blockers-20261113-004-desktop-services-libssh/receipt.json",
+   "version": "0.11.5-0+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libssh-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libssh2": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libssh2/receipt.json",
+   "version": "1.11.1-1+deb13u2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libstatgrab": {
+   "receipt": "work/port-storage-closure-20261114-001-desktop-services-libstatgrab/receipt.json",
+   "version": "0.92.1-1.2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libtasn1-6": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libtasn1-6/receipt.json",
+   "version": "4.20.0-2+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libtasn1-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libtext-charwidth-perl": {
+   "receipt": "work/port-standard-base-gaps-20261114-002-desktop-services-libtext-charwidth-perl/receipt.json",
+   "version": "0.04-11",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libtext-iconv-perl": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libtext-iconv-perl/receipt.json",
+   "version": "1.7-8",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libtextwrap": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libtextwrap/receipt.json",
+   "version": "0.1-17",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libtextwrap1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libtirpc": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libtirpc/receipt.json",
+   "version": "1.3.6+ds-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libtirpc3-udeb"
+   ],
+   "missing_all": [
+    "libtirpc-common"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libtool": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libtool/receipt.json",
+   "version": "2.5.4-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libtool",
+    "libtool-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libtpms": {
+   "receipt": "work/port-base-init-20261114-012-desktop-services-libtpms/receipt.json",
+   "version": "0.9.2-3.2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libunibreak": {
+   "receipt": "work/port-dependency-repair-20261115-001-desktop-services-libunibreak/receipt.json",
+   "version": "6.1-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libunibreak-doc"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libunistring": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libunistring/receipt.json",
+   "version": "1.3-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "liburcu": {
+   "receipt": "work/port-prerequisite-reconciliation-20261114-001-desktop-services-liburcu/receipt.json",
+   "version": "0.15.2-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "liburcu8-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libusb-1.0": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libusb-1.0/receipt.json",
+   "version": "2:1.0.28-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libusb-1.0-0-udeb"
+   ],
+   "missing_all": [
+    "libusb-1.0-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libutempter": {
+   "receipt": "work/x-smoke-libutempter-20261115-001/receipt.json",
+   "version": "1.2.1-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libuv1": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libuv1/receipt.json",
+   "version": "1.50.0-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libuv1-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libva": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-libva/receipt.json",
+   "version": "2.22.0-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libvdpau": {
+   "receipt": "work/desktop-next-providers-20261115-001-desktop-services-libvdpau/receipt.json",
+   "version": "1.5-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libvdpau-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libverto": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libverto/receipt.json",
+   "version": "0.3.1-1.2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libvncserver": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-libvncserver/receipt.json",
+   "version": "0.9.15+dfsg-1+deb13u2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libvorbis": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libvorbis/receipt.json",
+   "version": "1.3.7-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libvpx": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libvpx/receipt.json",
+   "version": "1.15.0-2.1+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libvpx-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libwacom": {
+   "receipt": "work/all-pinned-factory-reconciled-20261119-001-desktop-services-libwacom/receipt.json",
+   "version": "2.14.0-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libwacom-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libx11": {
+   "receipt": "work/port-libx11-cache-retry-20261113-001-desktop-services-libx11/receipt.json",
+   "version": "2:1.8.12-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libx11-6-udeb"
+   ],
+   "missing_all": [
+    "libx11-data",
+    "libx11-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxau": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxau/receipt.json",
+   "version": "1:1.0.11-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxau6-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxaw": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxaw/receipt.json",
+   "version": "2:1.0.16-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libxaw-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxcb": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxcb/receipt.json",
+   "version": "1.17.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxcb1-udeb"
+   ],
+   "missing_all": [
+    "libxcb-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxcomposite": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxcomposite/receipt.json",
+   "version": "1:0.4.6-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxcrypt": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxcrypt/receipt.json",
+   "version": "1:4.4.38-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libcrypt1-udeb"
+   ],
+   "missing_all": [
+    "libxcrypt-source"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxcursor": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxcursor/receipt.json",
+   "version": "1:1.2.3-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxcursor1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxcvt": {
+   "receipt": "work/debian-libxcvt-202/receipt.json",
+   "version": "0.1.3-1+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxcvt0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "libxdamage": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxdamage/receipt.json",
+   "version": "1:1.1.6-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxdmcp": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxdmcp/receipt.json",
+   "version": "1:1.1.5-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxdmcp6-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxext": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxext/receipt.json",
+   "version": "2:1.3.4-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxext6-udeb"
+   ],
+   "missing_all": [
+    "libxext-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxfixes": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxfixes/receipt.json",
+   "version": "1:6.0.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxfixes3-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxfont": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxfont/receipt.json",
+   "version": "1:2.0.6-1+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxfont2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxi": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxi/receipt.json",
+   "version": "2:1.8.2-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxi6-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxinerama": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxinerama/receipt.json",
+   "version": "2:1.1.4-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxinerama1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxkbcommon": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxkbcommon/receipt.json",
+   "version": "1.7.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxkbcommon0-udeb"
+   ],
+   "missing_all": [
+    "libxkbcommon-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxkbfile": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxkbfile/receipt.json",
+   "version": "1:1.1.0-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxkbfile1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxklavier": {
+   "receipt": "work/all-pinned-factory-reconciled-20261119-001-desktop-services-libxklavier/receipt.json",
+   "version": "5.4-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxml2": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxml2/receipt.json",
+   "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-libxml2"
+   ],
+   "missing_all": [
+    "libxml2-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxmlb": {
+   "receipt": "work/factory-gir-e500-retry-20261119-001-desktop-services-libxmlb/receipt.json",
+   "version": "0.3.22-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxmu": {
+   "receipt": "work/desktop-user-apps-20261115-002-binary-rebuilds-libxmu/receipt.json",
+   "version": "2:1.1.3-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libxmu-headers"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxpm": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxpm/receipt.json",
+   "version": "1:3.5.17-1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxrandr": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxrandr/receipt.json",
+   "version": "2:1.5.4-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxrandr2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxrender": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxrender/receipt.json",
+   "version": "1:0.9.12-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxrender1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxres": {
+   "receipt": "work/desktop-repair-20261115-001-desktop-services-libxres/receipt.json",
+   "version": "2:1.2.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxshmfence": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxshmfence/receipt.json",
+   "version": "1.3.3-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxshmfence1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxss": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libxss/receipt.json",
+   "version": "1:1.2.3-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxt": {
+   "receipt": "work/gcc14-header-libxt-20261113-002/receipt.json",
+   "version": "1:1.2.1-1.2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libxt-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxtst": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxtst/receipt.json",
+   "version": "2:1.2.5-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxtst6-udeb"
+   ],
+   "missing_all": [
+    "libxtst-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "libxv": {
+   "receipt": "work/desktop-followthrough-20261115-002-desktop-services-libxv/receipt.json",
+   "version": "2:1.0.11-1.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libxxf86dga": {
+   "receipt": "work/libxxf86dga-repair-20261115-002-build/receipt.json",
+   "version": "2:1.1.5-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "libxxf86vm": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libxxf86vm/receipt.json",
+   "version": "1:1.1.4-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libyaml": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-libyaml/receipt.json",
+   "version": "0.2.5-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libyaml-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libyuv": {
+   "receipt": "work/port-base-codecs-20261114-001-desktop-services-libyuv/receipt.json",
+   "version": "0.0.1904.20250204-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "libzstd": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libzstd/receipt.json",
+   "version": "1.5.7+dfsg-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libzstd1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "linux": {
+   "receipt": "work/sbuild-linux-uapi-009/receipt.json",
+   "version": "6.12.115-2+spe1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "bpftool",
+    "libcpupower-dev",
+    "libcpupower1",
+    "linux-config-6.12",
+    "linux-cpupower",
+    "linux-kbuild-6.12.8",
+    "usbip"
+   ],
+   "missing_all": [
+    "linux-doc",
+    "linux-doc-6.12",
+    "linux-headers-6.12.8-common",
+    "linux-headers-6.12.8-common-rt",
+    "linux-source",
+    "linux-source-6.12",
+    "linux-support-6.12.8"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "linux-atm": {
+   "receipt": "work/port-base-runtime-20261114-001-desktop-services-linux-atm/receipt.json",
+   "version": "1:2.5.1-7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "linux-base": {
+   "receipt": "work/desktop-full-indep-20261116-001-linux-base/receipt.json",
+   "version": "4.12.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "lksctp-tools": {
+   "receipt": "work/port-storage-closure-20261114-001-desktop-services-lksctp-tools/receipt.json",
+   "version": "1.0.21+dfsg-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lm-sensors": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-lm-sensors/receipt.json",
+   "version": "1:3.6.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "fancontrol",
+    "libsensors-config"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lmdb": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-lmdb/receipt.json",
+   "version": "0.9.31-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "lmdb-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "logrotate": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-logrotate/receipt.json",
+   "version": "3.22.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "lsb": {
+   "receipt": "work/desktop-full-indep-20261116-001-lsb/receipt.json",
+   "version": "11.6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "lsof": {
+   "receipt": "work/port-blocker-retry-20261114-001-desktop-services-lsof/receipt.json",
+   "version": "4.99.4+dfsg-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "lua5.1": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-lua5.1/receipt.json",
+   "version": "5.1.5-11",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "lua5.1-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lua5.4": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-lua5.4/receipt.json",
+   "version": "5.4.7-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "luit": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-luit/receipt.json",
+   "version": "2.0.20240910-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lvm2": {
+   "receipt": "work/port-local-storage-base-20261114-002-desktop-services-lvm2/receipt.json",
+   "version": "2.03.31-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "dmsetup-udeb",
+    "libdevmapper1.02.1-udeb",
+    "lvm2-lockd",
+    "lvm2-udeb"
+   ],
+   "missing_all": [
+    "lvm2-dbusd"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lz4": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-lz4/receipt.json",
+   "version": "1.10.0-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "lzo2": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-lzo2/receipt.json",
+   "version": "2.10-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "liblzo2-2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "mako": {
+   "receipt": "work/desktop-full-indep-20261116-001-mako/receipt.json",
+   "version": "1.3.9-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "man-db": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-man-db/receipt.json",
+   "version": "2.13.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "mawk": {
+   "receipt": "work/debian-mawk-002/receipt.json",
+   "version": "1.3.4.20250131-1+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "mbedtls": {
+   "receipt": "work/chromium-factory-recheck-20261119-001-desktop-services-mbedtls/receipt.json",
+   "version": "3.6.6-0.1~deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libmbedtls-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "media-types": {
+   "receipt": "work/debian-media-types-101/receipt.json",
+   "version": "13.0.0+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "mesa": {
+   "receipt": "work/mesa-radeonsi-noslp-20261119-001-desktop-services-mesa/receipt.json",
+   "version": "25.0.7-2+deb13u1+spe4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "mpclib3": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-mpclib3/receipt.json",
+   "version": "1.3.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "mpfr4": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-mpfr4/receipt.json",
+   "version": "4.2.2-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libmpfr-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "mtdev": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-mtdev/receipt.json",
+   "version": "1.1.7-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libmtdev1-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "mysql-defaults": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-mysql-defaults/receipt.json",
+   "version": "1.1.1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "default-mysql-client",
+    "default-mysql-client-core",
+    "default-mysql-server",
+    "default-mysql-server-core",
+    "mysql-common"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "nano": {
+   "receipt": "work/port-netinstall-base-20261113-002-desktop-services-nano/receipt.json",
+   "version": "8.4-1+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "nano-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "nas": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-nas/receipt.json",
+   "version": "1.9.4-9",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "nas-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ncurses": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ncurses/receipt.json",
+   "version": "6.5+20250216-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libncursesw6-udeb",
+    "libtinfo6-udeb"
+   ],
+   "missing_all": [
+    "ncurses-base",
+    "ncurses-doc",
+    "ncurses-term"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "netcat": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-netcat/receipt.json",
+   "version": "1.10-50",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "netcat-openbsd": {
+   "receipt": "work/port-blocker-retry-20261114-001-desktop-services-netcat-openbsd/receipt.json",
+   "version": "1.229-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "nettle": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-nettle/receipt.json",
+   "version": "3.10.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "newt": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-newt/receipt.json",
+   "version": "0.52.25-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libnewt0.52-udeb",
+    "python3-newt"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "nftables": {
+   "receipt": "work/port-post-python-20261115-003-desktop-services-nftables/receipt.json",
+   "version": "1.1.3-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "nghttp2": {
+   "receipt": "work/port-base-init-20261114-005-desktop-services-nghttp2/receipt.json",
+   "version": "1.64.0-1.1+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libnghttp2-doc",
+    "nghttp2"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "nghttp3": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-nghttp3/receipt.json",
+   "version": "1.8.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ngtcp2": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ngtcp2/receipt.json",
+   "version": "1.11.0-1+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "npth": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-npth/receipt.json",
+   "version": "1.8-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libnpth-mingw-w64-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "nspr": {
+   "receipt": "work/port-storage-closure-20261114-001-desktop-services-nspr/receipt.json",
+   "version": "2:4.36-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "nss": {
+   "receipt": "work/port-storage-closure-20261114-001-desktop-services-nss/receipt.json",
+   "version": "2:3.110-1+deb13u5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ntfs-3g": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-ntfs-3g/receipt.json",
+   "version": "1:2022.10.3-5+deb13u3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "ntfs-3g-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "opencore-amr": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-opencore-amr/receipt.json",
+   "version": "0.1.6-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "openfec": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-openfec/receipt.json",
+   "version": "1.4.2.11+dfsg-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "openldap": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-openldap/receipt.json",
+   "version": "2.6.10+dfsg-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "slapd",
+    "slapd-contrib",
+    "slapi-dev"
+   ],
+   "missing_all": [
+    "libldap-common",
+    "libldap2-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "openssh": {
+   "receipt": "work/port-base-blockers-20261114-001-desktop-services-openssh/receipt.json",
+   "version": "1:10.0p1-7+deb13u4",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "openssh-client-udeb",
+    "openssh-server-udeb",
+    "ssh-askpass-gnome"
+   ],
+   "missing_all": [
+    "openssh-client-gssapi",
+    "openssh-server-gssapi",
+    "ssh"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "openssl": {
+   "receipt": "work/port-gcc14-zero-regs-consumers-20261113-004-desktop-services-openssl/receipt.json",
+   "version": "3.5.7-1~deb13u3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libcrypto3-udeb",
+    "libssl3-udeb"
+   ],
+   "missing_all": [
+    "libssl-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "opus": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-opus/receipt.json",
+   "version": "1.5.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libopus-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "orc": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-orc/receipt.json",
+   "version": "1:0.4.41-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "liborc-0.4-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "os-prober": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-os-prober/receipt.json",
+   "version": "1.83",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "os-prober-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "p11-kit": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-p11-kit/receipt.json",
+   "version": "0.25.5-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "p11-kit-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "pam": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-pam/receipt.json",
+   "version": "1.7.0-5",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libpam-doc",
+    "libpam-runtime"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "parted": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-parted/receipt.json",
+   "version": "3.6-5",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libparted-fs-resize0-udeb",
+    "libparted2-udeb",
+    "parted-udeb"
+   ],
+   "missing_all": [
+    "libparted-i18n",
+    "parted-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "pci.ids": {
+   "receipt": "work/desktop-full-indep-20261116-001-pci.ids/receipt.json",
+   "version": "0.0~2025.06.09-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "pciutils": {
+   "receipt": "work/apps-factory-pciutils-20261119-001-desktop-services-pciutils/receipt.json",
+   "version": "1:3.13.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpci3-udeb",
+    "pciutils-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "pcre2": {
+   "receipt": "work/debian-pcre2-001/receipt.json",
+   "version": "10.46-1~deb13u3+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpcre2-8-0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "perl": {
+   "receipt": "work/port-perl-base-20261114-002-desktop-services-perl/receipt.json",
+   "version": "5.40.1-6+deb13u1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "perl-doc",
+    "perl-modules-5.40"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "pixman": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-pixman/receipt.json",
+   "version": "0.44.0-3",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpixman-1-0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "pkgconf": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-pkgconf/receipt.json",
+   "version": "1.8.1-4",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "policykit-1": {
+   "receipt": "work/all-pinned-dev-factory-20261119-002-desktop-services-policykit-1/receipt.json",
+   "version": "126-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "policykit-1-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "poppler-data": {
+   "receipt": "work/desktop-full-indep-20261116-001-poppler-data/receipt.json",
+   "version": "0.4.12-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "popt": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-popt/receipt.json",
+   "version": "1.19+dfsg-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libpopt0-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "procps": {
+   "receipt": "work/port-standard-base-gaps-20261114-002-desktop-services-procps/receipt.json",
+   "version": "2:4.0.4-9",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "psmisc": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-psmisc/receipt.json",
+   "version": "23.7-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "python3-defaults": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-python3-defaults/receipt.json",
+   "version": "3.13.5-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "idle",
+    "python3-doc",
+    "python3-examples"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "python3-stdlib-extensions": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-python3-stdlib-extensions/receipt.json",
+   "version": "3.13.5-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "readline": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-readline/receipt.json",
+   "version": "8.2-6",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libreadline8-udeb",
+    "rlfe"
+   ],
+   "missing_all": [
+    "readline-common",
+    "readline-common-udeb",
+    "readline-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "rtkit": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-rtkit/receipt.json",
+   "version": "0.13-5.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "rtmpdump": {
+   "receipt": "work/port-base-init-20261114-003-desktop-services-rtmpdump/receipt.json",
+   "version": "2.4+20151223.gitfa8646d.1-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "ruby-defaults": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ruby-defaults/receipt.json",
+   "version": "1:3.3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "ri",
+    "ruby-full"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sanlock": {
+   "receipt": "work/port-storage-init-20261114-001-desktop-services-sanlock/receipt.json",
+   "version": "3.9.5-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-sanlock"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sbc": {
+   "receipt": "work/port-dependency-repair-20261115-001-desktop-services-sbc/receipt.json",
+   "version": "2.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "sed": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-sed/receipt.json",
+   "version": "4.9-2+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "serd": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-serd/receipt.json",
+   "version": "0.32.4-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libserd-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sgml-base": {
+   "receipt": "work/desktop-full-indep-20261116-001-sgml-base/receipt.json",
+   "version": "1.31+nmu1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "shadow": {
+   "receipt": "work/port-base-init-20261114-008-desktop-services-shadow/receipt.json",
+   "version": "1:4.17.4-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "login.defs"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "shared-mime-info": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-shared-mime-info/receipt.json",
+   "version": "2.4-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "slang2": {
+   "receipt": "work/gcc14-header-slang2-20261113-001/receipt.json",
+   "version": "2.3.3-5",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libslang2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "sndio": {
+   "receipt": "work/port-post-python-20261115-003-desktop-services-sndio/receipt.json",
+   "version": "1.10.0-0.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "snowball": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-snowball/receipt.json",
+   "version": "2.2.0-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "python3-snowballstemmer"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sord": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-sord/receipt.json",
+   "version": "0.16.18-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libsord-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "speex": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-speex/receipt.json",
+   "version": "1.2.1-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "speex-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "speexdsp": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-speexdsp/receipt.json",
+   "version": "1.2.1-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sphinx": {
+   "receipt": "work/sbuild-indep-20261103-003-sphinx/receipt.json",
+   "version": "8.1.3-5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "sqlite3": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-sqlite3/receipt.json",
+   "version": "3.46.1-7+deb13u2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "sqlite3-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "subunit": {
+   "receipt": "work/port-gir-progress-20261115-005-desktop-services-subunit/receipt.json",
+   "version": "1.4.2-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libsubunit-perl",
+    "python3-subunit",
+    "subunit"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "sudo": {
+   "receipt": "work/apps-factory-sudo-20261119-001-desktop-services-sudo/receipt.json",
+   "version": "1.9.16p2-3+deb13u2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libnss-sudo"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "sysvinit": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-sysvinit/receipt.json",
+   "version": "3.14-4",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "initscripts",
+    "sysv-rc"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "taglib": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-taglib/receipt.json",
+   "version": "2.0.2-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libtag-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "tar": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-tar/receipt.json",
+   "version": "1.35+dfsg-3.1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "tar-scripts"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "tcl8.6": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-tcl8.6/receipt.json",
+   "version": "8.6.16+dfsg-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "tcl8.6-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "tcltk-defaults": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-tcltk-defaults/receipt.json",
+   "version": "8.6.16",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "tcl-doc",
+    "tk-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "tcp-wrappers": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-tcp-wrappers/receipt.json",
+   "version": "7.6.q-36",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "terminology": {
+   "receipt": "work/terminology-pixman-build-20261116-001/receipt.json",
+   "version": "1.14.0-1+spe1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "terminology-data"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "tk8.6": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-tk8.6/receipt.json",
+   "version": "8.6.16-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "tk8.6-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "traceroute": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-traceroute/receipt.json",
+   "version": "1:2.1.6-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "tzdata": {
+   "receipt": "work/debian-tzdata-102/receipt.json",
+   "version": "2026c-0+deb13u1+tabor1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "uchardet": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-uchardet/receipt.json",
+   "version": "0.0.8-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "unbound": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-unbound/receipt.json",
+   "version": "1.26.2-0+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "python3-unbound",
+    "unbound",
+    "unbound-anchor",
+    "unbound-host"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "usb.ids": {
+   "receipt": "work/desktop-full-indep-20261116-001-usb.ids/receipt.json",
+   "version": "2025.07.26-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "usbutils": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-usbutils/receipt.json",
+   "version": "1:018-2",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "usbutils-py"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "uthash": {
+   "receipt": "work/port-base-init-20261114-012-desktop-services-uthash/receipt.json",
+   "version": "2.3.0-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "util-linux": {
+   "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+   "version": "2.41.5-0+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "eject-udeb",
+    "fdisk-udeb",
+    "libblkid1-udeb",
+    "libfdisk1-udeb",
+    "libmount1-udeb",
+    "libsmartcols1-udeb",
+    "libuuid1-udeb",
+    "util-linux-udeb"
+   ],
+   "missing_all": [
+    "util-linux-locales"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "valgrind-if-available": {
+   "receipt": "work/port-netinstall-base-20261113-001-desktop-services-valgrind-if-available/receipt.json",
+   "version": "3.18.1-1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "wavpack": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-wavpack/receipt.json",
+   "version": "5.8.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "wayland": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-wayland/receipt.json",
+   "version": "1.23.1-3",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "libwayland-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "webrtc-audio-processing": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-webrtc-audio-processing/receipt.json",
+   "version": "1.3-3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "wget": {
+   "receipt": "work/port-standard-base-remainder-20261114-001-desktop-services-wget/receipt.json",
+   "version": "1.25.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "wget-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  },
+  "wtmpdb": {
+   "receipt": "work/port-base-blockers-20261114-001-desktop-services-wtmpdb/receipt.json",
+   "version": "0.73.0-3+deb13u1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "x11-apps": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-x11-apps/receipt.json",
+   "version": "7.7+11",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "x11-session-utils": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-x11-session-utils/receipt.json",
+   "version": "7.7+6",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "x11-utils": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-x11-utils/receipt.json",
+   "version": "7.7+7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "x11-xkb-utils": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-x11-xkb-utils/receipt.json",
+   "version": "7.7+9",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "x11-xkb-utils-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "x11-xserver-utils": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-x11-xserver-utils/receipt.json",
+   "version": "7.7+11",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xauth": {
+   "receipt": "work/x-smoke-closure-20261115-001-desktop-services-xauth/receipt.json",
+   "version": "1:1.1.2-1.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xcb-proto": {
+   "receipt": "work/sbuild-indep-20261103-003-xcb-proto/receipt.json",
+   "version": "1.17.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xcb-util": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xcb-util/receipt.json",
+   "version": "0.4.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xcb-util-image": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xcb-util-image/receipt.json",
+   "version": "0.4.0-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xcb-util-keysyms": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xcb-util-keysyms/receipt.json",
+   "version": "0.4.1-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xcb-util-renderutil": {
+   "receipt": "work/desktop-repair-20261115-001-desktop-services-xcb-util-renderutil/receipt.json",
+   "version": "0.3.10-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xcb-util-wm": {
+   "receipt": "work/desktop-repair-20261115-001-desktop-services-xcb-util-wm/receipt.json",
+   "version": "0.4.2-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xdg-user-dirs": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-xdg-user-dirs/receipt.json",
+   "version": "0.18-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xf86-input-wacom": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xf86-input-wacom/receipt.json",
+   "version": "1.2.3-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xfonts-100dpi": {
+   "receipt": "work/font-cache-retry-20261116-001-xfonts-100dpi/receipt.json",
+   "version": "1:1.0.5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xfonts-75dpi": {
+   "receipt": "work/font-cache-retry-20261116-001-xfonts-75dpi/receipt.json",
+   "version": "1:1.0.5",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xfonts-base": {
+   "receipt": "work/desktop-full-indep-20261116-001-xfonts-base/receipt.json",
+   "version": "1:1.0.5+nmu1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xfonts-encodings": {
+   "receipt": "work/desktop-full-indep-20261116-001-xfonts-encodings/receipt.json",
+   "version": "1:1.0.4-2.2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xfonts-scalable": {
+   "receipt": "work/desktop-full-indep-20261116-001-xfonts-scalable/receipt.json",
+   "version": "1:1.0.3-1.3",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xfonts-utils": {
+   "receipt": "work/vm132-gap-20261116-002-desktop-services-xfonts-utils/receipt.json",
+   "version": "1:7.7+7",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xft": {
+   "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-xft/receipt.json",
+   "version": "2.3.6-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "libxft2-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "xinit": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xinit/receipt.json",
+   "version": "1.4.2-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xkeyboard-config": {
+   "receipt": "work/sbuild-indep-20261103-003-xkeyboard-config/receipt.json",
+   "version": "2.42-1",
+   "class": "arch-all-only-missing",
+   "missing_any": [],
+   "missing_all": [
+    "xkb-data-udeb"
+   ],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xml-core": {
+   "receipt": "work/desktop-full-indep-20261116-001-xml-core/receipt.json",
+   "version": "0.19",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xorg": {
+   "receipt": "work/desktop-full-indep-20261116-001-xorg/receipt.json",
+   "version": "1:7.7+24+deb13u1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "xorg",
+    "xserver-xorg",
+    "xserver-xorg-input-all",
+    "xserver-xorg-video-all"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xorg-docs": {
+   "receipt": "work/desktop-full-indep-20261116-001-xorg-docs/receipt.json",
+   "version": "1:1.7.3-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xorg-server": {
+   "receipt": "work/xserver-indep-20261115-001/receipt.json",
+   "version": "2:21.1.16-1.3+deb13u4+spe2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "xnest",
+    "xserver-xephyr",
+    "xserver-xorg-core",
+    "xserver-xorg-core-udeb",
+    "xserver-xorg-dev",
+    "xserver-xorg-legacy",
+    "xvfb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xorgproto": {
+   "receipt": "work/sbuild-xorgproto-002/receipt.json",
+   "version": "2024.1-1+spe1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xserver-xorg-input-evdev": {
+   "receipt": "work/desktop-user-apps-20261115-004-desktop-services-xserver-xorg-input-evdev/receipt.json",
+   "version": "1:2.11.0-1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "xserver-xorg-input-evdev-udeb"
+   ],
+   "missing_all": [
+    "xserver-xorg-input-evdev-dev"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "xserver-xorg-video-amdgpu": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xserver-xorg-video-amdgpu/receipt.json",
+   "version": "23.0.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xserver-xorg-video-ati": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xserver-xorg-video-ati/receipt.json",
+   "version": "1:22.0.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xserver-xorg-video-fbdev": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xserver-xorg-video-fbdev/receipt.json",
+   "version": "1:0.5.0-2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "xserver-xorg-video-fbdev-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "xserver-xorg-video-nouveau": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xserver-xorg-video-nouveau/receipt.json",
+   "version": "1:1.0.18-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xserver-xorg-video-qxl": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-xserver-xorg-video-qxl/receipt.json",
+   "version": "0.1.6-1.1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xterm": {
+   "receipt": "work/x-smoke-xterm-20261115-002/receipt.json",
+   "version": "398-1+spe1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xtrans": {
+   "receipt": "work/sbuild-indep-20261103-003-xtrans/receipt.json",
+   "version": "1.4.0-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": false
+  },
+  "xxhash": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xxhash/receipt.json",
+   "version": "0.8.3-2",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "xz-utils": {
+   "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xz-utils/receipt.json",
+   "version": "5.8.1-1+deb13u2",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "liblzma5-udeb"
+   ],
+   "missing_all": [
+    "liblzma-doc"
+   ],
+   "gcc14": true,
+   "udeb_only": true
+  },
+  "zix": {
+   "receipt": "work/desktop-full-20261116-001-desktop-services-zix/receipt.json",
+   "version": "0.6.2-1",
+   "class": "complete",
+   "missing_any": [],
+   "missing_all": [],
+   "gcc14": true,
+   "udeb_only": false
+  },
+  "zlib": {
+   "receipt": "work/debian-zlib-205/receipt.json",
+   "version": "1:1.3.dfsg+really1.3.1-1+tabor1",
+   "class": "arch-specific-missing",
+   "missing_any": [
+    "zlib1g-udeb"
+   ],
+   "missing_all": [],
+   "gcc14": false,
+   "udeb_only": true
+  }
+ }
+}

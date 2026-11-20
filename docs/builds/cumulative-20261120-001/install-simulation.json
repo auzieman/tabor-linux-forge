@@ -1,0 +1,40 @@
+{
+ "x11-apps": {
+  "installable": false,
+  "blockers": []
+ },
+ "mousepad": {
+  "installable": false,
+  "blockers": [
+   "E: Unable to locate package mousepad"
+  ]
+ },
+ "galculator": {
+  "installable": false,
+  "blockers": [
+   "E: Unable to locate package galculator"
+  ]
+ },
+ "geany": {
+  "installable": false,
+  "blockers": [
+   "E: Unable to locate package geany"
+  ]
+ },
+ "firefox-esr": {
+  "installable": false,
+  "blockers": []
+ },
+ "libreoffice-writer": {
+  "installable": false,
+  "blockers": [
+   "E: Unable to locate package libreoffice-writer"
+  ]
+ },
+ "gimp": {
+  "installable": false,
+  "blockers": [
+   "E: Unable to locate package gimp"
+  ]
+ }
+}

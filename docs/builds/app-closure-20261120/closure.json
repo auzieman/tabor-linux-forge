@@ -1,0 +1,8542 @@
+{
+ "snapshot": "https://snapshot.debian.org/archive/debian/20261102T220000Z/dists/trixie/main",
+ "assumptions": [
+  "crossbuild-essential-powerpcspe stubbed as the Forge GCC14 SPE SDK",
+  "profiles cross,nocheck; Build-Depends-Indep included",
+  "sources in the closure are assumed buildable with Debian binary splits",
+  "Debian Architecture: all binaries used unchanged",
+  "native Multi-Arch: same versions aligned to the published board versions"
+ ],
+ "published_binaries": 1125,
+ "targets": {
+  "host_architecture": "powerpcspe",
+  "binaries": [
+   "xserver-xorg-core",
+   "xserver-xorg-input-libinput",
+   "xserver-xorg-video-all",
+   "x11-xserver-utils",
+   "x11-xkb-utils",
+   "x11-utils",
+   "xinit",
+   "xfonts-base",
+   "mesa-utils",
+   "dbus-x11",
+   "enlightenment",
+   "enlightenment-data",
+   "terminology",
+   "terminology-data",
+   "libevas-loaders",
+   "udisks2",
+   "acpid",
+   "bluez",
+   "pipewire-audio",
+   "wireplumber",
+   "libpam-fprintd",
+   "xdg-utils",
+   "xdg-desktop-portal-gtk",
+   "fonts-dejavu",
+   "fonts-noto-color-emoji",
+   "arandr",
+   "pcmanfm",
+   "mousepad",
+   "ristretto",
+   "evince",
+   "pavucontrol",
+   "network-manager",
+   "libreoffice-writer",
+   "libreoffice-calc",
+   "libreoffice-impress",
+   "chromium",
+   "galculator"
+  ],
+  "sources": [
+   "libreoffice",
+   "geany",
+   "gimp"
+  ]
+ },
+ "targets_already_published": [
+  "acpid",
+  "arandr",
+  "dbus-x11",
+  "enlightenment",
+  "enlightenment-data",
+  "fonts-dejavu",
+  "fonts-noto-color-emoji",
+  "libevas-loaders",
+  "pipewire-audio",
+  "terminology",
+  "terminology-data",
+  "x11-xkb-utils",
+  "x11-xserver-utils",
+  "xdg-utils",
+  "xfonts-base",
+  "xinit",
+  "xserver-xorg-video-all"
+ ],
+ "unknown_target_sources": [],
+ "closure_complete": false,
+ "multi_arch_same_aligned": [
+  "libaa1",
+  "libaio-dev",
+  "libaio1t64",
+  "libapt-pkg-dev",
+  "libapt-pkg7.0",
+  "libasyncns0",
+  "libatasmart4",
+  "libatomic1",
+  "libbrotli-dev",
+  "libbrotli1",
+  "libcairo-gobject2",
+  "libcairo-script-interpreter2",
+  "libcairo2",
+  "libcairo2-dev",
+  "libcdparanoia0",
+  "libcmocka-dev",
+  "libcmocka0",
+  "libcppunit-1.15-0",
+  "libcppunit-dev",
+  "libcunit1",
+  "libcunit1-dev",
+  "libcunit1-ncurses",
+  "libcunit1-ncurses-dev",
+  "libcurl3t64-gnutls",
+  "libcurl4-gnutls-dev",
+  "libcurl4-openssl-dev",
+  "libcurl4t64",
+  "libdaemon-dev",
+  "libdaemon0",
+  "libdatrie1",
+  "libdv4t64",
+  "libebur128-1",
+  "libecore-audio1",
+  "libecore-con1t64",
+  "libecore-drm2-1",
+  "libecore-evas1",
+  "libecore-fb1",
+  "libecore-file1",
+  "libecore-imf1",
+  "libecore-input1",
+  "libecore-ipc1",
+  "libecore-wl2-1",
+  "libecore-x1",
+  "libecore1",
+  "libector1",
+  "libedje1",
+  "libeet1",
+  "libeeze1",
+  "libefreet1a",
+  "libegl-dev",
+  "libegl1",
+  "libeina1t64",
+  "libeio1",
+  "libelementary1",
+  "libelput1",
+  "libembryo1",
+  "libemile1",
+  "libemotion1",
+  "libeolian1",
+  "libethumb-client1",
+  "libethumb1",
+  "libev-dev",
+  "libev4t64",
+  "libevas-loaders",
+  "libevas1",
+  "libevas1-engines-drm",
+  "libevas1-engines-fb",
+  "libevas1-engines-wayland",
+  "libevas1-engines-x",
+  "libevent-2.1-7t64",
+  "libevent-core-2.1-7t64",
+  "libevent-extra-2.1-7t64",
+  "libevent-openssl-2.1-7t64",
+  "libevent-pthreads-2.1-7t64",
+  "libexpat1",
+  "libexpat1-dev",
+  "libfido2-1",
+  "libfido2-dev",
+  "libfstrm-dev",
+  "libfstrm0",
+  "libgcc-s1",
+  "libgl-dev",
+  "libgl1",
+  "libgles-dev",
+  "libgles1",
+  "libgles2",
+  "libglu1-mesa",
+  "libglvnd-core-dev",
+  "libglvnd-dev",
+  "libglvnd0",
+  "libglx-dev",
+  "libglx0",
+  "libjbig2dec0",
+  "libksba-dev",
+  "libksba8",
+  "liblmdb-dev",
+  "liblmdb0",
+  "liblua5.4-0",
+  "liblzma-dev",
+  "liblzma5",
+  "liblzo2-2",
+  "liblzo2-dev",
+  "libndp-dev",
+  "libndp0",
+  "libnsl-dev",
+  "libnsl2",
+  "libnss3",
+  "libnss3-dev",
+  "libogg0",
+  "libopengl-dev",
+  "libopengl0",
+  "libpcre2-16-0",
+  "libpcre2-32-0",
+  "libpcre2-8-0",
+  "libpcre2-dev",
+  "libpcre2-posix3",
+  "libpng-dev",
+  "libpng16-16t64",
+  "libpsl-dev",
+  "libpsl5t64",
+  "libraw1394-11",
+  "librtmp-dev",
+  "librtmp1",
+  "libruby",
+  "libsoxr-dev",
+  "libsoxr-lsr0",
+  "libsoxr0",
+  "libssl-dev",
+  "libssl3t64",
+  "libstdc++6",
+  "libtext-charwidth-perl",
+  "libtext-iconv-perl",
+  "libtextwrap1",
+  "libuchardet-dev",
+  "libuchardet0",
+  "libunbound-dev",
+  "libunbound8",
+  "libvdpau-dev",
+  "libvdpau1",
+  "libverto-glib1t64",
+  "libverto-libev1t64",
+  "libverto1t64",
+  "libxcb-image0",
+  "libxcb-image0-dev",
+  "libxmu-dev",
+  "libxmu6",
+  "libxmuu-dev",
+  "libxmuu1",
+  "libxres-dev",
+  "libxres1",
+  "libxxf86dga-dev",
+  "libxxf86dga1",
+  "libxxf86vm-dev",
+  "libxxf86vm1",
+  "libxxf86vm1-dbg",
+  "ruby-all-dev",
+  "ruby-dev",
+  "vdpau-driver-all"
+ ],
+ "sources_to_build": 750,
+ "layers_reverse_build_order": {
+  "0": [
+   "bluez",
+   "chromium",
+   "evince",
+   "fprintd",
+   "galculator",
+   "geany",
+   "gimp",
+   "libreoffice",
+   "mesa-demos",
+   "mousepad",
+   "network-manager",
+   "pavucontrol",
+   "pcmanfm",
+   "ristretto",
+   "udisks2",
+   "wireplumber",
+   "x11-utils",
+   "xdg-desktop-portal-gtk",
+   "xorg-server",
+   "xserver-xorg-input-libinput"
+  ],
+  "1": [
+   "glib2.0",
+   "gobject-introspection",
+   "gsettings-desktop-schemas",
+   "gtk+3.0",
+   "libdecor-0",
+   "libfm",
+   "libfprint",
+   "libinput",
+   "libxv",
+   "llvm-toolchain-19",
+   "pulseaudio",
+   "systemd"
+  ],
+  "2": [
+   "alsa-lib",
+   "apparmor",
+   "at-spi2-core",
+   "check",
+   "diffstat",
+   "djvulibre",
+   "evolution-data-server",
+   "gcc-14",
+   "gdk-pixbuf",
+   "gegl",
+   "gspell",
+   "libatasmart",
+   "libgusb",
+   "libsndfile",
+   "libwacom",
+   "mesa",
+   "pygobject",
+   "python3.13",
+   "sysprof"
+  ],
+  "3": [
+   "apache2",
+   "avahi",
+   "babl",
+   "binutils",
+   "enchant-2",
+   "flac",
+   "glew",
+   "glibc",
+   "json-glib",
+   "libcanberra",
+   "libdrm",
+   "libepoxy",
+   "libgudev",
+   "libjpeg-turbo",
+   "libva",
+   "modemmanager",
+   "policykit-1",
+   "subunit",
+   "systemtap"
+  ],
+  "4": [
+   "apr",
+   "duktape",
+   "elfutils",
+   "fftw3",
+   "hspell",
+   "java-common",
+   "lame",
+   "lcms2",
+   "libgd2",
+   "libglu",
+   "libmbim",
+   "libogg",
+   "libsoup3",
+   "libteam",
+   "libvorbis",
+   "pango1.0",
+   "pycairo",
+   "rustc",
+   "tiff",
+   "tpm2-tss",
+   "vala",
+   "vulkan-loader",
+   "z3"
+  ],
+  "5": [
+   "apr-util",
+   "dbus-python",
+   "ffmpeg",
+   "freeglut",
+   "gcc-defaults",
+   "golang-github-evanw-esbuild",
+   "graphviz",
+   "gstreamer1.0",
+   "harfbuzz",
+   "hunspell",
+   "javatools",
+   "jbigkit",
+   "libdex",
+   "libftdi1",
+   "libgit2",
+   "libqmi",
+   "libsecret",
+   "lxml",
+   "mpg123",
+   "openexr",
+   "openjdk-21"
+  ],
+  "6": [
+   "aspell",
+   "boost-defaults",
+   "chafa",
+   "cups",
+   "ding-libs",
+   "glib-networking",
+   "golang-defaults",
+   "graphite2",
+   "gst-plugins-base1.0",
+   "gts",
+   "http-parser",
+   "imath",
+   "libical3",
+   "libqrtr-glib",
+   "libthai",
+   "liburing",
+   "libvpl",
+   "libwebp",
+   "libxslt",
+   "lua5.4",
+   "mpi-defaults",
+   "nas",
+   "opus",
+   "pam-wrapper",
+   "pcsc-lite",
+   "postgresql-17",
+   "qrencode"
+  ],
+  "7": [
+   "boost1.83",
+   "golang-1.24",
+   "gtk+2.0",
+   "gtkmm4.0",
+   "jack-audio-connection-kit",
+   "lerc",
+   "libavif",
+   "libdatrie",
+   "libpaper",
+   "libphonenumber",
+   "libproxy",
+   "libpwquality",
+   "libsdl2",
+   "libtpms",
+   "libunwind",
+   "libvoikko",
+   "llvm-defaults",
+   "mbedtls",
+   "mpich",
+   "mysql-defaults",
+   "ocl-icd",
+   "openmpi",
+   "orc",
+   "poppler"
+  ],
+  "8": [
+   "aom",
+   "architecture-properties",
+   "cracklib2",
+   "fcitx",
+   "gpgme1.0",
+   "graphene",
+   "gtk4",
+   "hfst-ospell",
+   "hwloc",
+   "ibus",
+   "isl",
+   "libbluray",
+   "libcloudproviders",
+   "libconfuse",
+   "libdeflate",
+   "libfabric",
+   "libffado",
+   "libgc",
+   "libheif",
+   "libiberty",
+   "librsvg",
+   "mariadb",
+   "nodejs",
+   "numpy",
+   "openal-soft",
+   "protobuf",
+   "ruby3.3",
+   "uthash",
+   "webkit2gtk"
+  ],
+  "9": [
+   "aribb24",
+   "codec2",
+   "colord",
+   "flite",
+   "fmtlib",
+   "glibmm2.4",
+   "glibmm2.68",
+   "gnome-desktop",
+   "gnome-online-accounts",
+   "gtksourceview4",
+   "kf6-extra-cmake-modules",
+   "lapack",
+   "libdbusmenu",
+   "libimagequant",
+   "libmysofa",
+   "libsamplerate",
+   "libtheora",
+   "libudfread",
+   "libwebm",
+   "libxfce4ui",
+   "libxml-parser-perl",
+   "libxnvctrl",
+   "libyaml",
+   "lirc",
+   "menu-cache",
+   "mpclib3",
+   "numactl",
+   "openjpeg2",
+   "pipewire",
+   "pmix",
+   "portaudio19",
+   "pyqt5",
+   "python3-stdlib-extensions",
+   "pyyaml",
+   "qt6-base",
+   "rdma-core",
+   "rust-cargo-c",
+   "rust-rav1e",
+   "samba",
+   "svt-av1",
+   "ucx",
+   "unixodbc"
+  ],
+  "10": [
+   "argyll",
+   "chromaprint",
+   "cpdb-libs",
+   "cython",
+   "dconf",
+   "firebird4.0",
+   "gcc-mingw-w64",
+   "glade",
+   "hyphen",
+   "judy",
+   "libadwaita-1",
+   "libcamera",
+   "libgav1",
+   "libgsm",
+   "libgweather4",
+   "libgxps",
+   "libiec61883",
+   "libpfm4",
+   "libraw",
+   "libsigc++-2.0",
+   "libsigc++-3.0",
+   "libusb",
+   "libvpx",
+   "libxfce4util",
+   "mpfr4",
+   "munge",
+   "pangomm2.48",
+   "pyqt5-sip",
+   "qtbase-opensource-src",
+   "rocm-hipamd",
+   "rust-anyhow",
+   "rust-arg-enum-proc-macro",
+   "slurm-wlm",
+   "sndio"
+  ],
+  "11": [
+   "abseil",
+   "appstream",
+   "binutils-mingw-w64",
+   "cairomm1.16",
+   "freeipmi",
+   "geocode-glib",
+   "gjs",
+   "gst-plugins-good1.0",
+   "guile-3.0",
+   "jam",
+   "jpeg-xl",
+   "libde265",
+   "libdvdnav",
+   "libgtop2",
+   "libhandy-1",
+   "libnotify",
+   "libpsm2",
+   "libraw1394",
+   "libtommath",
+   "libxml++2.6",
+   "lilv",
+   "llvm-toolchain-17",
+   "md4c",
+   "opencc",
+   "qtsensors-opensource-src",
+   "qttools-opensource-src",
+   "rocr-runtime",
+   "rust-backtrace",
+   "rust-proc-macro2",
+   "sane-backends",
+   "snappy",
+   "socat",
+   "suitesparse",
+   "tslib",
+   "ust",
+   "webrtc-audio-processing",
+   "xfce4-dev-tools",
+   "xfconf"
+  ],
+  "12": [
+   "darts",
+   "double-conversion",
+   "freetds",
+   "gflags",
+   "googletest",
+   "hdf5",
+   "highway",
+   "level-zero",
+   "libb2",
+   "libconfig",
+   "libdvdread",
+   "libebur128",
+   "libgphoto2",
+   "libmanette",
+   "liboauth",
+   "libspiro",
+   "libvisual",
+   "lua5.2",
+   "marisa",
+   "mozjs128",
+   "qtdeclarative-opensource-src",
+   "qtserialport-opensource-src",
+   "re2",
+   "rocm-compilersupport",
+   "roct-thunk-interface",
+   "rust-addr2line",
+   "rust-unicode-ident",
+   "serd",
+   "snowball",
+   "startup-notification",
+   "texlive-bin",
+   "xcb-util-cursor"
+  ],
+  "13": [
+   "aalib",
+   "argon2",
+   "benchmark",
+   "dbus-c++",
+   "game-music-emu",
+   "hidapi",
+   "libaec",
+   "libcaca",
+   "libieee1284",
+   "librest",
+   "libspectre",
+   "libtomcrypt",
+   "libxmlb",
+   "mpfi",
+   "opencore-amr",
+   "presage",
+   "qtsvg-opensource-src",
+   "rocm-device-libs",
+   "rust-cbindgen",
+   "rust-cfg-if",
+   "rust-quote",
+   "sdl12-compat",
+   "shine",
+   "sord",
+   "tclap"
+  ],
+  "14": [
+   "cproto",
+   "gcr4",
+   "ghostscript",
+   "imlib2",
+   "libavc1394",
+   "libopenmpt",
+   "libsodium",
+   "man2html",
+   "net-snmp",
+   "potrace",
+   "qtspeech-opensource-src",
+   "rust-clap",
+   "rust-libc",
+   "rust-syn",
+   "speex",
+   "tinyxml",
+   "woff2",
+   "zix"
+  ],
+  "15": [
+   "ann",
+   "libid3tag",
+   "libjwt",
+   "librabbitmq",
+   "libshout",
+   "msgraph",
+   "qtwebchannel-opensource-src",
+   "rust-arrayvec",
+   "rust-clap-builder",
+   "rust-rustc-std-workspace-core",
+   "speech-dispatcher",
+   "sratom",
+   "teckit",
+   "twolame",
+   "v4l-utils"
+  ],
+  "16": [
+   "libb64",
+   "librist",
+   "lv2",
+   "qtmultimedia-opensource-src",
+   "qtwebsockets-opensource-src",
+   "rust-clap-derive",
+   "rust-miniz-oxide",
+   "rust-serde",
+   "taglib",
+   "uhttpmock",
+   "vo-amrwbenc",
+   "x264",
+   "zziplib"
+  ],
+  "17": [
+   "librdkafka",
+   "qtxmlpatterns-opensource-src",
+   "rust-adler",
+   "rust-heck",
+   "rust-serde-derive",
+   "srt",
+   "wavpack",
+   "x265"
+  ],
+  "18": [
+   "rocm-smi-lib",
+   "rust-simd-adler32",
+   "rust-unicode-segmentation",
+   "rust-zeroize",
+   "xvidcore",
+   "zeromq3"
+  ],
+  "19": [
+   "libpgm",
+   "norm",
+   "rust-indexmap",
+   "rust-object",
+   "rust-zeroize-derive",
+   "zvbi"
+  ],
+  "20": [
+   "ffms2",
+   "gexiv2",
+   "kvazaar",
+   "rust-arbitrary",
+   "rust-av-metrics",
+   "rust-compiler-builtins"
+  ],
+  "21": [
+   "exiv2",
+   "libass",
+   "libcrypto++",
+   "rust-crc32fast",
+   "rust-crossbeam",
+   "rust-equivalent"
+  ],
+  "22": [
+   "lensfun",
+   "libbs2b",
+   "libinih",
+   "rust-crossbeam-channel",
+   "rust-flate2",
+   "rust-hashbrown"
+  ],
+  "23": [
+   "libplacebo",
+   "maxflow",
+   "rust-crossbeam-deque",
+   "rust-memchr",
+   "rust-rayon"
+  ],
+  "24": [
+   "glslang",
+   "pocketsphinx",
+   "rust-crossbeam-epoch",
+   "rust-either",
+   "rust-ruzstd"
+  ],
+  "25": [
+   "rust-crossbeam-utils",
+   "rust-rayon-core",
+   "rust-twox-hash",
+   "sphinxbase",
+   "spirv-tools"
+  ],
+  "26": [
+   "rubberband",
+   "rust-crossbeam-queue",
+   "rust-digest",
+   "rust-log"
+  ],
+  "27": [
+   "ladspa-sdk",
+   "libvidstab",
+   "rust-itertools",
+   "rust-rand",
+   "rust-sval",
+   "tesseract"
+  ],
+  "28": [
+   "leptonlib",
+   "rust-lab",
+   "rust-static-assertions",
+   "rust-sval-derive",
+   "vamp-plugin-sdk",
+   "zimg"
+  ],
+  "29": [
+   "libcdio-paranoia",
+   "rust-num-traits",
+   "rust-rustc-demangle",
+   "rust-sval-ref"
+  ],
+  "30": [
+   "libcdio",
+   "rust-autocfg",
+   "rust-libz-sys",
+   "rust-value-bag"
+  ],
+  "31": [
+   "libdc1394",
+   "rust-libm",
+   "rust-pkg-config",
+   "rust-value-bag-serde1"
+  ],
+  "32": [
+   "hm",
+   "rust-cargo",
+   "rust-erased-serde",
+   "rust-thiserror-1"
+  ],
+  "33": [
+   "rust-annotate-snippets",
+   "rust-serde-json",
+   "rust-thiserror-impl-1"
+  ],
+  "34": [
+   "rust-anstream",
+   "rust-serde-test",
+   "rust-v-frame"
+  ],
+  "35": [
+   "rust-anstyle",
+   "rust-noop-proc-macro",
+   "rust-value-bag-sval2"
+  ],
+  "36": [
+   "rust-base64",
+   "rust-num-derive",
+   "rust-sval-buffer"
+  ],
+  "37": [
+   "rust-av1-grain",
+   "rust-blake3",
+   "rust-sval-dynamic"
+  ],
+  "38": [
+   "rust-bytesize",
+   "rust-sval-fmt"
+  ],
+  "39": [
+   "rust-cargo-credential",
+   "rust-sval-serde"
+  ],
+  "40": [
+   "rust-cargo-credential-libsecret",
+   "rust-itoa",
+   "rust-nom"
+  ],
+  "41": [
+   "rust-cargo-platform",
+   "rust-minimal-lexical",
+   "rust-ryu"
+  ],
+  "42": [
+   "rust-cargo-util",
+   "rust-num-rational",
+   "rust-tempfile"
+  ],
+  "43": [
+   "rust-fastrand",
+   "rust-filetime",
+   "rust-num-bigint"
+  ],
+  "44": [
+   "rust-getrandom",
+   "rust-hex",
+   "rust-num-integer"
+  ],
+  "45": [
+   "rust-bitstream-io",
+   "rust-ignore",
+   "rust-once-cell"
+  ],
+  "46": [
+   "rust-core2",
+   "rust-globset",
+   "rust-rustix"
+  ],
+  "47": [
+   "rust-cc",
+   "rust-regex-automata",
+   "rust-toml"
+  ],
+  "48": [
+   "rust-aho-corasick",
+   "rust-jobserver",
+   "rust-serde-spanned"
+  ],
+  "49": [
+   "rust-regex-syntax",
+   "rust-shlex",
+   "rust-toml-datetime"
+  ],
+  "50": [
+   "rust-clap-complete",
+   "rust-same-file",
+   "rust-toml-edit"
+  ],
+  "51": [
+   "rust-clap-lex",
+   "rust-kstring",
+   "rust-winapi-util"
+  ],
+  "52": [
+   "rust-is-executable",
+   "rust-winapi",
+   "rust-winnow"
+  ],
+  "53": [
+   "rust-serial-test",
+   "rust-walkdir",
+   "rust-winapi-i686-pc-windows-gnu"
+  ],
+  "54": [
+   "rust-dashmap",
+   "rust-sha2",
+   "rust-winapi-x86-64-pc-windows-gnu"
+  ],
+  "55": [
+   "rust-console",
+   "rust-cpufeatures",
+   "rust-futures"
+  ],
+  "56": [
+   "rust-critical-section",
+   "rust-lazy-static",
+   "rust-sha2-asm"
+  ],
+  "57": [
+   "rust-parking-lot",
+   "rust-parking-lot-core",
+   "rust-shell-escape"
+  ],
+  "58": [
+   "rust-serial-test-derive",
+   "rust-smallvec",
+   "rust-tracing"
+  ],
+  "59": [
+   "rust-pin-project-lite",
+   "rust-portable-atomic",
+   "rust-pretty-assertions"
+  ],
+  "60": [
+   "rust-diff",
+   "rust-tracing-attributes",
+   "rust-unicode-width"
+  ],
+  "61": [
+   "rust-fern",
+   "rust-tracing-core",
+   "rust-yansi"
+  ],
+  "62": [
+   "rust-cargo-util-schemas",
+   "rust-chrono",
+   "rust-is-terminal"
+  ],
+  "63": [
+   "rust-bitflags",
+   "rust-colored",
+   "rust-semver"
+  ],
+  "64": [
+   "rust-errno",
+   "rust-serde-untagged",
+   "rust-syslog"
+  ],
+  "65": [
+   "rust-error-chain",
+   "rust-linux-raw-sys",
+   "rust-typeid"
+  ],
+  "66": [
+   "rust-hostname",
+   "rust-lock-api",
+   "rust-serde-value"
+  ],
+  "67": [
+   "rust-ordered-float",
+   "rust-spin",
+   "rust-time"
+  ],
+  "68": [
+   "rust-deranged",
+   "rust-no-panic",
+   "rust-unicode-xid"
+  ],
+  "69": [
+   "rust-allocator-api2",
+   "rust-js-sys",
+   "rust-url"
+  ],
+  "70": [
+   "rust-form-urlencoded",
+   "rust-futures-channel",
+   "rust-num-conv"
+  ],
+  "71": [
+   "rust-futures-core",
+   "rust-idna",
+   "rust-num-threads"
+  ],
+  "72": [
+   "rust-futures-executor",
+   "rust-percent-encoding",
+   "rust-powerfmt"
+  ],
+  "73": [
+   "rust-color-print",
+   "rust-futures-task",
+   "rust-quickcheck"
+  ],
+  "74": [
+   "rust-color-print-proc-macro",
+   "rust-futures-util",
+   "rust-time-core"
+  ],
+  "75": [
+   "rust-futures-io",
+   "rust-terminfo",
+   "rust-time-macros"
+  ],
+  "76": [
+   "rust-fnv",
+   "rust-futures-macro",
+   "rust-ivf"
+  ],
+  "77": [
+   "rust-futures-sink",
+   "rust-nasm-rs",
+   "rust-phf"
+  ],
+  "78": [
+   "nasm",
+   "rust-phf-codegen",
+   "rust-pin-utils"
+  ],
+  "79": [
+   "rust-crates-io",
+   "rust-new-debug-unreachable",
+   "rust-slab"
+  ],
+  "80": [
+   "rust-curl",
+   "rust-num-cpus",
+   "rust-syn-1"
+  ],
+  "81": [
+   "rust-curl-sys",
+   "rust-owning-ref",
+   "rust-paste"
+  ],
+  "82": [
+   "rust-scan-fmt",
+   "rust-socket2",
+   "rust-stable-deref-trait"
+  ],
+  "83": [
+   "rust-openssl-sys",
+   "rust-regex",
+   "rust-scopeguard"
+  ],
+  "84": [
+   "rust-bindgen",
+   "rust-signal-hook",
+   "rust-strsim-0.10"
+  ],
+  "85": [
+   "rust-signal-hook-registry",
+   "rust-terminal-size",
+   "rust-vcpkg"
+  ],
+  "86": [
+   "rust-libnghttp2-sys",
+   "rust-simd-helpers",
+   "rust-unicase"
+  ],
+  "87": [
+   "rust-derive-arbitrary",
+   "rust-git2",
+   "rust-system-deps"
+  ],
+  "88": [
+   "rust-bytemuck",
+   "rust-cfg-expr",
+   "rust-libgit2-sys"
+  ],
+  "89": [
+   "rust-bytemuck-derive",
+   "rust-libssh2-sys",
+   "rust-version-compare"
+  ],
+  "90": [
+   "rust-anstyle-parse",
+   "rust-openssl-probe",
+   "rust-y4m"
+  ],
+  "91": [
+   "rust-aom-sys",
+   "rust-git2-curl",
+   "rust-utf8parse"
+  ],
+  "92": [
+   "rust-anstyle-query",
+   "rust-cexpr",
+   "rust-gix"
+  ],
+  "93": [
+   "rust-clang-sys",
+   "rust-colorchoice",
+   "rust-document-features"
+  ],
+  "94": [
+   "rust-cpp-demangle",
+   "rust-gix-actor",
+   "rust-glob"
+  ],
+  "95": [
+   "rust-fallible-iterator",
+   "rust-gix-archive",
+   "rust-libloading"
+  ],
+  "96": [
+   "rust-gimli",
+   "rust-gix-attributes",
+   "rust-prettyplease"
+  ],
+  "97": [
+   "rust-gix-command",
+   "rust-memmap2",
+   "rust-rustc-hash"
+  ],
+  "98": [
+   "rust-assert-cmd",
+   "rust-gix-commitgraph",
+   "rust-typed-arena"
+  ],
+  "99": [
+   "rust-bstr",
+   "rust-gix-config",
+   "rust-rand-chacha"
+  ],
+  "100": [
+   "rust-doc-comment",
+   "rust-gix-credentials",
+   "rust-rand-core"
+  ],
+  "101": [
+   "rust-blobby",
+   "rust-gix-date",
+   "rust-predicates"
+  ],
+  "102": [
+   "rust-block-buffer",
+   "rust-difflib",
+   "rust-gix-diff"
+  ],
+  "103": [
+   "rust-const-oid",
+   "rust-float-cmp",
+   "rust-gix-filter"
+  ],
+  "104": [
+   "rust-crypto-common",
+   "rust-encoding-rs",
+   "rust-normalize-line-endings"
+  ],
+  "105": [
+   "rust-gix-hash",
+   "rust-predicates-core",
+   "rust-subtle"
+  ],
+  "106": [
+   "rust-faster-hex",
+   "rust-ppv-lite86",
+   "rust-predicates-tree"
+  ],
+  "107": [
+   "rust-generic-array",
+   "rust-prodash",
+   "rust-termtree"
+  ],
+  "108": [
+   "rust-async-io",
+   "rust-typenum",
+   "rust-wait-timeout"
+  ],
+  "109": [
+   "rust-crosstermion",
+   "rust-dav1d-sys",
+   "rust-version-check"
+  ],
+  "110": [
+   "rust-ctrlc",
+   "rust-interpolate-name",
+   "rust-zerocopy"
+  ],
+  "111": [
+   "rust-byteorder",
+   "rust-env-logger",
+   "rust-futures-lite"
+  ],
+  "112": [
+   "rust-human-format",
+   "rust-quickcheck-macros",
+   "rust-zerocopy-derive"
+  ],
+  "113": [
+   "rust-humantime",
+   "rust-serde-big-array"
+  ],
+  "114": [
+   "rust-env-filter",
+   "rust-ratatui"
+  ],
+  "115": [
+   "rust-cassowary",
+   "rust-iana-time-zone"
+  ],
+  "116": [
+   "rust-compact-str",
+   "rust-wasm-bindgen"
+  ],
+  "117": [
+   "rust-crossterm",
+   "rust-wasm-bindgen-macro"
+  ],
+  "118": [
+   "rust-lru",
+   "rust-wasm-bindgen-macro-support"
+  ],
+  "119": [
+   "rust-palette",
+   "rust-wasm-bindgen-backend"
+  ],
+  "120": [
+   "rust-strum",
+   "rust-wasm-bindgen-shared"
+  ]
+ },
+ "closure": {
+  "aalib": {
+   "round": 13,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libaa1-dev:powerpcspe"
+   ]
+  },
+  "abseil": {
+   "round": 11,
+   "needed_by": [
+    "firebird4.0"
+   ],
+   "via": [
+    "libabsl-dev:powerpcspe"
+   ]
+  },
+  "alsa-lib": {
+   "round": 2,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libasound2-dev:powerpcspe"
+   ]
+  },
+  "ann": {
+   "round": 15,
+   "needed_by": [
+    "graphviz"
+   ],
+   "via": [
+    "libann-dev:powerpcspe"
+   ]
+  },
+  "aom": {
+   "round": 8,
+   "needed_by": [
+    "chafa",
+    "libavif",
+    "libgd2"
+   ],
+   "via": [
+    "libaom-dev:powerpcspe (>= 3~)",
+    "libaom-dev:powerpcspe (>= 3~)",
+    "libaom-dev:powerpcspe (>= 3~)"
+   ]
+  },
+  "apache2": {
+   "round": 3,
+   "needed_by": [
+    "apparmor"
+   ],
+   "via": [
+    "apache2-dev:powerpcspe"
+   ]
+  },
+  "apparmor": {
+   "round": 2,
+   "needed_by": [
+    "systemd"
+   ],
+   "via": [
+    "libapparmor-dev:powerpcspe (>= 2.13)"
+   ]
+  },
+  "appstream": {
+   "round": 11,
+   "needed_by": [
+    "gnome-online-accounts",
+    "libadwaita-1"
+   ],
+   "via": [
+    "libappstream-dev:powerpcspe",
+    "libappstream-dev:powerpcspe"
+   ]
+  },
+  "apr": {
+   "round": 4,
+   "needed_by": [
+    "apache2",
+    "apparmor"
+   ],
+   "via": [
+    "libapr1-dev:powerpcspe",
+    "libapr1-dev:powerpcspe"
+   ]
+  },
+  "apr-util": {
+   "round": 5,
+   "needed_by": [
+    "apache2",
+    "apparmor",
+    "libsoup3"
+   ],
+   "via": [
+    "libaprutil1-dev:powerpcspe",
+    "libaprutil1-dev:powerpcspe",
+    "libaprutil1-dbd-sqlite3:powerpcspe | libaprutil1-dbd-mysql:powerpcspe | libaprutil1-dbd-odbc:powerpcspe | libaprutil1-dbd-pgsql:powerpcspe | libaprutil1-dbd-freetds:powerpcspe"
+   ]
+  },
+  "architecture-properties": {
+   "round": 8,
+   "needed_by": [
+    "openmpi",
+    "lerc",
+    "pmix",
+    "libgav1",
+    "sphinxbase"
+   ],
+   "via": [
+    "architecture-is-64-bit:powerpcspe | architecture-is-64-bit:powerpcspe",
+    "architecture-is-little-endian:powerpcspe | architecture-is-little-endian:powerpcspe",
+    "architecture-is-64-bit:powerpcspe | architecture-is-64-bit:powerpcspe",
+    "architecture-is-little-endian:powerpcspe | architecture-is-little-endian:powerpcspe",
+    "architecture-is-little-endian:powerpcspe | architecture-is-little-endian:powerpcspe"
+   ]
+  },
+  "argon2": {
+   "round": 13,
+   "needed_by": [
+    "graphviz"
+   ],
+   "via": [
+    "libargon2-dev:powerpcspe"
+   ]
+  },
+  "argyll": {
+   "round": 10,
+   "needed_by": [
+    "colord"
+   ],
+   "via": [
+    "argyll:powerpcspe"
+   ]
+  },
+  "aribb24": {
+   "round": 9,
+   "needed_by": [
+    "libheif"
+   ],
+   "via": [
+    "libaribb24-0t64:powerpcspe (>= 1.0.3)"
+   ]
+  },
+  "aspell": {
+   "round": 6,
+   "needed_by": [
+    "enchant-2"
+   ],
+   "via": [
+    "libpspell-dev:powerpcspe (>= 0.60.3-3)"
+   ]
+  },
+  "at-spi2-core": {
+   "round": 2,
+   "needed_by": [
+    "galculator",
+    "geany",
+    "libfm",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)",
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)",
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)",
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)",
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)",
+    "libatk-bridge2.0-dev:powerpcspe (>= 2.15.1)"
+   ]
+  },
+  "avahi": {
+   "round": 3,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libavahi-client-dev:powerpcspe"
+   ]
+  },
+  "babl": {
+   "round": 3,
+   "needed_by": [
+    "gegl",
+    "gimp"
+   ],
+   "via": [
+    "gir1.2-babl-0.1-dev:powerpcspe | gir1.2-babl-0.1-dev:powerpcspe",
+    "libbabl-0.1-0:powerpcspe (>= 1:0.1.99)"
+   ]
+  },
+  "benchmark": {
+   "round": 13,
+   "needed_by": [
+    "re2",
+    "snappy"
+   ],
+   "via": [
+    "libbenchmark-dev:powerpcspe",
+    "libbenchmark-dev:powerpcspe"
+   ]
+  },
+  "binutils": {
+   "round": 3,
+   "needed_by": [
+    "sysprof"
+   ],
+   "via": [
+    "binutils-dev:powerpcspe"
+   ]
+  },
+  "binutils-mingw-w64": {
+   "round": 11,
+   "needed_by": [
+    "gcc-mingw-w64",
+    "samba"
+   ],
+   "via": [
+    "binutils-mingw-w64-i686:powerpcspe (>= 2.30~)",
+    "binutils-mingw-w64-i686:powerpcspe (>= 2.30~)"
+   ]
+  },
+  "bluez": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "boost-defaults": {
+   "round": 6,
+   "needed_by": [
+    "libftdi1"
+   ],
+   "via": [
+    "libboost-test-dev:powerpcspe"
+   ]
+  },
+  "boost1.83": {
+   "round": 7,
+   "needed_by": [
+    "boost-defaults",
+    "imath",
+    "libftdi1"
+   ],
+   "via": [
+    "libboost1.83-dev:powerpcspe (>= 1.83.0)",
+    "libboost-python1.83-dev:powerpcspe",
+    "libboost-test1.83-dev:powerpcspe"
+   ]
+  },
+  "cairomm1.16": {
+   "round": 11,
+   "needed_by": [
+    "gtkmm4.0",
+    "pangomm2.48",
+    "pavucontrol"
+   ],
+   "via": [
+    "libcairomm-1.16-dev:powerpcspe",
+    "libcairomm-1.16-dev:powerpcspe",
+    "libcairomm-1.16-dev:powerpcspe"
+   ]
+  },
+  "chafa": {
+   "round": 6,
+   "needed_by": [
+    "harfbuzz"
+   ],
+   "via": [
+    "libchafa-dev:powerpcspe"
+   ]
+  },
+  "check": {
+   "round": 2,
+   "needed_by": [
+    "libinput"
+   ],
+   "via": [
+    "check:powerpcspe"
+   ]
+  },
+  "chromaprint": {
+   "round": 10,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libchromaprint1:powerpcspe (>= 1.3.2)"
+   ]
+  },
+  "chromium": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "codec2": {
+   "round": 9,
+   "needed_by": [
+    "libheif"
+   ],
+   "via": [
+    "libcodec2-1.2:powerpcspe (>= 1.2.0)"
+   ]
+  },
+  "colord": {
+   "round": 9,
+   "needed_by": [
+    "geany",
+    "gtk+3.0",
+    "gtk4",
+    "libdecor-0",
+    "libinput",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libcolord2:powerpcspe (>= 0.1.10)",
+    "libcolord-dev:powerpcspe (>= 0.1.9)",
+    "libcolord-dev:powerpcspe",
+    "libcolord2:powerpcspe (>= 0.1.10)",
+    "libcolord2:powerpcspe (>= 0.1.10)",
+    "libcolord2:powerpcspe (>= 0.1.10)"
+   ]
+  },
+  "cpdb-libs": {
+   "round": 10,
+   "needed_by": [
+    "gtk4"
+   ],
+   "via": [
+    "libcpdb-dev:powerpcspe (>= 2.0~b5)"
+   ]
+  },
+  "cproto": {
+   "round": 14,
+   "needed_by": [
+    "mpfi"
+   ],
+   "via": [
+    "cproto:powerpcspe"
+   ]
+  },
+  "cracklib2": {
+   "round": 8,
+   "needed_by": [
+    "libpwquality",
+    "systemd"
+   ],
+   "via": [
+    "libcrack2-dev:powerpcspe",
+    "libcrack2:powerpcspe (>= 2.8.14)"
+   ]
+  },
+  "cups": {
+   "round": 6,
+   "needed_by": [
+    "openjdk-21"
+   ],
+   "via": [
+    "libcups2-dev:powerpcspe"
+   ]
+  },
+  "cython": {
+   "round": 10,
+   "needed_by": [
+    "pyyaml",
+    "rdma-core"
+   ],
+   "via": [
+    "cython3:powerpcspe",
+    "cython3:powerpcspe"
+   ]
+  },
+  "darts": {
+   "round": 12,
+   "needed_by": [
+    "opencc"
+   ],
+   "via": [
+    "darts:powerpcspe"
+   ]
+  },
+  "dbus-c++": {
+   "round": 13,
+   "needed_by": [
+    "libffado"
+   ],
+   "via": [
+    "libdbus-c++-bin:powerpcspe"
+   ]
+  },
+  "dbus-python": {
+   "round": 5,
+   "needed_by": [
+    "fprintd"
+   ],
+   "via": [
+    "python3-dbus:powerpcspe"
+   ]
+  },
+  "dconf": {
+   "round": 10,
+   "needed_by": [
+    "ibus"
+   ],
+   "via": [
+    "libdconf-dev:powerpcspe"
+   ]
+  },
+  "diffstat": {
+   "round": 2,
+   "needed_by": [
+    "llvm-toolchain-19"
+   ],
+   "via": [
+    "diffstat:powerpcspe"
+   ]
+  },
+  "ding-libs": {
+   "round": 6,
+   "needed_by": [
+    "tpm2-tss"
+   ],
+   "via": [
+    "libini-config-dev:powerpcspe"
+   ]
+  },
+  "djvulibre": {
+   "round": 2,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libdjvulibre-dev:powerpcspe (>= 3.5.22)"
+   ]
+  },
+  "double-conversion": {
+   "round": 12,
+   "needed_by": [
+    "libde265",
+    "poppler"
+   ],
+   "via": [
+    "libdouble-conversion3:powerpcspe (>= 2.0.0)",
+    "libdouble-conversion3:powerpcspe (>= 2.0.0)"
+   ]
+  },
+  "duktape": {
+   "round": 4,
+   "needed_by": [
+    "policykit-1"
+   ],
+   "via": [
+    "duktape-dev:powerpcspe"
+   ]
+  },
+  "elfutils": {
+   "round": 4,
+   "needed_by": [
+    "sysprof",
+    "systemtap"
+   ],
+   "via": [
+    "libdebuginfod-dev:powerpcspe",
+    "libdebuginfod-dev:powerpcspe"
+   ]
+  },
+  "enchant-2": {
+   "round": 3,
+   "needed_by": [
+    "mousepad"
+   ],
+   "via": [
+    "libenchant-2-dev:powerpcspe (>= 2.1.3)"
+   ]
+  },
+  "evince": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "evolution-data-server": {
+   "round": 2,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libebook1.2-dev:powerpcspe"
+   ]
+  },
+  "exiv2": {
+   "round": 21,
+   "needed_by": [
+    "gegl",
+    "gexiv2"
+   ],
+   "via": [
+    "libexiv2-dev:powerpcspe",
+    "libexiv2-dev:powerpcspe"
+   ]
+  },
+  "fcitx": {
+   "round": 8,
+   "needed_by": [
+    "libsdl2"
+   ],
+   "via": [
+    "fcitx-libs-dev:powerpcspe"
+   ]
+  },
+  "ffmpeg": {
+   "round": 5,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libavformat-dev:powerpcspe"
+   ]
+  },
+  "ffms2": {
+   "round": 20,
+   "needed_by": [
+    "x264"
+   ],
+   "via": [
+    "libffms2-dev:powerpcspe"
+   ]
+  },
+  "fftw3": {
+   "round": 4,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libfftw3-dev:powerpcspe"
+   ]
+  },
+  "firebird4.0": {
+   "round": 10,
+   "needed_by": [
+    "qt6-base"
+   ],
+   "via": [
+    "firebird-dev:powerpcspe"
+   ]
+  },
+  "flac": {
+   "round": 3,
+   "needed_by": [
+    "libsndfile",
+    "pavucontrol"
+   ],
+   "via": [
+    "libflac-dev:powerpcspe",
+    "libflac14:powerpcspe (>= 1.5.0)"
+   ]
+  },
+  "flite": {
+   "round": 9,
+   "needed_by": [
+    "webkit2gtk"
+   ],
+   "via": [
+    "flite1-dev:powerpcspe"
+   ]
+  },
+  "fmtlib": {
+   "round": 9,
+   "needed_by": [
+    "mariadb"
+   ],
+   "via": [
+    "libfmt-dev:powerpcspe (>= 10.1.1+ds1-4) | libfmt-dev:powerpcspe (< 10)"
+   ]
+  },
+  "fprintd": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "freeglut": {
+   "round": 5,
+   "needed_by": [
+    "tiff"
+   ],
+   "via": [
+    "freeglut3-dev:powerpcspe"
+   ]
+  },
+  "freeipmi": {
+   "round": 11,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "libipmimonitoring-dev:powerpcspe"
+   ]
+  },
+  "freetds": {
+   "round": 12,
+   "needed_by": [
+    "qtbase-opensource-src"
+   ],
+   "via": [
+    "freetds-dev:powerpcspe"
+   ]
+  },
+  "galculator": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "game-music-emu": {
+   "round": 13,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libgme0:powerpcspe (>= 0.5.5)"
+   ]
+  },
+  "gcc-14": {
+   "round": 2,
+   "needed_by": [
+    "chromium"
+   ],
+   "via": [
+    "lib32stdc++6:powerpcspe (>= 4.1.1)"
+   ]
+  },
+  "gcc-defaults": {
+   "round": 5,
+   "needed_by": [
+    "fftw3"
+   ],
+   "via": [
+    "gfortran:powerpcspe"
+   ]
+  },
+  "gcc-mingw-w64": {
+   "round": 10,
+   "needed_by": [
+    "samba"
+   ],
+   "via": [
+    "gcc-mingw-w64-i686-win32:powerpcspe"
+   ]
+  },
+  "gcr4": {
+   "round": 14,
+   "needed_by": [
+    "gnome-online-accounts"
+   ],
+   "via": [
+    "libgcr-4-dev:powerpcspe"
+   ]
+  },
+  "gdk-pixbuf": {
+   "round": 2,
+   "needed_by": [
+    "gtk+3.0"
+   ],
+   "via": [
+    "gir1.2-gdkpixbuf-2.0-dev:powerpcspe | gir1.2-gdkpixbuf-2.0-dev:powerpcspe"
+   ]
+  },
+  "geany": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "gegl": {
+   "round": 2,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "gegl:powerpcspe (>= 1:0.4.62)"
+   ]
+  },
+  "geocode-glib": {
+   "round": 11,
+   "needed_by": [
+    "evolution-data-server",
+    "libgweather4"
+   ],
+   "via": [
+    "libgeocode-glib-dev:powerpcspe (>= 3.26.3)",
+    "libgeocode-glib-dev:powerpcspe (>= 3.26.3)"
+   ]
+  },
+  "gexiv2": {
+   "round": 20,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libgexiv2-dev:powerpcspe"
+   ]
+  },
+  "gflags": {
+   "round": 12,
+   "needed_by": [
+    "jpeg-xl"
+   ],
+   "via": [
+    "libgflags-dev:powerpcspe"
+   ]
+  },
+  "ghostscript": {
+   "round": 14,
+   "needed_by": [
+    "evince",
+    "libspectre"
+   ],
+   "via": [
+    "libgs10:powerpcspe (>= 9.53.0~dfsg)",
+    "libgs-dev:powerpcspe (>= 9.53.0~)"
+   ]
+  },
+  "gimp": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "gjs": {
+   "round": 11,
+   "needed_by": [
+    "gtksourceview4"
+   ],
+   "via": [
+    "libgjs0g:powerpcspe (>= 1.64.0)"
+   ]
+  },
+  "glade": {
+   "round": 10,
+   "needed_by": [
+    "gtksourceview4"
+   ],
+   "via": [
+    "libgladeui-dev:powerpcspe (>= 3.9)"
+   ]
+  },
+  "glew": {
+   "round": 3,
+   "needed_by": [
+    "mesa-demos"
+   ],
+   "via": [
+    "libglew-dev:powerpcspe"
+   ]
+  },
+  "glib-networking": {
+   "round": 6,
+   "needed_by": [
+    "libsoup3"
+   ],
+   "via": [
+    "glib-networking:powerpcspe"
+   ]
+  },
+  "glib2.0": {
+   "round": 1,
+   "needed_by": [
+    "mousepad",
+    "ristretto"
+   ],
+   "via": [
+    "libglib2.0-dev:powerpcspe",
+    "libglib2.0-dev:powerpcspe"
+   ]
+  },
+  "glibc": {
+   "round": 3,
+   "needed_by": [
+    "chromium"
+   ],
+   "via": [
+    "libc6-i386:powerpcspe (>= 2.38)"
+   ]
+  },
+  "glibmm2.4": {
+   "round": 9,
+   "needed_by": [
+    "jack-audio-connection-kit"
+   ],
+   "via": [
+    "libglibmm-2.4-1t64:powerpcspe (>= 2.66.7)"
+   ]
+  },
+  "glibmm2.68": {
+   "round": 9,
+   "needed_by": [
+    "gtkmm4.0",
+    "pavucontrol"
+   ],
+   "via": [
+    "libglibmm-2.68-dev:powerpcspe (>= 2.75.0)",
+    "libglibmm-2.68-dev:powerpcspe (>= 2.75.0)"
+   ]
+  },
+  "glslang": {
+   "round": 24,
+   "needed_by": [
+    "libplacebo"
+   ],
+   "via": [
+    "glslang-dev:powerpcspe"
+   ]
+  },
+  "gnome-desktop": {
+   "round": 9,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libgnome-desktop-3-dev:powerpcspe"
+   ]
+  },
+  "gnome-online-accounts": {
+   "round": 9,
+   "needed_by": [
+    "evolution-data-server"
+   ],
+   "via": [
+    "libgoa-1.0-dev:powerpcspe (>= 3.8)"
+   ]
+  },
+  "gobject-introspection": {
+   "round": 1,
+   "needed_by": [
+    "evince",
+    "gimp",
+    "network-manager",
+    "udisks2"
+   ],
+   "via": [
+    "dh-sequence-gir:powerpcspe | dh-sequence-gir:powerpcspe",
+    "dh-sequence-gir:powerpcspe | dh-sequence-gir:powerpcspe",
+    "dh-sequence-gir:powerpcspe | dh-sequence-gir:powerpcspe",
+    "dh-sequence-gir:powerpcspe | dh-sequence-gir:powerpcspe"
+   ]
+  },
+  "golang-1.24": {
+   "round": 7,
+   "needed_by": [
+    "golang-github-evanw-esbuild"
+   ],
+   "via": [
+    "golang-1.24-go:powerpcspe"
+   ]
+  },
+  "golang-defaults": {
+   "round": 6,
+   "needed_by": [
+    "golang-github-evanw-esbuild"
+   ],
+   "via": [
+    "golang-any:powerpcspe (>= 2:1.13~)"
+   ]
+  },
+  "golang-github-evanw-esbuild": {
+   "round": 5,
+   "needed_by": [
+    "chromium"
+   ],
+   "via": [
+    "esbuild:powerpcspe"
+   ]
+  },
+  "googletest": {
+   "round": 12,
+   "needed_by": [
+    "snappy"
+   ],
+   "via": [
+    "libgtest-dev:powerpcspe"
+   ]
+  },
+  "gpgme1.0": {
+   "round": 8,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libgpgmepp6t64:powerpcspe (>= 1.24.2)"
+   ]
+  },
+  "graphene": {
+   "round": 8,
+   "needed_by": [
+    "gst-plugins-base1.0"
+   ],
+   "via": [
+    "libgraphene-1.0-dev:powerpcspe"
+   ]
+  },
+  "graphite2": {
+   "round": 6,
+   "needed_by": [
+    "pango1.0"
+   ],
+   "via": [
+    "libgraphite2-dev:powerpcspe"
+   ]
+  },
+  "graphviz": {
+   "round": 5,
+   "needed_by": [
+    "vala"
+   ],
+   "via": [
+    "libgraphviz-dev:powerpcspe (>= 2.16)"
+   ]
+  },
+  "gsettings-desktop-schemas": {
+   "round": 1,
+   "needed_by": [
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "gsettings-desktop-schemas-dev:powerpcspe"
+   ]
+  },
+  "gspell": {
+   "round": 2,
+   "needed_by": [
+    "mousepad"
+   ],
+   "via": [
+    "libgspell-1-dev:powerpcspe"
+   ]
+  },
+  "gst-plugins-base1.0": {
+   "round": 6,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libgstreamer-plugins-base1.0-dev:powerpcspe"
+   ]
+  },
+  "gst-plugins-good1.0": {
+   "round": 11,
+   "needed_by": [
+    "glade"
+   ],
+   "via": [
+    "gstreamer1.0-plugins-good:powerpcspe"
+   ]
+  },
+  "gstreamer1.0": {
+   "round": 5,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libgstreamer1.0-dev:powerpcspe"
+   ]
+  },
+  "gtk+2.0": {
+   "round": 7,
+   "needed_by": [
+    "vala"
+   ],
+   "via": [
+    "libgtk2.0-0t64:powerpcspe (>= 2.8.0)"
+   ]
+  },
+  "gtk+3.0": {
+   "round": 1,
+   "needed_by": [
+    "galculator",
+    "geany"
+   ],
+   "via": [
+    "libgtk-3-dev:powerpcspe",
+    "libgtk-3-dev:powerpcspe"
+   ]
+  },
+  "gtk4": {
+   "round": 8,
+   "needed_by": [
+    "gtkmm4.0",
+    "pavucontrol"
+   ],
+   "via": [
+    "libgtk-4-dev:powerpcspe (>= 4.18)",
+    "libgtk-4-dev:powerpcspe (>= 4.18)"
+   ]
+  },
+  "gtkmm4.0": {
+   "round": 7,
+   "needed_by": [
+    "pavucontrol"
+   ],
+   "via": [
+    "libgtkmm-4.0-dev:powerpcspe"
+   ]
+  },
+  "gtksourceview4": {
+   "round": 9,
+   "needed_by": [
+    "mousepad"
+   ],
+   "via": [
+    "libgtksourceview-4-dev:powerpcspe"
+   ]
+  },
+  "gts": {
+   "round": 6,
+   "needed_by": [
+    "vala"
+   ],
+   "via": [
+    "libgts-0.7-5t64:powerpcspe (>= 0.7.6)"
+   ]
+  },
+  "guile-3.0": {
+   "round": 11,
+   "needed_by": [
+    "graphviz"
+   ],
+   "via": [
+    "guile-3.0-dev:powerpcspe"
+   ]
+  },
+  "harfbuzz": {
+   "round": 5,
+   "needed_by": [
+    "avahi",
+    "evince",
+    "evolution-data-server",
+    "galculator",
+    "geany",
+    "libcanberra",
+    "libdecor-0",
+    "libfm",
+    "libinput",
+    "mousepad",
+    "pango1.0",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "gir1.2-harfbuzz-0.0-dev:powerpcspe (>= 8.4.0) | gir1.2-harfbuzz-0.0-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)",
+    "libharfbuzz-dev:powerpcspe (>= 8.4.0)"
+   ]
+  },
+  "hdf5": {
+   "round": 12,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "hdf5-helpers:powerpcspe"
+   ]
+  },
+  "hfst-ospell": {
+   "round": 8,
+   "needed_by": [
+    "enchant-2",
+    "libvoikko"
+   ],
+   "via": [
+    "libhfstospell11:powerpcspe (>= 0.5.4)",
+    "hfst-ospell-dev:powerpcspe"
+   ]
+  },
+  "hidapi": {
+   "round": 13,
+   "needed_by": [
+    "glade",
+    "gtksourceview4",
+    "libhandy-1",
+    "libmanette",
+    "libxfce4ui",
+    "webkit2gtk"
+   ],
+   "via": [
+    "libhidapi-hidraw0:powerpcspe (>= 0.13.0)",
+    "libhidapi-hidraw0:powerpcspe (>= 0.13.0)",
+    "libhidapi-hidraw0:powerpcspe (>= 0.13.0)",
+    "libhidapi-dev:powerpcspe",
+    "libhidapi-hidraw0:powerpcspe (>= 0.13.0)",
+    "libhidapi-dev:powerpcspe"
+   ]
+  },
+  "highway": {
+   "round": 12,
+   "needed_by": [
+    "chromaprint",
+    "libheif",
+    "webkit2gtk"
+   ],
+   "via": [
+    "libhwy1t64:powerpcspe (>= 1.0.0)",
+    "libhwy1t64:powerpcspe (>= 1.0.0)",
+    "libhwy-dev:powerpcspe"
+   ]
+  },
+  "hm": {
+   "round": 32,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "hm:powerpcspe"
+   ]
+  },
+  "hspell": {
+   "round": 4,
+   "needed_by": [
+    "enchant-2"
+   ],
+   "via": [
+    "hspell:powerpcspe (>= 0.7-2)"
+   ]
+  },
+  "http-parser": {
+   "round": 6,
+   "needed_by": [
+    "gcc-14",
+    "libgit2"
+   ],
+   "via": [
+    "libhttp-parser2.9:powerpcspe (>= 2.1)",
+    "libhttp-parser-dev:powerpcspe"
+   ]
+  },
+  "hunspell": {
+   "round": 5,
+   "needed_by": [
+    "enchant-2"
+   ],
+   "via": [
+    "libhunspell-dev:powerpcspe (>= 1.1.5-2)"
+   ]
+  },
+  "hwloc": {
+   "round": 8,
+   "needed_by": [
+    "mpi-defaults",
+    "mpich"
+   ],
+   "via": [
+    "libhwloc15:powerpcspe (>= 2.12.0)",
+    "libhwloc-dev:powerpcspe"
+   ]
+  },
+  "hyphen": {
+   "round": 10,
+   "needed_by": [
+    "webkit2gtk"
+   ],
+   "via": [
+    "libhyphen-dev:powerpcspe"
+   ]
+  },
+  "ibus": {
+   "round": 8,
+   "needed_by": [
+    "qrencode"
+   ],
+   "via": [
+    "libibus-1.0-dev:powerpcspe"
+   ]
+  },
+  "imath": {
+   "round": 6,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libimath-3-1-29t64:powerpcspe (>= 3.1.12)"
+   ]
+  },
+  "imlib2": {
+   "round": 14,
+   "needed_by": [
+    "libcaca"
+   ],
+   "via": [
+    "libimlib2-dev:powerpcspe"
+   ]
+  },
+  "isl": {
+   "round": 8,
+   "needed_by": [
+    "gcc-14"
+   ],
+   "via": [
+    "libisl-dev:powerpcspe (>= 0.20)"
+   ]
+  },
+  "jack-audio-connection-kit": {
+   "round": 7,
+   "needed_by": [
+    "mpg123"
+   ],
+   "via": [
+    "libjack-dev:powerpcspe | libjack-dev:powerpcspe"
+   ]
+  },
+  "jam": {
+   "round": 11,
+   "needed_by": [
+    "argyll"
+   ],
+   "via": [
+    "jam:powerpcspe"
+   ]
+  },
+  "java-common": {
+   "round": 4,
+   "needed_by": [
+    "libjpeg-turbo"
+   ],
+   "via": [
+    "default-jdk:powerpcspe"
+   ]
+  },
+  "javatools": {
+   "round": 5,
+   "needed_by": [
+    "z3",
+    "libphonenumber"
+   ],
+   "via": [
+    "dh-sequence-javahelper:powerpcspe | dh-sequence-javahelper:powerpcspe",
+    "dh-sequence-javahelper:powerpcspe | dh-sequence-javahelper:powerpcspe"
+   ]
+  },
+  "jbigkit": {
+   "round": 5,
+   "needed_by": [
+    "djvulibre",
+    "gdk-pixbuf",
+    "gtk+3.0",
+    "lcms2"
+   ],
+   "via": [
+    "libjbig-dev:powerpcspe",
+    "libjbig-dev:powerpcspe",
+    "libjbig-dev:powerpcspe",
+    "libjbig-dev:powerpcspe"
+   ]
+  },
+  "jpeg-xl": {
+   "round": 11,
+   "needed_by": [
+    "chromaprint",
+    "libheif",
+    "webkit2gtk"
+   ],
+   "via": [
+    "libjxl0.11:powerpcspe (>= 0.8.0)",
+    "libjxl0.11:powerpcspe (>= 0.8.0)",
+    "libjxl-dev:powerpcspe"
+   ]
+  },
+  "json-glib": {
+   "round": 3,
+   "needed_by": [
+    "bluez",
+    "fprintd",
+    "libgusb"
+   ],
+   "via": [
+    "libjson-glib-dev:powerpcspe (>= 1.0.4)",
+    "libjson-glib-1.0-0:powerpcspe (>= 1.5.2)",
+    "libjson-glib-dev:powerpcspe"
+   ]
+  },
+  "judy": {
+   "round": 10,
+   "needed_by": [
+    "mariadb"
+   ],
+   "via": [
+    "libjudy-dev:powerpcspe"
+   ]
+  },
+  "kf6-extra-cmake-modules": {
+   "round": 9,
+   "needed_by": [
+    "fcitx"
+   ],
+   "via": [
+    "extra-cmake-modules:powerpcspe"
+   ]
+  },
+  "kvazaar": {
+   "round": 20,
+   "needed_by": [
+    "libheif"
+   ],
+   "via": [
+    "libkvazaar-dev:powerpcspe"
+   ]
+  },
+  "ladspa-sdk": {
+   "round": 27,
+   "needed_by": [
+    "rubberband"
+   ],
+   "via": [
+    "ladspa-sdk:powerpcspe"
+   ]
+  },
+  "lame": {
+   "round": 4,
+   "needed_by": [
+    "pavucontrol"
+   ],
+   "via": [
+    "libmp3lame0:powerpcspe (>= 3.100)"
+   ]
+  },
+  "lapack": {
+   "round": 9,
+   "needed_by": [
+    "boost1.83",
+    "lerc"
+   ],
+   "via": [
+    "libblas3:powerpcspe | libblas.so.3:powerpcspe | libblas.so.3:powerpcspe",
+    "libblas3:powerpcspe | libblas.so.3:powerpcspe | libblas.so.3:powerpcspe"
+   ]
+  },
+  "lcms2": {
+   "round": 4,
+   "needed_by": [
+    "babl",
+    "gegl",
+    "gimp"
+   ],
+   "via": [
+    "liblcms2-dev:powerpcspe (>= 2.8)",
+    "liblcms2-dev:powerpcspe",
+    "liblcms2-2:powerpcspe (>= 2.8)"
+   ]
+  },
+  "lensfun": {
+   "round": 22,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "liblensfun-dev:powerpcspe"
+   ]
+  },
+  "leptonlib": {
+   "round": 28,
+   "needed_by": [
+    "kvazaar",
+    "tesseract"
+   ],
+   "via": [
+    "libleptonica6:powerpcspe (>= 1.75.3)",
+    "libleptonica-dev:powerpcspe (>= 1.75.3)"
+   ]
+  },
+  "lerc": {
+   "round": 7,
+   "needed_by": [
+    "djvulibre",
+    "gdk-pixbuf",
+    "gtk+3.0",
+    "lcms2",
+    "libwebp",
+    "openjdk-21"
+   ],
+   "via": [
+    "liblerc4:powerpcspe (>= 3.0)",
+    "liblerc4:powerpcspe (>= 3.0)",
+    "liblerc4:powerpcspe (>= 3.0)",
+    "liblerc4:powerpcspe (>= 3.0)",
+    "liblerc4:powerpcspe (>= 3.0)",
+    "liblerc4:powerpcspe (>= 3.0)"
+   ]
+  },
+  "level-zero": {
+   "round": 12,
+   "needed_by": [
+    "boost1.83",
+    "fftw3"
+   ],
+   "via": [
+    "libze1:powerpcspe (>= 1.20.6)",
+    "libze1:powerpcspe (>= 1.20.6)"
+   ]
+  },
+  "libadwaita-1": {
+   "round": 10,
+   "needed_by": [
+    "gnome-online-accounts"
+   ],
+   "via": [
+    "libadwaita-1-dev:powerpcspe (>= 1.6~beta)"
+   ]
+  },
+  "libaec": {
+   "round": 13,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "libaec-dev:powerpcspe"
+   ]
+  },
+  "libass": {
+   "round": 21,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libass9:powerpcspe (>= 1:0.15.0)"
+   ]
+  },
+  "libatasmart": {
+   "round": 2,
+   "needed_by": [
+    "udisks2"
+   ],
+   "via": [
+    "libatasmart-dev:powerpcspe (>= 0.17)"
+   ]
+  },
+  "libavc1394": {
+   "round": 14,
+   "needed_by": [
+    "glade"
+   ],
+   "via": [
+    "libavc1394-0:powerpcspe (>= 0.5.3)"
+   ]
+  },
+  "libavif": {
+   "round": 7,
+   "needed_by": [
+    "chafa"
+   ],
+   "via": [
+    "libavif-dev:powerpcspe"
+   ]
+  },
+  "libb2": {
+   "round": 12,
+   "needed_by": [
+    "qt6-base"
+   ],
+   "via": [
+    "libb2-dev:powerpcspe"
+   ]
+  },
+  "libb64": {
+   "round": 16,
+   "needed_by": [
+    "libjwt",
+    "slurm-wlm"
+   ],
+   "via": [
+    "libb64-dev:powerpcspe",
+    "libb64-0d:powerpcspe (>= 1.2)"
+   ]
+  },
+  "libbluray": {
+   "round": 8,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libbluray2:powerpcspe (>= 1:0.2.2)"
+   ]
+  },
+  "libbs2b": {
+   "round": 22,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libbs2b0:powerpcspe (>= 3.1.0+dfsg)"
+   ]
+  },
+  "libcaca": {
+   "round": 13,
+   "needed_by": [
+    "gst-plugins-good1.0"
+   ],
+   "via": [
+    "libcaca-dev:powerpcspe"
+   ]
+  },
+  "libcamera": {
+   "round": 10,
+   "needed_by": [
+    "pipewire"
+   ],
+   "via": [
+    "libcamera-dev:powerpcspe (>= 0.2.0)"
+   ]
+  },
+  "libcanberra": {
+   "round": 3,
+   "needed_by": [
+    "evolution-data-server"
+   ],
+   "via": [
+    "libcanberra-gtk3-dev:powerpcspe (>= 0.25)"
+   ]
+  },
+  "libcdio": {
+   "round": 30,
+   "needed_by": [
+    "kvazaar",
+    "libcdio-paranoia"
+   ],
+   "via": [
+    "libcdio19t64:powerpcspe (>= 2.1.0)",
+    "libcdio-dev:powerpcspe"
+   ]
+  },
+  "libcdio-paranoia": {
+   "round": 29,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libcdio-cdda2t64:powerpcspe (>= 10.2+2.0.0)"
+   ]
+  },
+  "libcloudproviders": {
+   "round": 8,
+   "needed_by": [
+    "avahi",
+    "evince",
+    "evolution-data-server",
+    "galculator",
+    "geany",
+    "libcanberra",
+    "libdecor-0",
+    "libfm",
+    "libinput",
+    "mousepad",
+    "pcmanfm",
+    "pulseaudio",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)",
+    "libcloudproviders-dev:powerpcspe (>= 0.3.2)"
+   ]
+  },
+  "libconfig": {
+   "round": 12,
+   "needed_by": [
+    "libffado"
+   ],
+   "via": [
+    "libconfig++-dev:powerpcspe"
+   ]
+  },
+  "libconfuse": {
+   "round": 8,
+   "needed_by": [
+    "libftdi1"
+   ],
+   "via": [
+    "libconfuse-dev:powerpcspe"
+   ]
+  },
+  "libcrypto++": {
+   "round": 21,
+   "needed_by": [
+    "libheif"
+   ],
+   "via": [
+    "libcrypto++8t64:powerpcspe (>= 8.9.0)"
+   ]
+  },
+  "libdatrie": {
+   "round": 7,
+   "needed_by": [
+    "avahi",
+    "evince",
+    "evolution-data-server",
+    "galculator",
+    "geany",
+    "libcanberra",
+    "libdecor-0",
+    "libfm",
+    "libinput",
+    "libthai",
+    "mousepad",
+    "pango1.0",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe",
+    "libdatrie-dev:powerpcspe"
+   ]
+  },
+  "libdbusmenu": {
+   "round": 9,
+   "needed_by": [
+    "ibus"
+   ],
+   "via": [
+    "libdbusmenu-glib-dev:powerpcspe"
+   ]
+  },
+  "libdc1394": {
+   "round": 31,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libdc1394-25:powerpcspe (>= 2.2.6)"
+   ]
+  },
+  "libde265": {
+   "round": 11,
+   "needed_by": [
+    "glibc",
+    "libgd2",
+    "vala"
+   ],
+   "via": [
+    "libde265-0:powerpcspe (>= 1.0.7)",
+    "libde265-0:powerpcspe (>= 1.0.7)",
+    "libde265-0:powerpcspe (>= 1.0.7)"
+   ]
+  },
+  "libdecor-0": {
+   "round": 1,
+   "needed_by": [
+    "mesa-demos"
+   ],
+   "via": [
+    "libdecor-0-dev:powerpcspe"
+   ]
+  },
+  "libdeflate": {
+   "round": 8,
+   "needed_by": [
+    "djvulibre",
+    "gdk-pixbuf",
+    "gtk+2.0",
+    "gtk+3.0",
+    "lcms2",
+    "libwebp",
+    "openjdk-21",
+    "poppler"
+   ],
+   "via": [
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe",
+    "libdeflate-dev:powerpcspe"
+   ]
+  },
+  "libdex": {
+   "round": 5,
+   "needed_by": [
+    "sysprof"
+   ],
+   "via": [
+    "libdex-dev:powerpcspe (>= 0.9)"
+   ]
+  },
+  "libdrm": {
+   "round": 3,
+   "needed_by": [
+    "x11-utils"
+   ],
+   "via": [
+    "libdrm-intel1:powerpcspe (>= 2.4.121)"
+   ]
+  },
+  "libdvdnav": {
+   "round": 11,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libdvdnav4:powerpcspe (>= 6.1.0)"
+   ]
+  },
+  "libdvdread": {
+   "round": 12,
+   "needed_by": [
+    "gegl",
+    "libdvdnav"
+   ],
+   "via": [
+    "libdvdread8t64:powerpcspe (>= 6.1.0)",
+    "libdvdread-dev:powerpcspe"
+   ]
+  },
+  "libebur128": {
+   "round": 12,
+   "needed_by": [
+    "pipewire"
+   ],
+   "via": [
+    "libebur128-dev:powerpcspe"
+   ]
+  },
+  "libepoxy": {
+   "round": 3,
+   "needed_by": [
+    "galculator",
+    "geany",
+    "libdecor-0",
+    "libfm",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk",
+    "xorg-server"
+   ],
+   "via": [
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe (>= 1.0)",
+    "libepoxy-dev:powerpcspe"
+   ]
+  },
+  "libfabric": {
+   "round": 8,
+   "needed_by": [
+    "fftw3"
+   ],
+   "via": [
+    "libfabric1:powerpcspe (>= 1.17.0)"
+   ]
+  },
+  "libffado": {
+   "round": 8,
+   "needed_by": [
+    "jack-audio-connection-kit"
+   ],
+   "via": [
+    "libffado-dev:powerpcspe"
+   ]
+  },
+  "libfm": {
+   "round": 1,
+   "needed_by": [
+    "pcmanfm"
+   ],
+   "via": [
+    "libfm-gtk3-dev:powerpcspe"
+   ]
+  },
+  "libfprint": {
+   "round": 1,
+   "needed_by": [
+    "fprintd"
+   ],
+   "via": [
+    "libfprint-2-dev:powerpcspe (>= 1:1.94.9)"
+   ]
+  },
+  "libftdi1": {
+   "round": 5,
+   "needed_by": [
+    "systemd",
+    "tpm2-tss"
+   ],
+   "via": [
+    "libftdi1-2:powerpcspe (>= 1.2)",
+    "libftdi1-dev:powerpcspe"
+   ]
+  },
+  "libgav1": {
+   "round": 10,
+   "needed_by": [
+    "chafa",
+    "libgd2",
+    "vala"
+   ],
+   "via": [
+    "libgav1-1:powerpcspe (>= 0.18.0)",
+    "libgav1-1:powerpcspe (>= 0.18.0)",
+    "libgav1-1:powerpcspe (>= 0.18.0)"
+   ]
+  },
+  "libgc": {
+   "round": 8,
+   "needed_by": [
+    "postgresql-17"
+   ],
+   "via": [
+    "libgc1:powerpcspe (>= 1:7.2d)"
+   ]
+  },
+  "libgd2": {
+   "round": 4,
+   "needed_by": [
+    "glibc"
+   ],
+   "via": [
+    "libgd-dev:powerpcspe"
+   ]
+  },
+  "libgit2": {
+   "round": 5,
+   "needed_by": [
+    "gcc-14"
+   ],
+   "via": [
+    "libgit2-1.9:powerpcspe (>= 1.9.0)"
+   ]
+  },
+  "libglu": {
+   "round": 4,
+   "needed_by": [
+    "glew",
+    "mesa-demos"
+   ],
+   "via": [
+    "libglu1-mesa-dev:powerpcspe | libglu-dev:powerpcspe | libglu-dev:powerpcspe",
+    "libglu1-mesa-dev:powerpcspe | libglu-dev:powerpcspe | libglu-dev:powerpcspe"
+   ]
+  },
+  "libgphoto2": {
+   "round": 12,
+   "needed_by": [
+    "colord",
+    "sane-backends"
+   ],
+   "via": [
+    "libgphoto2-6t64:powerpcspe (>= 2.5.10)",
+    "libgphoto2-dev:powerpcspe"
+   ]
+  },
+  "libgsm": {
+   "round": 10,
+   "needed_by": [
+    "libheif"
+   ],
+   "via": [
+    "libgsm1:powerpcspe (>= 1.0.18)"
+   ]
+  },
+  "libgtop2": {
+   "round": 11,
+   "needed_by": [
+    "libxfce4ui"
+   ],
+   "via": [
+    "libgtop2-dev:powerpcspe"
+   ]
+  },
+  "libgudev": {
+   "round": 3,
+   "needed_by": [
+    "libwacom",
+    "xserver-xorg-input-libinput"
+   ],
+   "via": [
+    "libgudev-1.0-dev:powerpcspe",
+    "libgudev-1.0-0:powerpcspe (>= 146)"
+   ]
+  },
+  "libgusb": {
+   "round": 2,
+   "needed_by": [
+    "fprintd"
+   ],
+   "via": [
+    "libgusb-dev:powerpcspe"
+   ]
+  },
+  "libgweather4": {
+   "round": 10,
+   "needed_by": [
+    "evolution-data-server"
+   ],
+   "via": [
+    "libgweather-4-dev:powerpcspe (>= 4.1)"
+   ]
+  },
+  "libgxps": {
+   "round": 10,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libgxps-dev:powerpcspe (>= 0.2.1)"
+   ]
+  },
+  "libhandy-1": {
+   "round": 11,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libhandy-1-dev:powerpcspe (>= 1.5.90)"
+   ]
+  },
+  "libheif": {
+   "round": 8,
+   "needed_by": [
+    "glibc",
+    "graphviz"
+   ],
+   "via": [
+    "libheif1:powerpcspe (>= 1.3.2)",
+    "libheif1:powerpcspe (>= 1.3.2)"
+   ]
+  },
+  "libiberty": {
+   "round": 8,
+   "needed_by": [
+    "libpaper"
+   ],
+   "via": [
+    "libiberty-dev:powerpcspe"
+   ]
+  },
+  "libical3": {
+   "round": 6,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libical-dev:powerpcspe"
+   ]
+  },
+  "libid3tag": {
+   "round": 15,
+   "needed_by": [
+    "imlib2",
+    "libcaca"
+   ],
+   "via": [
+    "libid3tag0-dev:powerpcspe",
+    "libid3tag0-dev:powerpcspe"
+   ]
+  },
+  "libiec61883": {
+   "round": 10,
+   "needed_by": [
+    "jack-audio-connection-kit"
+   ],
+   "via": [
+    "libiec61883-0:powerpcspe (>= 1.2.0)"
+   ]
+  },
+  "libieee1284": {
+   "round": 13,
+   "needed_by": [
+    "colord",
+    "sane-backends"
+   ],
+   "via": [
+    "libieee1284-3t64:powerpcspe (>= 0.2.11)",
+    "libieee1284-3-dev:powerpcspe"
+   ]
+  },
+  "libimagequant": {
+   "round": 9,
+   "needed_by": [
+    "glibc",
+    "graphviz",
+    "vala"
+   ],
+   "via": [
+    "libimagequant0:powerpcspe (>= 2.11.10)",
+    "libimagequant0:powerpcspe (>= 2.11.10)",
+    "libimagequant0:powerpcspe (>= 2.11.10)"
+   ]
+  },
+  "libinih": {
+   "round": 22,
+   "needed_by": [
+    "exiv2",
+    "gexiv2"
+   ],
+   "via": [
+    "libinih-dev:powerpcspe",
+    "libinireader0:powerpcspe (>= 48)"
+   ]
+  },
+  "libinput": {
+   "round": 1,
+   "needed_by": [
+    "xserver-xorg-input-libinput"
+   ],
+   "via": [
+    "libinput-dev:powerpcspe"
+   ]
+  },
+  "libjpeg-turbo": {
+   "round": 3,
+   "needed_by": [
+    "djvulibre",
+    "evince",
+    "gdk-pixbuf",
+    "gtk+3.0"
+   ],
+   "via": [
+    "libjpeg-dev:powerpcspe | libjpeg-dev:powerpcspe",
+    "libjpeg-dev:powerpcspe | libjpeg-dev:powerpcspe",
+    "libjpeg-dev:powerpcspe | libjpeg-dev:powerpcspe",
+    "libjpeg-dev:powerpcspe | libjpeg-dev:powerpcspe"
+   ]
+  },
+  "libjwt": {
+   "round": 15,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "libjwt-dev:powerpcspe"
+   ]
+  },
+  "libmanette": {
+   "round": 12,
+   "needed_by": [
+    "glade",
+    "gtksourceview4",
+    "libhandy-1"
+   ],
+   "via": [
+    "libmanette-0.2-0:powerpcspe (>= 0.1.2)",
+    "libmanette-0.2-0:powerpcspe (>= 0.1.2)",
+    "libmanette-0.2-0:powerpcspe (>= 0.1.2)"
+   ]
+  },
+  "libmbim": {
+   "round": 4,
+   "needed_by": [
+    "modemmanager"
+   ],
+   "via": [
+    "libmbim-glib-dev:powerpcspe (>= 1.32~)"
+   ]
+  },
+  "libmysofa": {
+   "round": 9,
+   "needed_by": [
+    "openal-soft"
+   ],
+   "via": [
+    "libmysofa-dev:powerpcspe"
+   ]
+  },
+  "libnotify": {
+   "round": 11,
+   "needed_by": [
+    "ibus"
+   ],
+   "via": [
+    "libnotify-dev:powerpcspe"
+   ]
+  },
+  "liboauth": {
+   "round": 12,
+   "needed_by": [
+    "evolution-data-server"
+   ],
+   "via": [
+    "liboauth-dev:powerpcspe (>= 0.9.4)"
+   ]
+  },
+  "libogg": {
+   "round": 4,
+   "needed_by": [
+    "flac",
+    "libsndfile"
+   ],
+   "via": [
+    "libogg-dev:powerpcspe",
+    "libogg-dev:powerpcspe"
+   ]
+  },
+  "libopenmpt": {
+   "round": 14,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libopenmpt0t64:powerpcspe (>= 0.3.0)"
+   ]
+  },
+  "libpaper": {
+   "round": 7,
+   "needed_by": [
+    "cups"
+   ],
+   "via": [
+    "libpaper-dev:powerpcspe"
+   ]
+  },
+  "libpfm4": {
+   "round": 10,
+   "needed_by": [
+    "postgresql-17"
+   ],
+   "via": [
+    "libpfm4:powerpcspe"
+   ]
+  },
+  "libpgm": {
+   "round": 19,
+   "needed_by": [
+    "zeromq3"
+   ],
+   "via": [
+    "libpgm-dev:powerpcspe (>= 5.2.122~dfsg)"
+   ]
+  },
+  "libphonenumber": {
+   "round": 7,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libphonenumber8t64-protobuf32:powerpcspe | libphonenumber8t64-protobuf32:powerpcspe"
+   ]
+  },
+  "libplacebo": {
+   "round": 23,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libplacebo349:powerpcspe (>= 7.349.0)"
+   ]
+  },
+  "libproxy": {
+   "round": 7,
+   "needed_by": [
+    "glib-networking",
+    "libsoup3"
+   ],
+   "via": [
+    "libproxy-dev:powerpcspe (>= 0.5)",
+    "libproxy1v5:powerpcspe (>= 0.5.3)"
+   ]
+  },
+  "libpsm2": {
+   "round": 11,
+   "needed_by": [
+    "boost1.83",
+    "fftw3",
+    "mpich"
+   ],
+   "via": [
+    "libpsm2-2:powerpcspe (>= 10.3-37)",
+    "libpsm2-2:powerpcspe (>= 10.3-37)",
+    "libpsm2-2:powerpcspe (>= 11.2.68)"
+   ]
+  },
+  "libpwquality": {
+   "round": 7,
+   "needed_by": [
+    "systemd"
+   ],
+   "via": [
+    "libpwquality-dev:powerpcspe"
+   ]
+  },
+  "libqmi": {
+   "round": 5,
+   "needed_by": [
+    "modemmanager"
+   ],
+   "via": [
+    "libqmi-glib-dev:powerpcspe (>= 1.36~)"
+   ]
+  },
+  "libqrtr-glib": {
+   "round": 6,
+   "needed_by": [
+    "libqmi",
+    "modemmanager"
+   ],
+   "via": [
+    "libqrtr-glib-dev:powerpcspe (>= 1.0.0)",
+    "libqrtr-glib0:powerpcspe (>= 1.0.0)"
+   ]
+  },
+  "librabbitmq": {
+   "round": 15,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "librabbitmq4:powerpcspe (>= 0.6.0)"
+   ]
+  },
+  "libraw": {
+   "round": 10,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libraw23t64:powerpcspe (>= 0.16.0)"
+   ]
+  },
+  "libraw1394": {
+   "round": 11,
+   "needed_by": [
+    "libiec61883"
+   ],
+   "via": [
+    "libraw1394-dev:powerpcspe"
+   ]
+  },
+  "librdkafka": {
+   "round": 17,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "librdkafka-dev:powerpcspe"
+   ]
+  },
+  "libreoffice": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "librest": {
+   "round": 13,
+   "needed_by": [
+    "evolution-data-server"
+   ],
+   "via": [
+    "librest-dev:powerpcspe (>= 0.7)"
+   ]
+  },
+  "librist": {
+   "round": 16,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "librist4:powerpcspe (>= 0.2.6+dfsg)"
+   ]
+  },
+  "librsvg": {
+   "round": 8,
+   "needed_by": [
+    "vala"
+   ],
+   "via": [
+    "librsvg2-2:powerpcspe (>= 2.14.4)"
+   ]
+  },
+  "libsamplerate": {
+   "round": 9,
+   "needed_by": [
+    "qrencode"
+   ],
+   "via": [
+    "libsamplerate0-dev:powerpcspe"
+   ]
+  },
+  "libsdl2": {
+   "round": 7,
+   "needed_by": [
+    "qrencode"
+   ],
+   "via": [
+    "libsdl2-dev:powerpcspe | libsdl2-dev:powerpcspe"
+   ]
+  },
+  "libsecret": {
+   "round": 5,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libsecret-1-dev:powerpcspe"
+   ]
+  },
+  "libshout": {
+   "round": 15,
+   "needed_by": [
+    "glade",
+    "gst-plugins-good1.0"
+   ],
+   "via": [
+    "libshout3:powerpcspe (>= 2.4.6)",
+    "libshout-dev:powerpcspe"
+   ]
+  },
+  "libsigc++-2.0": {
+   "round": 10,
+   "needed_by": [
+    "glibmm2.4"
+   ],
+   "via": [
+    "libsigc++-2.0-dev:powerpcspe (>= 2.9.1)"
+   ]
+  },
+  "libsigc++-3.0": {
+   "round": 10,
+   "needed_by": [
+    "glibmm2.68",
+    "gtkmm4.0"
+   ],
+   "via": [
+    "libsigc++-3.0-dev:powerpcspe",
+    "libsigc++-3.0-dev:powerpcspe"
+   ]
+  },
+  "libsndfile": {
+   "round": 2,
+   "needed_by": [
+    "pavucontrol"
+   ],
+   "via": [
+    "libsndfile1:powerpcspe (>= 1.0.20)"
+   ]
+  },
+  "libsodium": {
+   "round": 14,
+   "needed_by": [
+    "graphviz"
+   ],
+   "via": [
+    "libsodium-dev:powerpcspe"
+   ]
+  },
+  "libsoup3": {
+   "round": 4,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libsoup-3.0-dev:powerpcspe (>= 3.1.1)"
+   ]
+  },
+  "libspectre": {
+   "round": 13,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libspectre-dev:powerpcspe (>= 0.2.0)"
+   ]
+  },
+  "libspiro": {
+   "round": 12,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libspiro1:powerpcspe (>= 20190731)"
+   ]
+  },
+  "libteam": {
+   "round": 4,
+   "needed_by": [
+    "network-manager"
+   ],
+   "via": [
+    "libteam-dev:powerpcspe (>= 1.9)"
+   ]
+  },
+  "libthai": {
+   "round": 6,
+   "needed_by": [
+    "avahi",
+    "evince",
+    "evolution-data-server",
+    "galculator",
+    "geany",
+    "libcanberra",
+    "libdecor-0",
+    "libfm",
+    "libinput",
+    "mousepad",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe",
+    "libthai-dev:powerpcspe"
+   ]
+  },
+  "libtheora": {
+   "round": 9,
+   "needed_by": [
+    "gst-plugins-base1.0"
+   ],
+   "via": [
+    "libtheora-dev:powerpcspe (>= 1.1)"
+   ]
+  },
+  "libtomcrypt": {
+   "round": 13,
+   "needed_by": [
+    "firebird4.0"
+   ],
+   "via": [
+    "libtomcrypt-dev:powerpcspe"
+   ]
+  },
+  "libtommath": {
+   "round": 11,
+   "needed_by": [
+    "qt6-base",
+    "qtbase-opensource-src"
+   ],
+   "via": [
+    "libtommath1:powerpcspe (>= 1.1.0)",
+    "libtommath1:powerpcspe (>= 1.1.0)"
+   ]
+  },
+  "libtpms": {
+   "round": 7,
+   "needed_by": [
+    "tpm2-tss"
+   ],
+   "via": [
+    "libtpms-dev:powerpcspe"
+   ]
+  },
+  "libudfread": {
+   "round": 9,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libudfread0:powerpcspe (>= 1.1.1)"
+   ]
+  },
+  "libunwind": {
+   "round": 7,
+   "needed_by": [
+    "sysprof"
+   ],
+   "via": [
+    "libunwind-dev:powerpcspe (>= 1) | libunwind-dev:powerpcspe (>= 1)"
+   ]
+  },
+  "liburing": {
+   "round": 6,
+   "needed_by": [
+    "libdex",
+    "sysprof"
+   ],
+   "via": [
+    "liburing-dev:powerpcspe",
+    "liburing-dev:powerpcspe"
+   ]
+  },
+  "libusb": {
+   "round": 10,
+   "needed_by": [
+    "lirc",
+    "pulseaudio"
+   ],
+   "via": [
+    "libusb-dev:powerpcspe",
+    "libusb-0.1-4:powerpcspe (>= 2:0.1.12)"
+   ]
+  },
+  "libva": {
+   "round": 3,
+   "needed_by": [
+    "mesa"
+   ],
+   "via": [
+    "libva-dev:powerpcspe (>= 1.6.0)"
+   ]
+  },
+  "libvidstab": {
+   "round": 27,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libvidstab1.1:powerpcspe"
+   ]
+  },
+  "libvisual": {
+   "round": 12,
+   "needed_by": [
+    "gst-plugins-good1.0"
+   ],
+   "via": [
+    "libvisual-0.4-0:powerpcspe (>= 0.4.0)"
+   ]
+  },
+  "libvoikko": {
+   "round": 7,
+   "needed_by": [
+    "enchant-2"
+   ],
+   "via": [
+    "libvoikko-dev:powerpcspe"
+   ]
+  },
+  "libvorbis": {
+   "round": 4,
+   "needed_by": [
+    "libcanberra"
+   ],
+   "via": [
+    "libvorbis-dev:powerpcspe"
+   ]
+  },
+  "libvpl": {
+   "round": 6,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libvpl2:powerpcspe (>= 1:2.14.0)"
+   ]
+  },
+  "libvpx": {
+   "round": 10,
+   "needed_by": [
+    "glibc",
+    "graphviz"
+   ],
+   "via": [
+    "libvpx-dev:powerpcspe",
+    "libvpx-dev:powerpcspe"
+   ]
+  },
+  "libwacom": {
+   "round": 2,
+   "needed_by": [
+    "xserver-xorg-input-libinput"
+   ],
+   "via": [
+    "libwacom9:powerpcspe (>= 2.13.0)"
+   ]
+  },
+  "libwebm": {
+   "round": 9,
+   "needed_by": [
+    "aom"
+   ],
+   "via": [
+    "libwebm-dev:powerpcspe (>= 1.0.0.30-2~)"
+   ]
+  },
+  "libwebp": {
+   "round": 6,
+   "needed_by": [
+    "djvulibre",
+    "gdk-pixbuf",
+    "gtk+3.0",
+    "lcms2"
+   ],
+   "via": [
+    "libwebp-dev:powerpcspe",
+    "libwebp-dev:powerpcspe",
+    "libwebp-dev:powerpcspe",
+    "libwebp-dev:powerpcspe"
+   ]
+  },
+  "libxfce4ui": {
+   "round": 9,
+   "needed_by": [
+    "ristretto"
+   ],
+   "via": [
+    "libxfce4ui-2-dev:powerpcspe"
+   ]
+  },
+  "libxfce4util": {
+   "round": 10,
+   "needed_by": [
+    "libxfce4ui",
+    "mousepad",
+    "ristretto"
+   ],
+   "via": [
+    "gir1.2-libxfce4util-1.0-dev:powerpcspe | gir1.2-libxfce4util-1.0-dev:powerpcspe",
+    "libxfce4util-dev:powerpcspe",
+    "libxfce4util-dev:powerpcspe"
+   ]
+  },
+  "libxml++2.6": {
+   "round": 11,
+   "needed_by": [
+    "jack-audio-connection-kit"
+   ],
+   "via": [
+    "libxml++2.6-2v5:powerpcspe (>= 2.42.3)"
+   ]
+  },
+  "libxml-parser-perl": {
+   "round": 9,
+   "needed_by": [
+    "galculator"
+   ],
+   "via": [
+    "libxml-parser-perl:powerpcspe"
+   ]
+  },
+  "libxmlb": {
+   "round": 13,
+   "needed_by": [
+    "gnome-online-accounts",
+    "libadwaita-1"
+   ],
+   "via": [
+    "libxmlb2:powerpcspe (>= 0.3.13)",
+    "libxmlb2:powerpcspe (>= 0.3.13)"
+   ]
+  },
+  "libxnvctrl": {
+   "round": 9,
+   "needed_by": [
+    "hwloc"
+   ],
+   "via": [
+    "libxnvctrl-dev:powerpcspe"
+   ]
+  },
+  "libxslt": {
+   "round": 6,
+   "needed_by": [
+    "lxml",
+    "systemtap"
+   ],
+   "via": [
+    "libxslt1-dev:powerpcspe",
+    "libxslt1.1:powerpcspe (>= 1.1.26)"
+   ]
+  },
+  "libxv": {
+   "round": 1,
+   "needed_by": [
+    "x11-utils"
+   ],
+   "via": [
+    "libxv-dev:powerpcspe"
+   ]
+  },
+  "libyaml": {
+   "round": 9,
+   "needed_by": [
+    "ruby3.3"
+   ],
+   "via": [
+    "libyaml-dev:powerpcspe"
+   ]
+  },
+  "lilv": {
+   "round": 11,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft"
+   ],
+   "via": [
+    "liblilv-0-0:powerpcspe (>= 0.14.2~dfsg0)",
+    "liblilv-0-0:powerpcspe (>= 0.14.2~dfsg0)"
+   ]
+  },
+  "lirc": {
+   "round": 9,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "liblirc-dev:powerpcspe"
+   ]
+  },
+  "llvm-defaults": {
+   "round": 7,
+   "needed_by": [
+    "postgresql-17"
+   ],
+   "via": [
+    "clang:powerpcspe"
+   ]
+  },
+  "llvm-toolchain-17": {
+   "round": 11,
+   "needed_by": [
+    "rocm-hipamd"
+   ],
+   "via": [
+    "clang-17:powerpcspe"
+   ]
+  },
+  "llvm-toolchain-19": {
+   "round": 1,
+   "needed_by": [
+    "chromium"
+   ],
+   "via": [
+    "libclang-rt-19-dev:powerpcspe"
+   ]
+  },
+  "lua5.2": {
+   "round": 12,
+   "needed_by": [
+    "graphviz"
+   ],
+   "via": [
+    "liblua5.2-dev:powerpcspe"
+   ]
+  },
+  "lua5.4": {
+   "round": 6,
+   "needed_by": [
+    "apache2"
+   ],
+   "via": [
+    "liblua5.4-dev:powerpcspe"
+   ]
+  },
+  "lv2": {
+   "round": 16,
+   "needed_by": [
+    "sratom"
+   ],
+   "via": [
+    "lv2-dev:powerpcspe (>= 1.16)"
+   ]
+  },
+  "lxml": {
+   "round": 5,
+   "needed_by": [
+    "systemtap"
+   ],
+   "via": [
+    "python3-lxml:powerpcspe"
+   ]
+  },
+  "man2html": {
+   "round": 14,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "man2html:powerpcspe"
+   ]
+  },
+  "mariadb": {
+   "round": 8,
+   "needed_by": [
+    "apr-util"
+   ],
+   "via": [
+    "libmariadb-dev-compat:powerpcspe"
+   ]
+  },
+  "marisa": {
+   "round": 12,
+   "needed_by": [
+    "fcitx"
+   ],
+   "via": [
+    "libmarisa0:powerpcspe (>= 0.2.6)"
+   ]
+  },
+  "maxflow": {
+   "round": 23,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "libmaxflow-dev:powerpcspe"
+   ]
+  },
+  "mbedtls": {
+   "round": 7,
+   "needed_by": [
+    "gcc-14",
+    "libgit2"
+   ],
+   "via": [
+    "libmbedcrypto16:powerpcspe (>= 3.6.0)",
+    "libmbedtls-dev:powerpcspe"
+   ]
+  },
+  "md4c": {
+   "round": 11,
+   "needed_by": [
+    "poppler"
+   ],
+   "via": [
+    "libmd4c0:powerpcspe (>= 0.2.7)"
+   ]
+  },
+  "menu-cache": {
+   "round": 9,
+   "needed_by": [
+    "libfm",
+    "pcmanfm"
+   ],
+   "via": [
+    "libmenu-cache-dev:powerpcspe (>= 0.5.0)",
+    "libmenu-cache3:powerpcspe (>= 0.5.0)"
+   ]
+  },
+  "mesa": {
+   "round": 2,
+   "needed_by": [
+    "libdecor-0",
+    "mesa-demos",
+    "x11-utils",
+    "xorg-server"
+   ],
+   "via": [
+    "libegl-mesa0:powerpcspe",
+    "libgl1-mesa-dev:powerpcspe",
+    "libglx-mesa0:powerpcspe",
+    "libglx-mesa0:powerpcspe"
+   ]
+  },
+  "mesa-demos": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "modemmanager": {
+   "round": 3,
+   "needed_by": [
+    "network-manager"
+   ],
+   "via": [
+    "libmm-glib-dev:powerpcspe (>= 0.7.991)"
+   ]
+  },
+  "mousepad": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "mozjs128": {
+   "round": 12,
+   "needed_by": [
+    "gjs"
+   ],
+   "via": [
+    "libmozjs-128-dev:powerpcspe"
+   ]
+  },
+  "mpclib3": {
+   "round": 9,
+   "needed_by": [
+    "gcc-14"
+   ],
+   "via": [
+    "libmpc-dev:powerpcspe (>= 1.0)"
+   ]
+  },
+  "mpfi": {
+   "round": 13,
+   "needed_by": [
+    "texlive-bin"
+   ],
+   "via": [
+    "libmpfi-dev:powerpcspe (>= 1.5.4)"
+   ]
+  },
+  "mpfr4": {
+   "round": 10,
+   "needed_by": [
+    "gcc-14",
+    "mpclib3"
+   ],
+   "via": [
+    "libmpfr-dev:powerpcspe (>= 4.0.0)",
+    "libmpfr-dev:powerpcspe (>= 4.1.1)"
+   ]
+  },
+  "mpg123": {
+   "round": 5,
+   "needed_by": [
+    "lame",
+    "pavucontrol"
+   ],
+   "via": [
+    "libmpg123-dev:powerpcspe",
+    "libmpg123-0t64:powerpcspe (>= 1.28.0)"
+   ]
+  },
+  "mpi-defaults": {
+   "round": 6,
+   "needed_by": [
+    "fftw3"
+   ],
+   "via": [
+    "mpi-default-dev:powerpcspe"
+   ]
+  },
+  "mpich": {
+   "round": 7,
+   "needed_by": [
+    "mpi-defaults"
+   ],
+   "via": [
+    "libmpich-dev:powerpcspe"
+   ]
+  },
+  "msgraph": {
+   "round": 15,
+   "needed_by": [
+    "gnome-online-accounts"
+   ],
+   "via": [
+    "libmsgraph-dev:powerpcspe"
+   ]
+  },
+  "munge": {
+   "round": 10,
+   "needed_by": [
+    "boost1.83",
+    "fftw3"
+   ],
+   "via": [
+    "libmunge2:powerpcspe (>= 0.5.8)",
+    "libmunge2:powerpcspe (>= 0.5.8)"
+   ]
+  },
+  "mysql-defaults": {
+   "round": 7,
+   "needed_by": [
+    "apr-util"
+   ],
+   "via": [
+    "default-libmysqlclient-dev:powerpcspe"
+   ]
+  },
+  "nas": {
+   "round": 6,
+   "needed_by": [
+    "mpg123"
+   ],
+   "via": [
+    "libaudio-dev:powerpcspe"
+   ]
+  },
+  "nasm": {
+   "round": 78,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "nasm:powerpcspe"
+   ]
+  },
+  "net-snmp": {
+   "round": 14,
+   "needed_by": [
+    "colord",
+    "sane-backends"
+   ],
+   "via": [
+    "libsnmp40t64:powerpcspe (>= 5.9.4+dfsg)",
+    "libsnmp-dev:powerpcspe"
+   ]
+  },
+  "network-manager": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "nodejs": {
+   "round": 8,
+   "needed_by": [
+    "golang-github-evanw-esbuild"
+   ],
+   "via": [
+    "nodejs:powerpcspe"
+   ]
+  },
+  "norm": {
+   "round": 19,
+   "needed_by": [
+    "gegl",
+    "x264"
+   ],
+   "via": [
+    "libnorm1t64:powerpcspe (>= 1.5r6)",
+    "libnorm1t64:powerpcspe (>= 1.5r6)"
+   ]
+  },
+  "numactl": {
+   "round": 9,
+   "needed_by": [
+    "mpich"
+   ],
+   "via": [
+    "libnuma-dev:powerpcspe"
+   ]
+  },
+  "numpy": {
+   "round": 8,
+   "needed_by": [
+    "boost1.83",
+    "lerc"
+   ],
+   "via": [
+    "python3-numpy:powerpcspe",
+    "dh-sequence-numpy3:powerpcspe | dh-sequence-numpy3:powerpcspe"
+   ]
+  },
+  "ocl-icd": {
+   "round": 7,
+   "needed_by": [
+    "gegl"
+   ],
+   "via": [
+    "ocl-icd-libopencl1:powerpcspe | libopencl1:powerpcspe | libopencl1:powerpcspe"
+   ]
+  },
+  "openal-soft": {
+   "round": 8,
+   "needed_by": [
+    "mpg123"
+   ],
+   "via": [
+    "libopenal-dev:powerpcspe"
+   ]
+  },
+  "opencc": {
+   "round": 11,
+   "needed_by": [
+    "fcitx"
+   ],
+   "via": [
+    "libopencc-dev:powerpcspe (>= 1.0.1)"
+   ]
+  },
+  "opencore-amr": {
+   "round": 13,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libopencore-amrnb0:powerpcspe (>= 0.1.6)",
+    "libopencore-amrnb0:powerpcspe (>= 0.1.6)"
+   ]
+  },
+  "openexr": {
+   "round": 5,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libopenexr-3-1-30:powerpcspe (>= 3.1.13)"
+   ]
+  },
+  "openjdk-21": {
+   "round": 5,
+   "needed_by": [
+    "libjpeg-turbo"
+   ],
+   "via": [
+    "openjdk-21-jre-headless:powerpcspe"
+   ]
+  },
+  "openjpeg2": {
+   "round": 9,
+   "needed_by": [
+    "gimp",
+    "poppler"
+   ],
+   "via": [
+    "libopenjp2-7:powerpcspe (>= 2.0.0)",
+    "libopenjp2-7-dev:powerpcspe"
+   ]
+  },
+  "openmpi": {
+   "round": 7,
+   "needed_by": [
+    "fftw3"
+   ],
+   "via": [
+    "libopenmpi-dev:powerpcspe"
+   ]
+  },
+  "opus": {
+   "round": 6,
+   "needed_by": [
+    "lame",
+    "pavucontrol"
+   ],
+   "via": [
+    "libopus-dev:powerpcspe",
+    "libopus0:powerpcspe (>= 1.1)"
+   ]
+  },
+  "orc": {
+   "round": 7,
+   "needed_by": [
+    "gst-plugins-base1.0",
+    "pulseaudio"
+   ],
+   "via": [
+    "liborc-0.4-dev:powerpcspe (>= 1:0.4.24)",
+    "liborc-0.4-dev:powerpcspe (>= 1:0.4.24)"
+   ]
+  },
+  "pam-wrapper": {
+   "round": 6,
+   "needed_by": [
+    "fprintd"
+   ],
+   "via": [
+    "python3-pypamtest:powerpcspe"
+   ]
+  },
+  "pango1.0": {
+   "round": 4,
+   "needed_by": [
+    "avahi",
+    "evince",
+    "evolution-data-server",
+    "galculator",
+    "geany",
+    "libdecor-0",
+    "libfm",
+    "libinput",
+    "mousepad",
+    "pcmanfm",
+    "ristretto",
+    "xdg-desktop-portal-gtk"
+   ],
+   "via": [
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)",
+    "libpango1.0-dev:powerpcspe (>= 1.44.0)"
+   ]
+  },
+  "pangomm2.48": {
+   "round": 10,
+   "needed_by": [
+    "pavucontrol"
+   ],
+   "via": [
+    "libpangomm-2.48-dev:powerpcspe (>= 2.50.0)"
+   ]
+  },
+  "pavucontrol": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "pcmanfm": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "pcsc-lite": {
+   "round": 6,
+   "needed_by": [
+    "javatools",
+    "libjpeg-turbo"
+   ],
+   "via": [
+    "libpcsclite1:powerpcspe (>= 1.3.0)",
+    "libpcsclite1:powerpcspe (>= 1.3.0)"
+   ]
+  },
+  "pipewire": {
+   "round": 9,
+   "needed_by": [
+    "libsdl2"
+   ],
+   "via": [
+    "libpipewire-0.3-dev:powerpcspe (>= 0.3.20)"
+   ]
+  },
+  "pmix": {
+   "round": 9,
+   "needed_by": [
+    "fftw3"
+   ],
+   "via": [
+    "libpmix2t64:powerpcspe (>= 5.0.6)"
+   ]
+  },
+  "pocketsphinx": {
+   "round": 24,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libpocketsphinx3:powerpcspe (>= 0.8+5prealpha+1)"
+   ]
+  },
+  "policykit-1": {
+   "round": 3,
+   "needed_by": [
+    "systemd"
+   ],
+   "via": [
+    "libpolkit-gobject-1-dev:powerpcspe"
+   ]
+  },
+  "poppler": {
+   "round": 7,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libpoppler-glib8t64:powerpcspe (>= 0.71.0)"
+   ]
+  },
+  "portaudio19": {
+   "round": 9,
+   "needed_by": [
+    "mpg123"
+   ],
+   "via": [
+    "portaudio19-dev:powerpcspe"
+   ]
+  },
+  "postgresql-17": {
+   "round": 6,
+   "needed_by": [
+    "apr-util"
+   ],
+   "via": [
+    "libpq-dev:powerpcspe"
+   ]
+  },
+  "potrace": {
+   "round": 14,
+   "needed_by": [
+    "texlive-bin"
+   ],
+   "via": [
+    "libpotrace-dev:powerpcspe"
+   ]
+  },
+  "presage": {
+   "round": 13,
+   "needed_by": [
+    "fcitx"
+   ],
+   "via": [
+    "libpresage-dev:powerpcspe (>= 0.9.1-1.1~)"
+   ]
+  },
+  "protobuf": {
+   "round": 8,
+   "needed_by": [
+    "bluez"
+   ],
+   "via": [
+    "libprotobuf32t64:powerpcspe (>= 3.21.12)"
+   ]
+  },
+  "pulseaudio": {
+   "round": 1,
+   "needed_by": [
+    "pavucontrol"
+   ],
+   "via": [
+    "libpulse-dev:powerpcspe (>= 15)"
+   ]
+  },
+  "pycairo": {
+   "round": 4,
+   "needed_by": [
+    "fprintd"
+   ],
+   "via": [
+    "python3-cairo:powerpcspe"
+   ]
+  },
+  "pygobject": {
+   "round": 2,
+   "needed_by": [
+    "network-manager"
+   ],
+   "via": [
+    "python3-gi:powerpcspe"
+   ]
+  },
+  "pyqt5": {
+   "round": 9,
+   "needed_by": [
+    "libffado"
+   ],
+   "via": [
+    "pyqt5-dev-tools:powerpcspe"
+   ]
+  },
+  "pyqt5-sip": {
+   "round": 10,
+   "needed_by": [
+    "libffado",
+    "pyqt5"
+   ],
+   "via": [
+    "python3-pyqt5.sip:powerpcspe (< 13)",
+    "python3-pyqt5.sip:powerpcspe (>= 12.15)"
+   ]
+  },
+  "python3-stdlib-extensions": {
+   "round": 9,
+   "needed_by": [
+    "avahi"
+   ],
+   "via": [
+    "python3-gdbm:powerpcspe"
+   ]
+  },
+  "python3.13": {
+   "round": 2,
+   "needed_by": [
+    "gobject-introspection"
+   ],
+   "via": [
+    "libpython3.13-dev:powerpcspe (>= 3.13.5-1~)"
+   ]
+  },
+  "pyyaml": {
+   "round": 9,
+   "needed_by": [
+    "postgresql-17"
+   ],
+   "via": [
+    "python3-yaml:powerpcspe"
+   ]
+  },
+  "qrencode": {
+   "round": 6,
+   "needed_by": [
+    "systemd"
+   ],
+   "via": [
+    "libqrencode-dev:powerpcspe"
+   ]
+  },
+  "qt6-base": {
+   "round": 9,
+   "needed_by": [
+    "gpgme1.0"
+   ],
+   "via": [
+    "qt6-base-dev:powerpcspe"
+   ]
+  },
+  "qtbase-opensource-src": {
+   "round": 10,
+   "needed_by": [
+    "fcitx",
+    "gpgme1.0",
+    "poppler"
+   ],
+   "via": [
+    "qtbase5-dev:powerpcspe",
+    "qtbase5-dev:powerpcspe",
+    "qtbase5-dev:powerpcspe"
+   ]
+  },
+  "qtdeclarative-opensource-src": {
+   "round": 12,
+   "needed_by": [
+    "qtsensors-opensource-src",
+    "qttools-opensource-src"
+   ],
+   "via": [
+    "qtdeclarative5-dev:powerpcspe (>= 5.15.15+dfsg~)",
+    "qtdeclarative5-private-dev:powerpcspe (>= 5.15.15+dfsg~)"
+   ]
+  },
+  "qtmultimedia-opensource-src": {
+   "round": 16,
+   "needed_by": [
+    "qtspeech-opensource-src"
+   ],
+   "via": [
+    "qtmultimedia5-dev:powerpcspe (>= 5.15.15~)"
+   ]
+  },
+  "qtsensors-opensource-src": {
+   "round": 11,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5sensors5-dev:powerpcspe"
+   ]
+  },
+  "qtserialport-opensource-src": {
+   "round": 12,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5serialport5-dev:powerpcspe"
+   ]
+  },
+  "qtspeech-opensource-src": {
+   "round": 14,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5texttospeech5-dev:powerpcspe"
+   ]
+  },
+  "qtsvg-opensource-src": {
+   "round": 13,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5svg5-dev:powerpcspe"
+   ]
+  },
+  "qttools-opensource-src": {
+   "round": 11,
+   "needed_by": [
+    "libffado"
+   ],
+   "via": [
+    "libqt5designer5:powerpcspe (>= 5.6.0~beta)"
+   ]
+  },
+  "qtwebchannel-opensource-src": {
+   "round": 15,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5webchannel5-dev:powerpcspe"
+   ]
+  },
+  "qtwebsockets-opensource-src": {
+   "round": 16,
+   "needed_by": [
+    "pyqt5",
+    "qtwebchannel-opensource-src"
+   ],
+   "via": [
+    "libqt5websockets5-dev:powerpcspe",
+    "libqt5websockets5-dev:powerpcspe (>= 5.15.15~)"
+   ]
+  },
+  "qtxmlpatterns-opensource-src": {
+   "round": 17,
+   "needed_by": [
+    "pyqt5"
+   ],
+   "via": [
+    "libqt5xmlpatterns5-dev:powerpcspe"
+   ]
+  },
+  "rdma-core": {
+   "round": 9,
+   "needed_by": [
+    "libfabric"
+   ],
+   "via": [
+    "libibverbs-dev:powerpcspe"
+   ]
+  },
+  "re2": {
+   "round": 12,
+   "needed_by": [
+    "firebird4.0"
+   ],
+   "via": [
+    "libre2-dev:powerpcspe"
+   ]
+  },
+  "ristretto": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "rocm-compilersupport": {
+   "round": 12,
+   "needed_by": [
+    "rocm-hipamd"
+   ],
+   "via": [
+    "libamd-comgr-dev:powerpcspe (>= 5.6.0~)"
+   ]
+  },
+  "rocm-device-libs": {
+   "round": 13,
+   "needed_by": [
+    "rocm-compilersupport"
+   ],
+   "via": [
+    "rocm-device-libs-17:powerpcspe"
+   ]
+  },
+  "rocm-hipamd": {
+   "round": 10,
+   "needed_by": [
+    "mpi-defaults"
+   ],
+   "via": [
+    "libamdhip64-5:powerpcspe (>= 4.5.2)"
+   ]
+  },
+  "rocm-smi-lib": {
+   "round": 18,
+   "needed_by": [
+    "slurm-wlm"
+   ],
+   "via": [
+    "librocm-smi-dev:powerpcspe"
+   ]
+  },
+  "rocr-runtime": {
+   "round": 11,
+   "needed_by": [
+    "mpi-defaults"
+   ],
+   "via": [
+    "libhsa-runtime64-1:powerpcspe (>= 5.7.1)"
+   ]
+  },
+  "roct-thunk-interface": {
+   "round": 12,
+   "needed_by": [
+    "mpi-defaults"
+   ],
+   "via": [
+    "libhsakmt1:powerpcspe (>= 6.1.2)"
+   ]
+  },
+  "rubberband": {
+   "round": 26,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "librubberband2:powerpcspe (>= 3.3.0+dfsg)"
+   ]
+  },
+  "ruby3.3": {
+   "round": 8,
+   "needed_by": [
+    "ocl-icd"
+   ],
+   "via": [
+    "ruby3.3:powerpcspe"
+   ]
+  },
+  "rust-addr2line": {
+   "round": 12,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-addr2line-0.24-dev:powerpcspe | librust-addr2line-0.24-dev:powerpcspe"
+   ]
+  },
+  "rust-adler": {
+   "round": 17,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-adler-1-dev:powerpcspe | librust-adler-1-dev:powerpcspe"
+   ]
+  },
+  "rust-aho-corasick": {
+   "round": 48,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-aho-corasick-1+logging-dev:powerpcspe | librust-aho-corasick-1+logging-dev:powerpcspe"
+   ]
+  },
+  "rust-allocator-api2": {
+   "round": 69,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-allocator-api2-0.2+alloc-dev:powerpcspe (>= 0.2.9-~~) | librust-allocator-api2-0.2+alloc-dev:powerpcspe (>= 0.2.9-~~)"
+   ]
+  },
+  "rust-annotate-snippets": {
+   "round": 33,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-annotate-snippets-0.11+default-dev:powerpcspe (>= 0.11.4-~~) | librust-annotate-snippets-0.11+default-dev:powerpcspe (>= 0.11.4-~~)"
+   ]
+  },
+  "rust-anstream": {
+   "round": 34,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-anstream-0.6+default-dev:powerpcspe (>= 0.6.15-~~) | librust-anstream-0.6+default-dev:powerpcspe (>= 0.6.15-~~)"
+   ]
+  },
+  "rust-anstyle": {
+   "round": 35,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-anstyle-1+default-dev:powerpcspe (>= 1.0.8-~~) | librust-anstyle-1+default-dev:powerpcspe (>= 1.0.8-~~)"
+   ]
+  },
+  "rust-anstyle-parse": {
+   "round": 90,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-anstyle-parse-0.2+default-dev:powerpcspe | librust-anstyle-parse-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-anstyle-query": {
+   "round": 92,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-anstyle-query-1+default-dev:powerpcspe | librust-anstyle-query-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-anyhow": {
+   "round": 10,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-anyhow-1+default-dev:powerpcspe | librust-anyhow-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-aom-sys": {
+   "round": 91,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-aom-sys-0.3-dev:powerpcspe | librust-aom-sys-0.3-dev:powerpcspe"
+   ]
+  },
+  "rust-arbitrary": {
+   "round": 20,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-arbitrary-1-dev:powerpcspe | librust-arbitrary-1-dev:powerpcspe"
+   ]
+  },
+  "rust-arg-enum-proc-macro": {
+   "round": 10,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-arg-enum-proc-macro-0.3+default-dev:powerpcspe (>= 0.3.4-~~) | librust-arg-enum-proc-macro-0.3+default-dev:powerpcspe (>= 0.3.4-~~)"
+   ]
+  },
+  "rust-arrayvec": {
+   "round": 15,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-arrayvec-0.7+default-dev:powerpcspe | librust-arrayvec-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-assert-cmd": {
+   "round": 98,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-assert-cmd-2-dev:powerpcspe | librust-assert-cmd-2-dev:powerpcspe"
+   ]
+  },
+  "rust-async-io": {
+   "round": 108,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-async-io-2+default-dev:powerpcspe (>= 2.2.1-~~) | librust-async-io-2+default-dev:powerpcspe (>= 2.2.1-~~)"
+   ]
+  },
+  "rust-autocfg": {
+   "round": 30,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-autocfg-1+default-dev:powerpcspe | librust-autocfg-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-av-metrics": {
+   "round": 20,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-av-metrics-0.9-dev:powerpcspe (>= 0.9.1-~~) | librust-av-metrics-0.9-dev:powerpcspe (>= 0.9.1-~~)"
+   ]
+  },
+  "rust-av1-grain": {
+   "round": 37,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-av1-grain-0.2+default-dev:powerpcspe (>= 0.2.2-~~) | librust-av1-grain-0.2+default-dev:powerpcspe (>= 0.2.2-~~)"
+   ]
+  },
+  "rust-backtrace": {
+   "round": 11,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-backtrace-0.3+default-dev:powerpcspe (>= 0.3.51-~~) | librust-backtrace-0.3+default-dev:powerpcspe (>= 0.3.51-~~)"
+   ]
+  },
+  "rust-base64": {
+   "round": 36,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-base64-0.22+default-dev:powerpcspe (>= 0.22.1-~~) | librust-base64-0.22+default-dev:powerpcspe (>= 0.22.1-~~)"
+   ]
+  },
+  "rust-bindgen": {
+   "round": 84,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-bindgen-0+default-dev:powerpcspe (>= 0.69-~~) | librust-bindgen-0+default-dev:powerpcspe (>= 0.69-~~)"
+   ]
+  },
+  "rust-bitflags": {
+   "round": 63,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-bitflags-2+rustc-dep-of-std-dev:powerpcspe (>= 2.4.0-~~) | librust-bitflags-2+rustc-dep-of-std-dev:powerpcspe (>= 2.4.0-~~)"
+   ]
+  },
+  "rust-bitstream-io": {
+   "round": 45,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-bitstream-io-2+default-dev:powerpcspe | librust-bitstream-io-2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-blake3": {
+   "round": 37,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-blake3-1+default-dev:powerpcspe (>= 1.5.2-~~) | librust-blake3-1+default-dev:powerpcspe (>= 1.5.2-~~)"
+   ]
+  },
+  "rust-blobby": {
+   "round": 101,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-blobby-0.3+default-dev:powerpcspe | librust-blobby-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-block-buffer": {
+   "round": 102,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-block-buffer-0.10+default-dev:powerpcspe | librust-block-buffer-0.10+default-dev:powerpcspe"
+   ]
+  },
+  "rust-bstr": {
+   "round": 99,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-bstr-1+default-dev:powerpcspe (>= 1.0.1-~~) | librust-bstr-1+default-dev:powerpcspe (>= 1.0.1-~~)"
+   ]
+  },
+  "rust-bytemuck": {
+   "round": 88,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-bytemuck-1+default-dev:powerpcspe (>= 1.12-~~) | librust-bytemuck-1+default-dev:powerpcspe (>= 1.12-~~)"
+   ]
+  },
+  "rust-bytemuck-derive": {
+   "round": 89,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-bytemuck-derive-1+default-dev:powerpcspe (>= 1.4-~~) | librust-bytemuck-derive-1+default-dev:powerpcspe (>= 1.4-~~)"
+   ]
+  },
+  "rust-byteorder": {
+   "round": 111,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-byteorder-1-dev:powerpcspe (>= 1.3-~~) | librust-byteorder-1-dev:powerpcspe (>= 1.3-~~)"
+   ]
+  },
+  "rust-bytesize": {
+   "round": 38,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-bytesize-1+default-dev:powerpcspe (>= 1.3-~~) | librust-bytesize-1+default-dev:powerpcspe (>= 1.3-~~)"
+   ]
+  },
+  "rust-cargo": {
+   "round": 32,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-0.86+default-dev:powerpcspe | librust-cargo-0.86+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cargo-c": {
+   "round": 9,
+   "needed_by": [
+    "librsvg"
+   ],
+   "via": [
+    "cargo-c:powerpcspe"
+   ]
+  },
+  "rust-cargo-credential": {
+   "round": 39,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-credential-0.4+default-dev:powerpcspe (>= 0.4.2-~~) | librust-cargo-credential-0.4+default-dev:powerpcspe (>= 0.4.2-~~)"
+   ]
+  },
+  "rust-cargo-credential-libsecret": {
+   "round": 40,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-credential-libsecret-0.4+default-dev:powerpcspe (>= 0.4.7-~~) | librust-cargo-credential-libsecret-0.4+default-dev:powerpcspe (>= 0.4.7-~~)"
+   ]
+  },
+  "rust-cargo-platform": {
+   "round": 41,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-platform-0.2+default-dev:powerpcspe | librust-cargo-platform-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cargo-util": {
+   "round": 42,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-util-0.2+default-dev:powerpcspe (>= 0.2.14-~~) | librust-cargo-util-0.2+default-dev:powerpcspe (>= 0.2.14-~~)"
+   ]
+  },
+  "rust-cargo-util-schemas": {
+   "round": 62,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cargo-util-schemas-0.7+default-dev:powerpcspe | librust-cargo-util-schemas-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cassowary": {
+   "round": 115,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cassowary-0.3+default-dev:powerpcspe | librust-cassowary-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cbindgen": {
+   "round": 13,
+   "needed_by": [
+    "mozjs128"
+   ],
+   "via": [
+    "cbindgen:powerpcspe"
+   ]
+  },
+  "rust-cc": {
+   "round": 47,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-cc-1+default-dev:powerpcspe | librust-cc-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cexpr": {
+   "round": 92,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-cexpr-0.6+default-dev:powerpcspe | librust-cexpr-0.6+default-dev:powerpcspe"
+   ]
+  },
+  "rust-cfg-expr": {
+   "round": 88,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-cfg-expr-0.15+default-dev:powerpcspe (>= 0.15.5-~~) | librust-cfg-expr-0.15+default-dev:powerpcspe (>= 0.15.5-~~)"
+   ]
+  },
+  "rust-cfg-if": {
+   "round": 13,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cfg-if-1+default-dev:powerpcspe | librust-cfg-if-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-chrono": {
+   "round": 62,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-chrono-0.4+clock-dev:powerpcspe | librust-chrono-0.4+clock-dev:powerpcspe"
+   ]
+  },
+  "rust-clang-sys": {
+   "round": 93,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-clang-sys-1+clang-11-0-dev:powerpcspe | librust-clang-sys-1+clang-11-0-dev:powerpcspe"
+   ]
+  },
+  "rust-clap": {
+   "round": 14,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-clap-4+default-dev:powerpcspe (>= 4.3-~~) | librust-clap-4+default-dev:powerpcspe (>= 4.3-~~)"
+   ]
+  },
+  "rust-clap-builder": {
+   "round": 15,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-clap-builder-4.5.23+cargo-dev:powerpcspe | librust-clap-builder-4.5.23+cargo-dev:powerpcspe"
+   ]
+  },
+  "rust-clap-complete": {
+   "round": 50,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-clap-complete-4+default-dev:powerpcspe (>= 4.4.5-~~) | librust-clap-complete-4+default-dev:powerpcspe (>= 4.4.5-~~)"
+   ]
+  },
+  "rust-clap-derive": {
+   "round": 16,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-clap-derive-4.5.18+debug-dev:powerpcspe | librust-clap-derive-4.5.18+debug-dev:powerpcspe"
+   ]
+  },
+  "rust-clap-lex": {
+   "round": 51,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-clap-lex-0.7+default-dev:powerpcspe | librust-clap-lex-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-color-print": {
+   "round": 73,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-color-print-0.3+default-dev:powerpcspe (>= 0.3.6-~~) | librust-color-print-0.3+default-dev:powerpcspe (>= 0.3.6-~~)"
+   ]
+  },
+  "rust-color-print-proc-macro": {
+   "round": 74,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-color-print-proc-macro-0.3+default-dev:powerpcspe (>= 0.3.7-~~) | librust-color-print-proc-macro-0.3+default-dev:powerpcspe (>= 0.3.7-~~)"
+   ]
+  },
+  "rust-colorchoice": {
+   "round": 93,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-colorchoice-1+default-dev:powerpcspe | librust-colorchoice-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-colored": {
+   "round": 63,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-colored-2+default-dev:powerpcspe | librust-colored-2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-compact-str": {
+   "round": 116,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-compact-str-0.8+default-dev:powerpcspe | librust-compact-str-0.8+default-dev:powerpcspe"
+   ]
+  },
+  "rust-compiler-builtins": {
+   "round": 20,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-compiler-builtins-0.1+default-dev:powerpcspe (>= 0.1.70-~~) | librust-compiler-builtins-0.1+default-dev:powerpcspe (>= 0.1.70-~~)"
+   ]
+  },
+  "rust-console": {
+   "round": 55,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-console-0.15+default-dev:powerpcspe | librust-console-0.15+default-dev:powerpcspe"
+   ]
+  },
+  "rust-const-oid": {
+   "round": 103,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-const-oid-0.9+default-dev:powerpcspe | librust-const-oid-0.9+default-dev:powerpcspe"
+   ]
+  },
+  "rust-core2": {
+   "round": 46,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-core2-0.4+alloc-dev:powerpcspe | librust-core2-0.4+alloc-dev:powerpcspe"
+   ]
+  },
+  "rust-cpp-demangle": {
+   "round": 94,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-cpp-demangle-0.4+alloc-dev:powerpcspe | librust-cpp-demangle-0.4+alloc-dev:powerpcspe"
+   ]
+  },
+  "rust-cpufeatures": {
+   "round": 55,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-cpufeatures-0.2+default-dev:powerpcspe | librust-cpufeatures-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-crates-io": {
+   "round": 79,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-crates-io-0.40+default-dev:powerpcspe (>= 0.40.4-~~) | librust-crates-io-0.40+default-dev:powerpcspe (>= 0.40.4-~~)"
+   ]
+  },
+  "rust-crc32fast": {
+   "round": 21,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-crc32fast-1+std-dev:powerpcspe (>= 1.2-~~) | librust-crc32fast-1+std-dev:powerpcspe (>= 1.2-~~)"
+   ]
+  },
+  "rust-critical-section": {
+   "round": 56,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-critical-section-1+default-dev:powerpcspe (>= 1.1.3-~~) | librust-critical-section-1+default-dev:powerpcspe (>= 1.1.3-~~)"
+   ]
+  },
+  "rust-crossbeam": {
+   "round": 21,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-0.8+default-dev:powerpcspe | librust-crossbeam-0.8+default-dev:powerpcspe"
+   ]
+  },
+  "rust-crossbeam-channel": {
+   "round": 22,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-channel-0.5+std-dev:powerpcspe (>= 0.5.10-~~) | librust-crossbeam-channel-0.5+std-dev:powerpcspe (>= 0.5.10-~~)"
+   ]
+  },
+  "rust-crossbeam-deque": {
+   "round": 23,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-deque-0.8+std-dev:powerpcspe (>= 0.8.4-~~) | librust-crossbeam-deque-0.8+std-dev:powerpcspe (>= 0.8.4-~~)"
+   ]
+  },
+  "rust-crossbeam-epoch": {
+   "round": 24,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-epoch-0.9+alloc-dev:powerpcspe (>= 0.9.17-~~) | librust-crossbeam-epoch-0.9+alloc-dev:powerpcspe (>= 0.9.17-~~)"
+   ]
+  },
+  "rust-crossbeam-queue": {
+   "round": 26,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-queue-0.3+alloc-dev:powerpcspe (>= 0.3.10-~~) | librust-crossbeam-queue-0.3+alloc-dev:powerpcspe (>= 0.3.10-~~)"
+   ]
+  },
+  "rust-crossbeam-utils": {
+   "round": 25,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-crossbeam-utils-0.8-dev:powerpcspe (>= 0.8.18-~~) | librust-crossbeam-utils-0.8-dev:powerpcspe (>= 0.8.18-~~)"
+   ]
+  },
+  "rust-crossterm": {
+   "round": 117,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-crossterm-0.27+default-dev:powerpcspe | librust-crossterm-0.27+default-dev:powerpcspe"
+   ]
+  },
+  "rust-crosstermion": {
+   "round": 109,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-crosstermion-0.14+color-dev:powerpcspe | librust-crosstermion-0.14+color-dev:powerpcspe"
+   ]
+  },
+  "rust-crypto-common": {
+   "round": 104,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-crypto-common-0.1+default-dev:powerpcspe (>= 0.1.3-~~) | librust-crypto-common-0.1+default-dev:powerpcspe (>= 0.1.3-~~)"
+   ]
+  },
+  "rust-ctrlc": {
+   "round": 110,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-ctrlc-3+termination-dev:powerpcspe (>= 3.1.4-~~) | librust-ctrlc-3+termination-dev:powerpcspe (>= 3.1.4-~~)"
+   ]
+  },
+  "rust-curl": {
+   "round": 80,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-curl-0.4+default-dev:powerpcspe (>= 0.4.44-~~) | librust-curl-0.4+default-dev:powerpcspe (>= 0.4.44-~~)"
+   ]
+  },
+  "rust-curl-sys": {
+   "round": 81,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-curl-sys-0.4-dev:powerpcspe (>= 0.4.56-~~) | librust-curl-sys-0.4-dev:powerpcspe (>= 0.4.56-~~)"
+   ]
+  },
+  "rust-dashmap": {
+   "round": 54,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-dashmap+default-dev:powerpcspe (>= 5-~~) | librust-dashmap+default-dev:powerpcspe (>= 5-~~)"
+   ]
+  },
+  "rust-dav1d-sys": {
+   "round": 109,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-dav1d-sys-0.7-dev:powerpcspe | librust-dav1d-sys-0.7-dev:powerpcspe"
+   ]
+  },
+  "rust-deranged": {
+   "round": 68,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-deranged-0.3+powerfmt-dev:powerpcspe (>= 0.3.9-~~) | librust-deranged-0.3+powerfmt-dev:powerpcspe (>= 0.3.9-~~)"
+   ]
+  },
+  "rust-derive-arbitrary": {
+   "round": 87,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-derive-arbitrary-1+default-dev:powerpcspe (>= 1.4.0-~~) | librust-derive-arbitrary-1+default-dev:powerpcspe (>= 1.4.0-~~)"
+   ]
+  },
+  "rust-diff": {
+   "round": 60,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-diff-0.1+default-dev:powerpcspe (>= 0.1.12-~~) | librust-diff-0.1+default-dev:powerpcspe (>= 0.1.12-~~)"
+   ]
+  },
+  "rust-difflib": {
+   "round": 102,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-difflib-0.4+default-dev:powerpcspe | librust-difflib-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-digest": {
+   "round": 26,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-digest-0.10-dev:powerpcspe | librust-digest-0.10-dev:powerpcspe"
+   ]
+  },
+  "rust-doc-comment": {
+   "round": 100,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-doc-comment-0.3+default-dev:powerpcspe | librust-doc-comment-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-document-features": {
+   "round": 93,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-document-features-0.2+default-dev:powerpcspe | librust-document-features-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-either": {
+   "round": 24,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-either-1-dev:powerpcspe | librust-either-1-dev:powerpcspe"
+   ]
+  },
+  "rust-encoding-rs": {
+   "round": 104,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-encoding-rs-0.8+default-dev:powerpcspe (>= 0.8.32-~~) | librust-encoding-rs-0.8+default-dev:powerpcspe (>= 0.8.32-~~)"
+   ]
+  },
+  "rust-env-filter": {
+   "round": 114,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-env-filter-0.1+regex-dev:powerpcspe | librust-env-filter-0.1+regex-dev:powerpcspe"
+   ]
+  },
+  "rust-env-logger": {
+   "round": 111,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-env-logger-0.11+regex-dev:powerpcspe | librust-env-logger-0.11+regex-dev:powerpcspe"
+   ]
+  },
+  "rust-equivalent": {
+   "round": 21,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-equivalent-1-dev:powerpcspe | librust-equivalent-1-dev:powerpcspe"
+   ]
+  },
+  "rust-erased-serde": {
+   "round": 32,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-erased-serde-0.3+alloc-dev:powerpcspe | librust-erased-serde-0.3+alloc-dev:powerpcspe"
+   ]
+  },
+  "rust-errno": {
+   "round": 64,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-errno-0.3+std-dev:powerpcspe (>= 0.3.8-~~) | librust-errno-0.3+std-dev:powerpcspe (>= 0.3.8-~~)"
+   ]
+  },
+  "rust-error-chain": {
+   "round": 65,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-error-chain-0.12-dev:powerpcspe | librust-error-chain-0.12-dev:powerpcspe"
+   ]
+  },
+  "rust-fallible-iterator": {
+   "round": 95,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-fallible-iterator-0.3-dev:powerpcspe | librust-fallible-iterator-0.3-dev:powerpcspe"
+   ]
+  },
+  "rust-faster-hex": {
+   "round": 106,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-faster-hex-0.9+default-dev:powerpcspe | librust-faster-hex-0.9+default-dev:powerpcspe"
+   ]
+  },
+  "rust-fastrand": {
+   "round": 43,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-fastrand-2+default-dev:powerpcspe (>= 2.1.1-~~) | librust-fastrand-2+default-dev:powerpcspe (>= 2.1.1-~~)"
+   ]
+  },
+  "rust-fern": {
+   "round": 61,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-fern-0.6+default-dev:powerpcspe | librust-fern-0.6+default-dev:powerpcspe"
+   ]
+  },
+  "rust-filetime": {
+   "round": 43,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-filetime-0.2+default-dev:powerpcspe (>= 0.2.23-~~) | librust-filetime-0.2+default-dev:powerpcspe (>= 0.2.23-~~)"
+   ]
+  },
+  "rust-flate2": {
+   "round": 22,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-flate2-1+default-dev:powerpcspe (>= 1.0.13-~~) | librust-flate2-1+default-dev:powerpcspe (>= 1.0.13-~~)"
+   ]
+  },
+  "rust-float-cmp": {
+   "round": 103,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-float-cmp-0.9+default-dev:powerpcspe | librust-float-cmp-0.9+default-dev:powerpcspe"
+   ]
+  },
+  "rust-fnv": {
+   "round": 76,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-fnv-1+default-dev:powerpcspe | librust-fnv-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-form-urlencoded": {
+   "round": 70,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-form-urlencoded-1+alloc-dev:powerpcspe (>= 1.2.1-~~) | librust-form-urlencoded-1+alloc-dev:powerpcspe (>= 1.2.1-~~)"
+   ]
+  },
+  "rust-futures": {
+   "round": 55,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-0.3+executor-dev:powerpcspe | librust-futures-0.3+executor-dev:powerpcspe"
+   ]
+  },
+  "rust-futures-channel": {
+   "round": 70,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-channel-0.3+alloc-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-channel-0.3+alloc-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-core": {
+   "round": 71,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-core-0.3+alloc-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-core-0.3+alloc-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-executor": {
+   "round": 72,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-executor-0.3+std-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-executor-0.3+std-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-io": {
+   "round": 75,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-io-0.3+std-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-io-0.3+std-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-lite": {
+   "round": 111,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-futures-lite+default-dev:powerpcspe (>= 1.9.0-~~) | librust-futures-lite+default-dev:powerpcspe (>= 1.9.0-~~)"
+   ]
+  },
+  "rust-futures-macro": {
+   "round": 76,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-macro-0.3.31-dev:powerpcspe | librust-futures-macro-0.3.31-dev:powerpcspe"
+   ]
+  },
+  "rust-futures-sink": {
+   "round": 77,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-sink-0.3-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-sink-0.3-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-task": {
+   "round": 73,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-task-0.3+std-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-task-0.3+std-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-futures-util": {
+   "round": 74,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-futures-util-0.3+std-dev:powerpcspe (>= 0.3.31-~~) | librust-futures-util-0.3+std-dev:powerpcspe (>= 0.3.31-~~)"
+   ]
+  },
+  "rust-generic-array": {
+   "round": 107,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-generic-array-0.14+default-dev:powerpcspe (>= 0.14.4-~~) | librust-generic-array-0.14+default-dev:powerpcspe (>= 0.14.4-~~)"
+   ]
+  },
+  "rust-getrandom": {
+   "round": 44,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-getrandom-0.2-dev:powerpcspe (>= 0.2.15-~~) | librust-getrandom-0.2-dev:powerpcspe (>= 0.2.15-~~)"
+   ]
+  },
+  "rust-gimli": {
+   "round": 96,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-gimli-0.31+read-dev:powerpcspe (>= 0.31.1-~~) | librust-gimli-0.31+read-dev:powerpcspe (>= 0.31.1-~~)"
+   ]
+  },
+  "rust-git2": {
+   "round": 87,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-git2+default-dev:powerpcspe (< 0.21-~~)"
+   ]
+  },
+  "rust-git2-curl": {
+   "round": 91,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-git2-curl+default-dev:powerpcspe (< 0.22-~~) | librust-git2-curl+default-dev:powerpcspe (< 0.22-~~)"
+   ]
+  },
+  "rust-gix": {
+   "round": 92,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-0.69+blocking-http-transport-curl-dev:powerpcspe (>= 0.69.1-~~) | librust-gix-0.69+blocking-http-transport-curl-dev:powerpcspe (>= 0.69.1-~~)"
+   ]
+  },
+  "rust-gix-actor": {
+   "round": 94,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-actor-0.33+default-dev:powerpcspe (>= 0.33.1-~~) | librust-gix-actor-0.33+default-dev:powerpcspe (>= 0.33.1-~~)"
+   ]
+  },
+  "rust-gix-archive": {
+   "round": 95,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-archive-0.18-dev:powerpcspe | librust-gix-archive-0.18-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-attributes": {
+   "round": 96,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-attributes-0.23+default-dev:powerpcspe (>= 0.23.1-~~) | librust-gix-attributes-0.23+default-dev:powerpcspe (>= 0.23.1-~~)"
+   ]
+  },
+  "rust-gix-command": {
+   "round": 97,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-command-0.4+default-dev:powerpcspe | librust-gix-command-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-commitgraph": {
+   "round": 98,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-commitgraph-0.25+default-dev:powerpcspe (>= 0.25.1-~~) | librust-gix-commitgraph-0.25+default-dev:powerpcspe (>= 0.25.1-~~)"
+   ]
+  },
+  "rust-gix-config": {
+   "round": 99,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-config-0.42+default-dev:powerpcspe | librust-gix-config-0.42+default-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-credentials": {
+   "round": 100,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-credentials-0.26+default-dev:powerpcspe | librust-gix-credentials-0.26+default-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-date": {
+   "round": 101,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-date-0.9+default-dev:powerpcspe (>= 0.9.3-~~) | librust-gix-date-0.9+default-dev:powerpcspe (>= 0.9.3-~~)"
+   ]
+  },
+  "rust-gix-diff": {
+   "round": 102,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-diff-0.49+blob-dev:powerpcspe | librust-gix-diff-0.49+blob-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-filter": {
+   "round": 103,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-filter-0.16+default-dev:powerpcspe | librust-gix-filter-0.16+default-dev:powerpcspe"
+   ]
+  },
+  "rust-gix-hash": {
+   "round": 105,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-gix-hash-0.15+default-dev:powerpcspe (>= 0.15.1-~~) | librust-gix-hash-0.15+default-dev:powerpcspe (>= 0.15.1-~~)"
+   ]
+  },
+  "rust-glob": {
+   "round": 94,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-glob-0.3+default-dev:powerpcspe | librust-glob-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-globset": {
+   "round": 46,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-globset-0.4+default-dev:powerpcspe (>= 0.4.15-~~) | librust-globset-0.4+default-dev:powerpcspe (>= 0.4.15-~~)"
+   ]
+  },
+  "rust-hashbrown": {
+   "round": 22,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-hashbrown-0.14-dev:powerpcspe | librust-hashbrown-0.14-dev:powerpcspe"
+   ]
+  },
+  "rust-heck": {
+   "round": 17,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-heck-0.4+default-dev:powerpcspe | librust-heck-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-hex": {
+   "round": 44,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-hex-0.4+default-dev:powerpcspe (>= 0.4.3-~~) | librust-hex-0.4+default-dev:powerpcspe (>= 0.4.3-~~)"
+   ]
+  },
+  "rust-hostname": {
+   "round": 66,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-hostname-0.3+default-dev:powerpcspe | librust-hostname-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-human-format": {
+   "round": 112,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-human-format-1+default-dev:powerpcspe (>= 1.0.3-~~) | librust-human-format-1+default-dev:powerpcspe (>= 1.0.3-~~)"
+   ]
+  },
+  "rust-humantime": {
+   "round": 113,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-humantime-2+default-dev:powerpcspe (>= 2.1.0-~~) | librust-humantime-2+default-dev:powerpcspe (>= 2.1.0-~~)"
+   ]
+  },
+  "rust-iana-time-zone": {
+   "round": 115,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-iana-time-zone-0.1+default-dev:powerpcspe (>= 0.1.45-~~) | librust-iana-time-zone-0.1+default-dev:powerpcspe (>= 0.1.45-~~)"
+   ]
+  },
+  "rust-idna": {
+   "round": 71,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-idna-1+alloc-dev:powerpcspe (>= 1.0.3-~~) | librust-idna-1+alloc-dev:powerpcspe (>= 1.0.3-~~)"
+   ]
+  },
+  "rust-ignore": {
+   "round": 45,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-ignore-0.4+default-dev:powerpcspe (>= 0.4.22-~~) | librust-ignore-0.4+default-dev:powerpcspe (>= 0.4.22-~~)"
+   ]
+  },
+  "rust-indexmap": {
+   "round": 19,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-indexmap+default-dev:powerpcspe (>= 1-~~) | librust-indexmap+default-dev:powerpcspe (>= 1-~~)"
+   ]
+  },
+  "rust-interpolate-name": {
+   "round": 110,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-interpolate-name-0.2-dev:powerpcspe | librust-interpolate-name-0.2-dev:powerpcspe"
+   ]
+  },
+  "rust-is-executable": {
+   "round": 52,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-is-executable-1+default-dev:powerpcspe (>= 1.0.1-~~) | librust-is-executable-1+default-dev:powerpcspe (>= 1.0.1-~~)"
+   ]
+  },
+  "rust-is-terminal": {
+   "round": 62,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-is-terminal-0.4+default-dev:powerpcspe | librust-is-terminal-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-itertools": {
+   "round": 27,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-itertools+default-dev:powerpcspe (>= 0.10-~~) | librust-itertools+default-dev:powerpcspe (>= 0.10-~~)"
+   ]
+  },
+  "rust-itoa": {
+   "round": 40,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-itoa-1+default-dev:powerpcspe | librust-itoa-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-ivf": {
+   "round": 76,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-ivf-0.1+default-dev:powerpcspe | librust-ivf-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-jobserver": {
+   "round": 48,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-jobserver-0.1-dev:powerpcspe (>= 0.1.30-~~) | librust-jobserver-0.1-dev:powerpcspe (>= 0.1.30-~~)"
+   ]
+  },
+  "rust-js-sys": {
+   "round": 69,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-js-sys-0.3+default-dev:powerpcspe (>= 0.3.58-~~) | librust-js-sys-0.3+default-dev:powerpcspe (>= 0.3.58-~~)"
+   ]
+  },
+  "rust-kstring": {
+   "round": 51,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-kstring-2+default-dev:powerpcspe | librust-kstring-2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-lab": {
+   "round": 28,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-lab-0.11+default-dev:powerpcspe | librust-lab-0.11+default-dev:powerpcspe"
+   ]
+  },
+  "rust-lazy-static": {
+   "round": 56,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-lazy-static-1+default-dev:powerpcspe (>= 1.2-~~) | librust-lazy-static-1+default-dev:powerpcspe (>= 1.2-~~)"
+   ]
+  },
+  "rust-libc": {
+   "round": 14,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-libc-0.2-dev:powerpcspe (>= 0.2.156-~~) | librust-libc-0.2-dev:powerpcspe (>= 0.2.156-~~)"
+   ]
+  },
+  "rust-libgit2-sys": {
+   "round": 88,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-libgit2-sys-0.18+default-dev:powerpcspe (>= 0.18.1-~~) | librust-libgit2-sys-0.18+default-dev:powerpcspe (>= 0.18.1-~~)"
+   ]
+  },
+  "rust-libloading": {
+   "round": 95,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-libloading-0.8+default-dev:powerpcspe | librust-libloading-0.8+default-dev:powerpcspe"
+   ]
+  },
+  "rust-libm": {
+   "round": 31,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-libm-0.2+default-dev:powerpcspe | librust-libm-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-libnghttp2-sys": {
+   "round": 86,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-libnghttp2-sys-0.1+default-dev:powerpcspe (>= 0.1.3-~~) | librust-libnghttp2-sys-0.1+default-dev:powerpcspe (>= 0.1.3-~~)"
+   ]
+  },
+  "rust-libssh2-sys": {
+   "round": 89,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-libssh2-sys-0.3+default-dev:powerpcspe | librust-libssh2-sys-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-libz-sys": {
+   "round": 30,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-libz-sys-1+default-dev:powerpcspe (>= 1.1.20-~~) | librust-libz-sys-1+default-dev:powerpcspe (>= 1.1.20-~~)"
+   ]
+  },
+  "rust-linux-raw-sys": {
+   "round": 65,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-linux-raw-sys-0.4+elf-dev:powerpcspe (>= 0.4.14-~~) | librust-linux-raw-sys-0.4+elf-dev:powerpcspe (>= 0.4.14-~~)"
+   ]
+  },
+  "rust-lock-api": {
+   "round": 66,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-lock-api-0.4+arc-lock-dev:powerpcspe (>= 0.4.12-~~) | librust-lock-api-0.4+arc-lock-dev:powerpcspe (>= 0.4.12-~~)"
+   ]
+  },
+  "rust-log": {
+   "round": 26,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-log-0.4+default-dev:powerpcspe | librust-log-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-lru": {
+   "round": 118,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-lru-0.12+default-dev:powerpcspe | librust-lru-0.12+default-dev:powerpcspe"
+   ]
+  },
+  "rust-memchr": {
+   "round": 23,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-memchr-2+std-dev:powerpcspe (>= 2.4.1-~~) | librust-memchr-2+std-dev:powerpcspe (>= 2.4.1-~~)"
+   ]
+  },
+  "rust-memmap2": {
+   "round": 97,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-memmap2-0.9+default-dev:powerpcspe (>= 0.9.4-~~) | librust-memmap2-0.9+default-dev:powerpcspe (>= 0.9.4-~~)"
+   ]
+  },
+  "rust-minimal-lexical": {
+   "round": 41,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-minimal-lexical-0.2-dev:powerpcspe | librust-minimal-lexical-0.2-dev:powerpcspe"
+   ]
+  },
+  "rust-miniz-oxide": {
+   "round": 16,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-miniz-oxide-0-dev:powerpcspe (>= 0.7.1-~~) | librust-miniz-oxide-0-dev:powerpcspe (>= 0.7.1-~~)"
+   ]
+  },
+  "rust-nasm-rs": {
+   "round": 77,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-nasm-rs-0.2+default-dev:powerpcspe | librust-nasm-rs-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-new-debug-unreachable": {
+   "round": 79,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-new-debug-unreachable-1+default-dev:powerpcspe (>= 1.0.4-~~) | librust-new-debug-unreachable-1+default-dev:powerpcspe (>= 1.0.4-~~)"
+   ]
+  },
+  "rust-no-panic": {
+   "round": 68,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-no-panic-0.1+default-dev:powerpcspe | librust-no-panic-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-nom": {
+   "round": 40,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-nom-7+default-dev:powerpcspe (>= 7.1.1-~~) | librust-nom-7+default-dev:powerpcspe (>= 7.1.1-~~)"
+   ]
+  },
+  "rust-noop-proc-macro": {
+   "round": 35,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-noop-proc-macro-0.3+default-dev:powerpcspe | librust-noop-proc-macro-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-normalize-line-endings": {
+   "round": 104,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-normalize-line-endings-0.3+default-dev:powerpcspe | librust-normalize-line-endings-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-num-bigint": {
+   "round": 43,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-bigint-0.4+std-dev:powerpcspe | librust-num-bigint-0.4+std-dev:powerpcspe"
+   ]
+  },
+  "rust-num-conv": {
+   "round": 70,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-conv-0.1+default-dev:powerpcspe | librust-num-conv-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-num-cpus": {
+   "round": 80,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-num-cpus-1+default-dev:powerpcspe (>= 1.8.0-~~) | librust-num-cpus-1+default-dev:powerpcspe (>= 1.8.0-~~)"
+   ]
+  },
+  "rust-num-derive": {
+   "round": 36,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-derive-0.3+default-dev:powerpcspe | librust-num-derive-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-num-integer": {
+   "round": 44,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-integer-0.1+i128-dev:powerpcspe (>= 0.1.42-~~) | librust-num-integer-0.1+i128-dev:powerpcspe (>= 0.1.42-~~)"
+   ]
+  },
+  "rust-num-rational": {
+   "round": 42,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-rational-0.4+default-dev:powerpcspe (>= 0.4.1-~~) | librust-num-rational-0.4+default-dev:powerpcspe (>= 0.4.1-~~)"
+   ]
+  },
+  "rust-num-threads": {
+   "round": 71,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-threads-0.1+default-dev:powerpcspe (>= 0.1.2-~~) | librust-num-threads-0.1+default-dev:powerpcspe (>= 0.1.2-~~)"
+   ]
+  },
+  "rust-num-traits": {
+   "round": 29,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-num-traits-0.2+default-dev:powerpcspe | librust-num-traits-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-object": {
+   "round": 19,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-object-0.36+archive-dev:powerpcspe | librust-object-0.36+archive-dev:powerpcspe"
+   ]
+  },
+  "rust-once-cell": {
+   "round": 45,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-once-cell-1+std-dev:powerpcspe (>= 1.19.0-~~) | librust-once-cell-1+std-dev:powerpcspe (>= 1.19.0-~~)"
+   ]
+  },
+  "rust-openssl-probe": {
+   "round": 90,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-openssl-probe-0.1+default-dev:powerpcspe | librust-openssl-probe-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-openssl-sys": {
+   "round": 83,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-openssl-sys-0.9+default-dev:powerpcspe (>= 0.9.64-~~) | librust-openssl-sys-0.9+default-dev:powerpcspe (>= 0.9.64-~~)"
+   ]
+  },
+  "rust-ordered-float": {
+   "round": 67,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-ordered-float-4+default-dev:powerpcspe | librust-ordered-float-4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-owning-ref": {
+   "round": 81,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-owning-ref-0.4+default-dev:powerpcspe (>= 0.4.1-~~) | librust-owning-ref-0.4+default-dev:powerpcspe (>= 0.4.1-~~)"
+   ]
+  },
+  "rust-palette": {
+   "round": 119,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-palette-0.7+default-dev:powerpcspe (>= 0.7.5-~~) | librust-palette-0.7+default-dev:powerpcspe (>= 0.7.5-~~)"
+   ]
+  },
+  "rust-parking-lot": {
+   "round": 57,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-parking-lot-0.12+default-dev:powerpcspe | librust-parking-lot-0.12+default-dev:powerpcspe"
+   ]
+  },
+  "rust-parking-lot-core": {
+   "round": 57,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-parking-lot-core-0.9-dev:powerpcspe (>= 0.9.10-~~) | librust-parking-lot-core-0.9-dev:powerpcspe (>= 0.9.10-~~)"
+   ]
+  },
+  "rust-paste": {
+   "round": 81,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-paste-1+default-dev:powerpcspe | librust-paste-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-percent-encoding": {
+   "round": 72,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-percent-encoding-2+alloc-dev:powerpcspe (>= 2.3.1-~~) | librust-percent-encoding-2+alloc-dev:powerpcspe (>= 2.3.1-~~)"
+   ]
+  },
+  "rust-phf": {
+   "round": 77,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-phf-0.11+default-dev:powerpcspe | librust-phf-0.11+default-dev:powerpcspe"
+   ]
+  },
+  "rust-phf-codegen": {
+   "round": 78,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-phf-codegen-0.11+default-dev:powerpcspe | librust-phf-codegen-0.11+default-dev:powerpcspe"
+   ]
+  },
+  "rust-pin-project-lite": {
+   "round": 59,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-pin-project-lite-0.2+default-dev:powerpcspe (>= 0.2.9-~~) | librust-pin-project-lite-0.2+default-dev:powerpcspe (>= 0.2.9-~~)"
+   ]
+  },
+  "rust-pin-utils": {
+   "round": 78,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-pin-utils-0.1+default-dev:powerpcspe | librust-pin-utils-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-pkg-config": {
+   "round": 31,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-pkg-config-0.3+default-dev:powerpcspe (>= 0.3.9-~~) | librust-pkg-config-0.3+default-dev:powerpcspe (>= 0.3.9-~~)"
+   ]
+  },
+  "rust-portable-atomic": {
+   "round": 59,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-portable-atomic-1-dev:powerpcspe (>= 1.8-~~) | librust-portable-atomic-1-dev:powerpcspe (>= 1.8-~~)"
+   ]
+  },
+  "rust-powerfmt": {
+   "round": 72,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-powerfmt-0.2-dev:powerpcspe | librust-powerfmt-0.2-dev:powerpcspe"
+   ]
+  },
+  "rust-ppv-lite86": {
+   "round": 106,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-ppv-lite86-0.2+simd-dev:powerpcspe (>= 0.2.8-~~) | librust-ppv-lite86-0.2+simd-dev:powerpcspe (>= 0.2.8-~~)"
+   ]
+  },
+  "rust-predicates": {
+   "round": 101,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-predicates-3+color-dev:powerpcspe (>= 3.0.1-~~) | librust-predicates-3+color-dev:powerpcspe (>= 3.0.1-~~)"
+   ]
+  },
+  "rust-predicates-core": {
+   "round": 105,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-predicates-core-1+default-dev:powerpcspe | librust-predicates-core-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-predicates-tree": {
+   "round": 106,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-predicates-tree-1+default-dev:powerpcspe (>= 1.0.1-~~) | librust-predicates-tree-1+default-dev:powerpcspe (>= 1.0.1-~~)"
+   ]
+  },
+  "rust-pretty-assertions": {
+   "round": 59,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-pretty-assertions-dev:powerpcspe"
+   ]
+  },
+  "rust-prettyplease": {
+   "round": 96,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-prettyplease-0.2+default-dev:powerpcspe | librust-prettyplease-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-proc-macro2": {
+   "round": 11,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-proc-macro2-1+default-dev:powerpcspe | librust-proc-macro2-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-prodash": {
+   "round": 107,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-prodash-28+default-dev:powerpcspe | librust-prodash-28+default-dev:powerpcspe"
+   ]
+  },
+  "rust-quickcheck": {
+   "round": 73,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-quickcheck-1-dev:powerpcspe (>= 1.0.3-~~) | librust-quickcheck-1-dev:powerpcspe (>= 1.0.3-~~)"
+   ]
+  },
+  "rust-quickcheck-macros": {
+   "round": 112,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-quickcheck-macros-1-dev:powerpcspe | librust-quickcheck-macros-1-dev:powerpcspe"
+   ]
+  },
+  "rust-quote": {
+   "round": 13,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-quote-1+default-dev:powerpcspe | librust-quote-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-rand": {
+   "round": 27,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-rand-0.8+default-dev:powerpcspe | librust-rand-0.8+default-dev:powerpcspe | librust-rand-0.7+default-dev:powerpcspe | librust-rand-0.6+default-dev:powerpcspe | librust-rand-0.5+default-dev:powerpcspe | librust-rand-0.4+default-dev:powerpcspe | librust-rand-0.3+default-dev:powerpcspe (>= 0.3.10-~~)"
+   ]
+  },
+  "rust-rand-chacha": {
+   "round": 99,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-rand-chacha-0.3+std-dev:powerpcspe | librust-rand-chacha-0.3+std-dev:powerpcspe"
+   ]
+  },
+  "rust-rand-core": {
+   "round": 100,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-rand-core-0.6+alloc-dev:powerpcspe | librust-rand-core-0.6+alloc-dev:powerpcspe"
+   ]
+  },
+  "rust-ratatui": {
+   "round": 114,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-ratatui-0-dev:powerpcspe (>= 0.23-~~) | librust-ratatui-0-dev:powerpcspe (>= 0.23-~~)"
+   ]
+  },
+  "rust-rav1e": {
+   "round": 9,
+   "needed_by": [
+    "chafa",
+    "libgd2"
+   ],
+   "via": [
+    "librav1e-dev:powerpcspe",
+    "librav1e-dev:powerpcspe"
+   ]
+  },
+  "rust-rayon": {
+   "round": 23,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-rayon-1+default-dev:powerpcspe (>= 1.9-~~) | librust-rayon-1+default-dev:powerpcspe (>= 1.9-~~)"
+   ]
+  },
+  "rust-rayon-core": {
+   "round": 25,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-rayon-core-1+default-dev:powerpcspe (>= 1.12.1-~~) | librust-rayon-core-1+default-dev:powerpcspe (>= 1.12.1-~~)"
+   ]
+  },
+  "rust-regex": {
+   "round": 83,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-regex-1+default-dev:powerpcspe | librust-regex-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-regex-automata": {
+   "round": 47,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-regex-automata-0.4+dfa-onepass-dev:powerpcspe | librust-regex-automata-0.4+dfa-onepass-dev:powerpcspe"
+   ]
+  },
+  "rust-regex-syntax": {
+   "round": 49,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-regex-syntax-0.8+std-dev:powerpcspe (>= 0.8.5-~~) | librust-regex-syntax-0.8+std-dev:powerpcspe (>= 0.8.5-~~)"
+   ]
+  },
+  "rust-rustc-demangle": {
+   "round": 29,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-rustc-demangle-0.1+default-dev:powerpcspe (>= 0.1.24-~~) | librust-rustc-demangle-0.1+default-dev:powerpcspe (>= 0.1.24-~~)"
+   ]
+  },
+  "rust-rustc-hash": {
+   "round": 97,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-rustc-hash-1+default-dev:powerpcspe | librust-rustc-hash-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-rustc-std-workspace-core": {
+   "round": 15,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-rustc-std-workspace-core-1+default-dev:powerpcspe | librust-rustc-std-workspace-core-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-rustix": {
+   "round": 46,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-rustix-0.38+default-dev:powerpcspe | librust-rustix-0.38+default-dev:powerpcspe"
+   ]
+  },
+  "rust-ruzstd": {
+   "round": 24,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-ruzstd-0.7+default-dev:powerpcspe | librust-ruzstd-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-ryu": {
+   "round": 41,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-ryu-1+default-dev:powerpcspe | librust-ryu-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-same-file": {
+   "round": 50,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-same-file-1+default-dev:powerpcspe (>= 1.0.6-~~) | librust-same-file-1+default-dev:powerpcspe (>= 1.0.6-~~)"
+   ]
+  },
+  "rust-scan-fmt": {
+   "round": 82,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-scan-fmt-0.2-dev:powerpcspe (>= 0.2.6-~~) | librust-scan-fmt-0.2-dev:powerpcspe (>= 0.2.6-~~)"
+   ]
+  },
+  "rust-scopeguard": {
+   "round": 83,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-scopeguard-1-dev:powerpcspe (>= 1.1.0-~~) | librust-scopeguard-1-dev:powerpcspe (>= 1.1.0-~~)"
+   ]
+  },
+  "rust-semver": {
+   "round": 63,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-semver-1+default-dev:powerpcspe (>= 1.0.23-~~) | librust-semver-1+default-dev:powerpcspe (>= 1.0.23-~~)"
+   ]
+  },
+  "rust-serde": {
+   "round": 16,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-serde-1-dev:powerpcspe | librust-serde-1-dev:powerpcspe"
+   ]
+  },
+  "rust-serde-big-array": {
+   "round": 113,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-serde-big-array-0.5+default-dev:powerpcspe (>= 0.5.1-~~) | librust-serde-big-array-0.5+default-dev:powerpcspe (>= 0.5.1-~~)"
+   ]
+  },
+  "rust-serde-derive": {
+   "round": 17,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-serde-derive-1+default-dev:powerpcspe | librust-serde-derive-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-serde-json": {
+   "round": 33,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-serde-json-1+default-dev:powerpcspe | librust-serde-json-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-serde-spanned": {
+   "round": 48,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-serde-spanned-0.6+default-dev:powerpcspe (>= 0.6.7-~~) | librust-serde-spanned-0.6+default-dev:powerpcspe (>= 0.6.7-~~)"
+   ]
+  },
+  "rust-serde-test": {
+   "round": 34,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-serde-test-1+default-dev:powerpcspe | librust-serde-test-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-serde-untagged": {
+   "round": 64,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-serde-untagged-0.1+default-dev:powerpcspe (>= 0.1.6-~~) | librust-serde-untagged-0.1+default-dev:powerpcspe (>= 0.1.6-~~)"
+   ]
+  },
+  "rust-serde-value": {
+   "round": 66,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-serde-value-0.7+default-dev:powerpcspe | librust-serde-value-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-serial-test": {
+   "round": 53,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-serial-test-dev:powerpcspe"
+   ]
+  },
+  "rust-serial-test-derive": {
+   "round": 58,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-serial-test-derive-2.0+async-dev:powerpcspe | librust-serial-test-derive-2.0+async-dev:powerpcspe"
+   ]
+  },
+  "rust-sha2": {
+   "round": 54,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-sha2-0.10+default-dev:powerpcspe (>= 0.10.8-~~) | librust-sha2-0.10+default-dev:powerpcspe (>= 0.10.8-~~)"
+   ]
+  },
+  "rust-sha2-asm": {
+   "round": 56,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-sha2-asm-0.6+default-dev:powerpcspe (>= 0.6.1-~~) | librust-sha2-asm-0.6+default-dev:powerpcspe (>= 0.6.1-~~)"
+   ]
+  },
+  "rust-shell-escape": {
+   "round": 57,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-shell-escape-0.1+default-dev:powerpcspe (>= 0.1.5-~~) | librust-shell-escape-0.1+default-dev:powerpcspe (>= 0.1.5-~~)"
+   ]
+  },
+  "rust-shlex": {
+   "round": 49,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-shlex-1+default-dev:powerpcspe (>= 1.3.0-~~) | librust-shlex-1+default-dev:powerpcspe (>= 1.3.0-~~)"
+   ]
+  },
+  "rust-signal-hook": {
+   "round": 84,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-signal-hook-0.3+default-dev:powerpcspe | librust-signal-hook-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-signal-hook-registry": {
+   "round": 85,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-signal-hook-registry-1+default-dev:powerpcspe (>= 1.4-~~) | librust-signal-hook-registry-1+default-dev:powerpcspe (>= 1.4-~~)"
+   ]
+  },
+  "rust-simd-adler32": {
+   "round": 18,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-simd-adler32-0.3-dev:powerpcspe | librust-simd-adler32-0.3-dev:powerpcspe"
+   ]
+  },
+  "rust-simd-helpers": {
+   "round": 86,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-simd-helpers-0.1+default-dev:powerpcspe | librust-simd-helpers-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-slab": {
+   "round": 79,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-slab-0.4+default-dev:powerpcspe (>= 0.4.2-~~) | librust-slab-0.4+default-dev:powerpcspe (>= 0.4.2-~~)"
+   ]
+  },
+  "rust-smallvec": {
+   "round": 58,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-smallvec-1+default-dev:powerpcspe (>= 1.6.1-~~) | librust-smallvec-1+default-dev:powerpcspe (>= 1.6.1-~~)"
+   ]
+  },
+  "rust-socket2": {
+   "round": 82,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-socket2-0.5+default-dev:powerpcspe | librust-socket2-0.5+default-dev:powerpcspe"
+   ]
+  },
+  "rust-spin": {
+   "round": 67,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-spin-0.9+once-dev:powerpcspe (>= 0.9.8-~~) | librust-spin-0.9+once-dev:powerpcspe (>= 0.9.8-~~)"
+   ]
+  },
+  "rust-stable-deref-trait": {
+   "round": 82,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-stable-deref-trait-1+default-dev:powerpcspe | librust-stable-deref-trait-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-static-assertions": {
+   "round": 28,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-static-assertions-1-dev:powerpcspe | librust-static-assertions-1-dev:powerpcspe"
+   ]
+  },
+  "rust-strsim-0.10": {
+   "round": 84,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-strsim-0+default-dev:powerpcspe (>= 0.10-~~) | librust-strsim-0+default-dev:powerpcspe (>= 0.10-~~)"
+   ]
+  },
+  "rust-strum": {
+   "round": 120,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-strum-0.26+default-dev:powerpcspe | librust-strum-0.26+default-dev:powerpcspe"
+   ]
+  },
+  "rust-subtle": {
+   "round": 105,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-subtle-2-dev:powerpcspe (>= 2.4-~~) | librust-subtle-2-dev:powerpcspe (>= 2.4-~~)"
+   ]
+  },
+  "rust-sval": {
+   "round": 27,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-sval-2-dev:powerpcspe (>= 2.1-~~) | librust-sval-2-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-sval-buffer": {
+   "round": 36,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-sval-buffer-2+alloc-dev:powerpcspe (>= 2.1-~~) | librust-sval-buffer-2+alloc-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-sval-derive": {
+   "round": 28,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-sval-derive-2+default-dev:powerpcspe (>= 2.6.1-~~) | librust-sval-derive-2+default-dev:powerpcspe (>= 2.6.1-~~)"
+   ]
+  },
+  "rust-sval-dynamic": {
+   "round": 37,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-sval-dynamic-2-dev:powerpcspe (>= 2.1-~~) | librust-sval-dynamic-2-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-sval-fmt": {
+   "round": 38,
+   "needed_by": [
+    "rust-cbindgen",
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-sval-fmt-2-dev:powerpcspe (>= 2.1-~~) | librust-sval-fmt-2-dev:powerpcspe (>= 2.1-~~)",
+    "librust-sval-fmt-2-dev:powerpcspe (>= 2.1-~~) | librust-sval-fmt-2-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-sval-ref": {
+   "round": 29,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-sval-ref-2-dev:powerpcspe (>= 2.1-~~) | librust-sval-ref-2-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-sval-serde": {
+   "round": 39,
+   "needed_by": [
+    "rust-cbindgen",
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-sval-serde-2+alloc-dev:powerpcspe (>= 2.1-~~) | librust-sval-serde-2+alloc-dev:powerpcspe (>= 2.1-~~)",
+    "librust-sval-serde-2+alloc-dev:powerpcspe (>= 2.1-~~) | librust-sval-serde-2+alloc-dev:powerpcspe (>= 2.1-~~)"
+   ]
+  },
+  "rust-syn": {
+   "round": 14,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-syn-2+default-dev:powerpcspe | librust-syn-2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-syn-1": {
+   "round": 80,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-syn-1+default-dev:powerpcspe | librust-syn-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-syslog": {
+   "round": 64,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-syslog-6+default-dev:powerpcspe | librust-syslog-6+default-dev:powerpcspe"
+   ]
+  },
+  "rust-system-deps": {
+   "round": 87,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-system-deps-7+default-dev:powerpcspe | librust-system-deps-7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-tempfile": {
+   "round": 42,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-tempfile-3+default-dev:powerpcspe | librust-tempfile-3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-terminal-size": {
+   "round": 85,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-terminal-size-0+default-dev:powerpcspe (>= 0.3.0-~~) | librust-terminal-size-0+default-dev:powerpcspe (>= 0.3.0-~~)"
+   ]
+  },
+  "rust-terminfo": {
+   "round": 75,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-terminfo-0+default-dev:powerpcspe | librust-terminfo-0+default-dev:powerpcspe"
+   ]
+  },
+  "rust-termtree": {
+   "round": 107,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-termtree-0.4+default-dev:powerpcspe | librust-termtree-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-thiserror-1": {
+   "round": 32,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-thiserror-1+default-dev:powerpcspe | librust-thiserror-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-thiserror-impl-1": {
+   "round": 33,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-thiserror-impl-1.0.69+default-dev:powerpcspe | librust-thiserror-impl-1.0.69+default-dev:powerpcspe"
+   ]
+  },
+  "rust-time": {
+   "round": 67,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-time-0.3+default-dev:powerpcspe | librust-time-0.3+default-dev:powerpcspe"
+   ]
+  },
+  "rust-time-core": {
+   "round": 74,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-time-core-0.1.2+default-dev:powerpcspe | librust-time-core-0.1.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-time-macros": {
+   "round": 75,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-time-macros-0.2.19+default-dev:powerpcspe | librust-time-macros-0.2.19+default-dev:powerpcspe"
+   ]
+  },
+  "rust-toml": {
+   "round": 47,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-toml-0.8+default-dev:powerpcspe (>= 0.8.8-~~) | librust-toml-0.8+default-dev:powerpcspe (>= 0.8.8-~~)"
+   ]
+  },
+  "rust-toml-datetime": {
+   "round": 49,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-toml-datetime-0.6+default-dev:powerpcspe (>= 0.6.8-~~) | librust-toml-datetime-0.6+default-dev:powerpcspe (>= 0.6.8-~~)"
+   ]
+  },
+  "rust-toml-edit": {
+   "round": 50,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-toml-edit-0.22+display-dev:powerpcspe (>= 0.22.20-~~) | librust-toml-edit-0.22+display-dev:powerpcspe (>= 0.22.20-~~)"
+   ]
+  },
+  "rust-tracing": {
+   "round": 58,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-tracing-0.1+std-dev:powerpcspe (>= 0.1.40-~~) | librust-tracing-0.1+std-dev:powerpcspe (>= 0.1.40-~~)"
+   ]
+  },
+  "rust-tracing-attributes": {
+   "round": 60,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-tracing-attributes-0.1+default-dev:powerpcspe (>= 0.1.27-~~) | librust-tracing-attributes-0.1+default-dev:powerpcspe (>= 0.1.27-~~)"
+   ]
+  },
+  "rust-tracing-core": {
+   "round": 61,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-tracing-core-0.1+std-dev:powerpcspe (>= 0.1.32-~~) | librust-tracing-core-0.1+std-dev:powerpcspe (>= 0.1.32-~~)"
+   ]
+  },
+  "rust-twox-hash": {
+   "round": 25,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-twox-hash-1-dev:powerpcspe (>= 1.6-~~) | librust-twox-hash-1-dev:powerpcspe (>= 1.6-~~)"
+   ]
+  },
+  "rust-typed-arena": {
+   "round": 98,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-typed-arena-2+default-dev:powerpcspe | librust-typed-arena-2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-typeid": {
+   "round": 65,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-typeid-1+default-dev:powerpcspe | librust-typeid-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-typenum": {
+   "round": 108,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-typenum-1+default-dev:powerpcspe (>= 1.12-~~) | librust-typenum-1+default-dev:powerpcspe (>= 1.12-~~)"
+   ]
+  },
+  "rust-unicase": {
+   "round": 86,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-unicase-2+default-dev:powerpcspe (>= 2.6.0-~~) | librust-unicase-2+default-dev:powerpcspe (>= 2.6.0-~~)"
+   ]
+  },
+  "rust-unicode-ident": {
+   "round": 12,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-unicode-ident-1+default-dev:powerpcspe | librust-unicode-ident-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-unicode-segmentation": {
+   "round": 18,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-unicode-segmentation-1+default-dev:powerpcspe (>= 1.2.0-~~) | librust-unicode-segmentation-1+default-dev:powerpcspe (>= 1.2.0-~~)"
+   ]
+  },
+  "rust-unicode-width": {
+   "round": 60,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-unicode-width-0.2+default-dev:powerpcspe | librust-unicode-width-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-unicode-xid": {
+   "round": 68,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-unicode-xid-0.2+default-dev:powerpcspe (>= 0.2.4-~~) | librust-unicode-xid-0.2+default-dev:powerpcspe (>= 0.2.4-~~)"
+   ]
+  },
+  "rust-url": {
+   "round": 69,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-url-2+default-dev:powerpcspe (>= 2.5.2-~~) | librust-url-2+default-dev:powerpcspe (>= 2.5.2-~~)"
+   ]
+  },
+  "rust-utf8parse": {
+   "round": 91,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-utf8parse-0.2+default-dev:powerpcspe (>= 0.2.1-~~) | librust-utf8parse-0.2+default-dev:powerpcspe (>= 0.2.1-~~)"
+   ]
+  },
+  "rust-v-frame": {
+   "round": 34,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-v-frame-0.3+default-dev:powerpcspe (>= 0.3.1-~~) | librust-v-frame-0.3+default-dev:powerpcspe (>= 0.3.1-~~)"
+   ]
+  },
+  "rust-value-bag": {
+   "round": 30,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-value-bag-1+error-dev:powerpcspe (>= 1.7-~~) | librust-value-bag-1+error-dev:powerpcspe (>= 1.7-~~)"
+   ]
+  },
+  "rust-value-bag-serde1": {
+   "round": 31,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-value-bag-serde1-1+alloc-dev:powerpcspe (>= 1.9.0-~~) | librust-value-bag-serde1-1+alloc-dev:powerpcspe (>= 1.9.0-~~)"
+   ]
+  },
+  "rust-value-bag-sval2": {
+   "round": 35,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-value-bag-sval2-1+alloc-dev:powerpcspe (>= 1.9.0-~~) | librust-value-bag-sval2-1+alloc-dev:powerpcspe (>= 1.9.0-~~)"
+   ]
+  },
+  "rust-vcpkg": {
+   "round": 85,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-vcpkg-0.2+default-dev:powerpcspe (>= 0.2.8-~~) | librust-vcpkg-0.2+default-dev:powerpcspe (>= 0.2.8-~~)"
+   ]
+  },
+  "rust-version-check": {
+   "round": 109,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-version-check-0.9+default-dev:powerpcspe | librust-version-check-0.9+default-dev:powerpcspe"
+   ]
+  },
+  "rust-version-compare": {
+   "round": 89,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-version-compare-0.1+default-dev:powerpcspe | librust-version-compare-0.1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-wait-timeout": {
+   "round": 108,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wait-timeout-0.2+default-dev:powerpcspe | librust-wait-timeout-0.2+default-dev:powerpcspe"
+   ]
+  },
+  "rust-walkdir": {
+   "round": 53,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-walkdir-2+default-dev:powerpcspe (>= 2.4.0-~~) | librust-walkdir-2+default-dev:powerpcspe (>= 2.4.0-~~)"
+   ]
+  },
+  "rust-wasm-bindgen": {
+   "round": 116,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wasm-bindgen-0.2+default-dev:powerpcspe (>= 0.2.87-~~) | librust-wasm-bindgen-0.2+default-dev:powerpcspe (>= 0.2.87-~~)"
+   ]
+  },
+  "rust-wasm-bindgen-backend": {
+   "round": 119,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wasm-bindgen-backend-0.2.99+spans-dev:powerpcspe | librust-wasm-bindgen-backend-0.2.99+spans-dev:powerpcspe"
+   ]
+  },
+  "rust-wasm-bindgen-macro": {
+   "round": 117,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wasm-bindgen-macro-0.2.99+spans-dev:powerpcspe | librust-wasm-bindgen-macro-0.2.99+spans-dev:powerpcspe"
+   ]
+  },
+  "rust-wasm-bindgen-macro-support": {
+   "round": 118,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wasm-bindgen-macro-support-0.2.99+spans-dev:powerpcspe | librust-wasm-bindgen-macro-support-0.2.99+spans-dev:powerpcspe"
+   ]
+  },
+  "rust-wasm-bindgen-shared": {
+   "round": 120,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-wasm-bindgen-shared-0.2.99+default-dev:powerpcspe | librust-wasm-bindgen-shared-0.2.99+default-dev:powerpcspe"
+   ]
+  },
+  "rust-winapi": {
+   "round": 52,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-winapi-0.3+consoleapi-dev:powerpcspe | librust-winapi-0.3+consoleapi-dev:powerpcspe"
+   ]
+  },
+  "rust-winapi-i686-pc-windows-gnu": {
+   "round": 53,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-winapi-i686-pc-windows-gnu-0.4+default-dev:powerpcspe | librust-winapi-i686-pc-windows-gnu-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-winapi-util": {
+   "round": 51,
+   "needed_by": [
+    "rust-cargo-c"
+   ],
+   "via": [
+    "librust-winapi-util-0.1+default-dev:powerpcspe (>= 0.1.1-~~) | librust-winapi-util-0.1+default-dev:powerpcspe (>= 0.1.1-~~)"
+   ]
+  },
+  "rust-winapi-x86-64-pc-windows-gnu": {
+   "round": 54,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-winapi-x86-64-pc-windows-gnu-0.4+default-dev:powerpcspe | librust-winapi-x86-64-pc-windows-gnu-0.4+default-dev:powerpcspe"
+   ]
+  },
+  "rust-winnow": {
+   "round": 52,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-winnow-0.6+default-dev:powerpcspe (>= 0.6.18-~~) | librust-winnow-0.6+default-dev:powerpcspe (>= 0.6.18-~~)"
+   ]
+  },
+  "rust-y4m": {
+   "round": 90,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-y4m-0.8+default-dev:powerpcspe | librust-y4m-0.8+default-dev:powerpcspe"
+   ]
+  },
+  "rust-yansi": {
+   "round": 61,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-yansi-1+default-dev:powerpcspe | librust-yansi-1+default-dev:powerpcspe"
+   ]
+  },
+  "rust-zerocopy": {
+   "round": 110,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-zerocopy-0.7+default-dev:powerpcspe | librust-zerocopy-0.7+default-dev:powerpcspe"
+   ]
+  },
+  "rust-zerocopy-derive": {
+   "round": 112,
+   "needed_by": [
+    "rust-cbindgen"
+   ],
+   "via": [
+    "librust-zerocopy-derive-0.7.34+default-dev:powerpcspe | librust-zerocopy-derive-0.7.34+default-dev:powerpcspe"
+   ]
+  },
+  "rust-zeroize": {
+   "round": 18,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-zeroize-1-dev:powerpcspe (>= 1.4-~~) | librust-zeroize-1-dev:powerpcspe (>= 1.4-~~)"
+   ]
+  },
+  "rust-zeroize-derive": {
+   "round": 19,
+   "needed_by": [
+    "rust-rav1e"
+   ],
+   "via": [
+    "librust-zeroize-derive-1+default-dev:powerpcspe (>= 1.3-~~) | librust-zeroize-derive-1+default-dev:powerpcspe (>= 1.3-~~)"
+   ]
+  },
+  "rustc": {
+   "round": 4,
+   "needed_by": [
+    "chromium",
+    "gcc-14"
+   ],
+   "via": [
+    "libstd-rust-dev:powerpcspe (>= 1.84) | libstd-rust-dev:powerpcspe (>= 1.84)",
+    "cargo:powerpcspe | cargo:powerpcspe"
+   ]
+  },
+  "samba": {
+   "round": 9,
+   "needed_by": [
+    "libcanberra"
+   ],
+   "via": [
+    "libtdb-dev:powerpcspe (>= 1.1)"
+   ]
+  },
+  "sane-backends": {
+   "round": 11,
+   "needed_by": [
+    "colord"
+   ],
+   "via": [
+    "libsane-dev:powerpcspe"
+   ]
+  },
+  "sdl12-compat": {
+   "round": 13,
+   "needed_by": [
+    "libvisual"
+   ],
+   "via": [
+    "libsdl1.2-dev:powerpcspe"
+   ]
+  },
+  "serd": {
+   "round": 12,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft"
+   ],
+   "via": [
+    "libserd-0-0:powerpcspe (>= 0.30.2)",
+    "libserd-0-0:powerpcspe (>= 0.30.2)"
+   ]
+  },
+  "shine": {
+   "round": 13,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libshine3:powerpcspe (>= 3.1.0)",
+    "libshine3:powerpcspe (>= 3.1.0)"
+   ]
+  },
+  "slurm-wlm": {
+   "round": 10,
+   "needed_by": [
+    "mpich"
+   ],
+   "via": [
+    "libslurm-dev:powerpcspe (>= 23.11)"
+   ]
+  },
+  "snappy": {
+   "round": 11,
+   "needed_by": [
+    "mariadb"
+   ],
+   "via": [
+    "libsnappy-dev:powerpcspe"
+   ]
+  },
+  "sndio": {
+   "round": 10,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft",
+    "qrencode"
+   ],
+   "via": [
+    "libsndio-dev:powerpcspe",
+    "libsndio-dev:powerpcspe",
+    "libsndio-dev:powerpcspe"
+   ]
+  },
+  "snowball": {
+   "round": 12,
+   "needed_by": [
+    "gnome-online-accounts",
+    "libadwaita-1"
+   ],
+   "via": [
+    "libstemmer0d:powerpcspe (>= 0+svn527)",
+    "libstemmer0d:powerpcspe (>= 0+svn527)"
+   ]
+  },
+  "socat": {
+   "round": 11,
+   "needed_by": [
+    "lirc"
+   ],
+   "via": [
+    "socat:powerpcspe"
+   ]
+  },
+  "sord": {
+   "round": 13,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft"
+   ],
+   "via": [
+    "libsord-0-0:powerpcspe (>= 0.14.0~dfsg0)",
+    "libsord-0-0:powerpcspe (>= 0.14.0~dfsg0)"
+   ]
+  },
+  "speech-dispatcher": {
+   "round": 15,
+   "needed_by": [
+    "qtspeech-opensource-src"
+   ],
+   "via": [
+    "libspeechd-dev:powerpcspe"
+   ]
+  },
+  "speex": {
+   "round": 14,
+   "needed_by": [
+    "chromaprint",
+    "gst-plugins-good1.0",
+    "libheif"
+   ],
+   "via": [
+    "libspeex1:powerpcspe (>= 1.2~)",
+    "libspeex-dev:powerpcspe (>= 1.1.6)",
+    "libspeex1:powerpcspe (>= 1.2~)"
+   ]
+  },
+  "sphinxbase": {
+   "round": 25,
+   "needed_by": [
+    "kvazaar",
+    "pocketsphinx"
+   ],
+   "via": [
+    "libsphinxbase3t64:powerpcspe (>= 0.8+5prealpha+1)",
+    "libsphinxbase-dev:powerpcspe"
+   ]
+  },
+  "spirv-tools": {
+   "round": 25,
+   "needed_by": [
+    "glslang",
+    "libplacebo"
+   ],
+   "via": [
+    "spirv-tools:powerpcspe (>= 2025.1~rc1)",
+    "spirv-tools:powerpcspe (>= 2025.1~rc1)"
+   ]
+  },
+  "sratom": {
+   "round": 15,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft"
+   ],
+   "via": [
+    "libsratom-0-0:powerpcspe (>= 0.4.6~dfsg0)",
+    "libsratom-0-0:powerpcspe (>= 0.4.6~dfsg0)"
+   ]
+  },
+  "srt": {
+   "round": 17,
+   "needed_by": [
+    "gegl",
+    "x264"
+   ],
+   "via": [
+    "libsrt1.5-gnutls:powerpcspe (>= 1.5.4)",
+    "libsrt1.5-gnutls:powerpcspe (>= 1.5.4)"
+   ]
+  },
+  "startup-notification": {
+   "round": 12,
+   "needed_by": [
+    "libxfce4ui",
+    "mousepad",
+    "ristretto"
+   ],
+   "via": [
+    "libstartup-notification0-dev:powerpcspe",
+    "libstartup-notification0:powerpcspe (>= 0.4)",
+    "libstartup-notification0:powerpcspe (>= 0.4)"
+   ]
+  },
+  "subunit": {
+   "round": 3,
+   "needed_by": [
+    "check",
+    "libinput"
+   ],
+   "via": [
+    "libsubunit-dev:powerpcspe",
+    "libsubunit-dev:powerpcspe"
+   ]
+  },
+  "suitesparse": {
+   "round": 11,
+   "needed_by": [
+    "gimp"
+   ],
+   "via": [
+    "libumfpack6:powerpcspe (>= 1:7.0.1)"
+   ]
+  },
+  "svt-av1": {
+   "round": 9,
+   "needed_by": [
+    "libavif"
+   ],
+   "via": [
+    "libsvtav1enc-dev:powerpcspe"
+   ]
+  },
+  "sysprof": {
+   "round": 2,
+   "needed_by": [
+    "glib2.0",
+    "gsettings-desktop-schemas"
+   ],
+   "via": [
+    "libsysprof-capture-4-dev:powerpcspe (>= 3.38.0)",
+    "libsysprof-capture-4-dev:powerpcspe (>= 3.38.0)"
+   ]
+  },
+  "systemd": {
+   "round": 1,
+   "needed_by": [
+    "bluez",
+    "xorg-server"
+   ],
+   "via": [
+    "libsystemd-dev:powerpcspe",
+    "libudev-dev:powerpcspe (>= 151-3)"
+   ]
+  },
+  "systemtap": {
+   "round": 3,
+   "needed_by": [
+    "gcc-14"
+   ],
+   "via": [
+    "systemtap-sdt-dev:powerpcspe"
+   ]
+  },
+  "taglib": {
+   "round": 16,
+   "needed_by": [
+    "glade"
+   ],
+   "via": [
+    "libtag2:powerpcspe (>= 2.0)"
+   ]
+  },
+  "tclap": {
+   "round": 13,
+   "needed_by": [
+    "opencc"
+   ],
+   "via": [
+    "libtclap-dev:powerpcspe"
+   ]
+  },
+  "teckit": {
+   "round": 15,
+   "needed_by": [
+    "texlive-bin"
+   ],
+   "via": [
+    "libteckit-dev:powerpcspe"
+   ]
+  },
+  "tesseract": {
+   "round": 27,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libtesseract5:powerpcspe (>= 5.5.0)"
+   ]
+  },
+  "texlive-bin": {
+   "round": 12,
+   "needed_by": [
+    "evince"
+   ],
+   "via": [
+    "libkpathsea-dev:powerpcspe"
+   ]
+  },
+  "tiff": {
+   "round": 4,
+   "needed_by": [
+    "djvulibre",
+    "gdk-pixbuf",
+    "gtk+3.0"
+   ],
+   "via": [
+    "libtiff-dev:powerpcspe",
+    "libtiff-dev:powerpcspe",
+    "libtiff-dev:powerpcspe"
+   ]
+  },
+  "tinyxml": {
+   "round": 14,
+   "needed_by": [
+    "fcitx",
+    "presage"
+   ],
+   "via": [
+    "libtinyxml2.6.2v5:powerpcspe (>= 2.6.2)",
+    "libtinyxml-dev:powerpcspe (>= 2.5.3)"
+   ]
+  },
+  "tpm2-tss": {
+   "round": 4,
+   "needed_by": [
+    "systemd"
+   ],
+   "via": [
+    "libtss2-dev:powerpcspe"
+   ]
+  },
+  "tslib": {
+   "round": 11,
+   "needed_by": [
+    "gpgme1.0"
+   ],
+   "via": [
+    "libts0t64:powerpcspe (>= 1.15)"
+   ]
+  },
+  "twolame": {
+   "round": 15,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libtwolame0:powerpcspe (>= 0.3.10)",
+    "libtwolame0:powerpcspe (>= 0.3.10)"
+   ]
+  },
+  "ucx": {
+   "round": 9,
+   "needed_by": [
+    "mpi-defaults"
+   ],
+   "via": [
+    "libucx0:powerpcspe"
+   ]
+  },
+  "udisks2": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "uhttpmock": {
+   "round": 16,
+   "needed_by": [
+    "msgraph"
+   ],
+   "via": [
+    "libuhttpmock-dev:powerpcspe (>= 0.11.0)"
+   ]
+  },
+  "unixodbc": {
+   "round": 9,
+   "needed_by": [
+    "apr-util"
+   ],
+   "via": [
+    "unixodbc-dev:powerpcspe"
+   ]
+  },
+  "ust": {
+   "round": 11,
+   "needed_by": [
+    "pipewire"
+   ],
+   "via": [
+    "liblttng-ust1t64:powerpcspe (>= 2.13.0)"
+   ]
+  },
+  "uthash": {
+   "round": 8,
+   "needed_by": [
+    "tpm2-tss"
+   ],
+   "via": [
+    "uthash-dev:powerpcspe"
+   ]
+  },
+  "v4l-utils": {
+   "round": 15,
+   "needed_by": [
+    "colord",
+    "sane-backends"
+   ],
+   "via": [
+    "libv4l-0t64:powerpcspe (>= 0.5.0)",
+    "libv4l-dev:powerpcspe"
+   ]
+  },
+  "vala": {
+   "round": 4,
+   "needed_by": [
+    "libgusb"
+   ],
+   "via": [
+    "valac:powerpcspe"
+   ]
+  },
+  "vamp-plugin-sdk": {
+   "round": 28,
+   "needed_by": [
+    "rubberband"
+   ],
+   "via": [
+    "vamp-plugin-sdk:powerpcspe"
+   ]
+  },
+  "vo-amrwbenc": {
+   "round": 16,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libvo-amrwbenc0:powerpcspe (>= 0.1.3)",
+    "libvo-amrwbenc0:powerpcspe (>= 0.1.3)"
+   ]
+  },
+  "vulkan-loader": {
+   "round": 4,
+   "needed_by": [
+    "libva",
+    "x11-utils",
+    "xserver-xorg-input-libinput"
+   ],
+   "via": [
+    "libvulkan1:powerpcspe",
+    "libvulkan1:powerpcspe",
+    "libvulkan1:powerpcspe"
+   ]
+  },
+  "wavpack": {
+   "round": 17,
+   "needed_by": [
+    "glade"
+   ],
+   "via": [
+    "libwavpack1:powerpcspe (>= 4.60)"
+   ]
+  },
+  "webkit2gtk": {
+   "round": 8,
+   "needed_by": [
+    "libproxy"
+   ],
+   "via": [
+    "libjavascriptcoregtk-4.1-dev:powerpcspe"
+   ]
+  },
+  "webrtc-audio-processing": {
+   "round": 11,
+   "needed_by": [
+    "pulseaudio"
+   ],
+   "via": [
+    "libwebrtc-audio-processing-dev:powerpcspe (>= 1.0)"
+   ]
+  },
+  "wireplumber": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "woff2": {
+   "round": 14,
+   "needed_by": [
+    "webkit2gtk"
+   ],
+   "via": [
+    "libwoff-dev:powerpcspe"
+   ]
+  },
+  "x11-utils": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "x264": {
+   "round": 16,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libx264-164:powerpcspe (>= 2:0.164.3108+git31e19f9)",
+    "libx264-164:powerpcspe (>= 2:0.164.3108+git31e19f9)"
+   ]
+  },
+  "x265": {
+   "round": 17,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libx265-215:powerpcspe (>= 4.1)",
+    "libx265-215:powerpcspe (>= 4.1)"
+   ]
+  },
+  "xcb-util-cursor": {
+   "round": 12,
+   "needed_by": [
+    "gpgme1.0"
+   ],
+   "via": [
+    "libxcb-cursor0:powerpcspe (>= 0.0.99)"
+   ]
+  },
+  "xdg-desktop-portal-gtk": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "xfce4-dev-tools": {
+   "round": 11,
+   "needed_by": [
+    "libxfce4util"
+   ],
+   "via": [
+    "xfce4-dev-tools:powerpcspe"
+   ]
+  },
+  "xfconf": {
+   "round": 11,
+   "needed_by": [
+    "mousepad",
+    "ristretto"
+   ],
+   "via": [
+    "libxfconf-0-dev:powerpcspe",
+    "libxfconf-0-dev:powerpcspe"
+   ]
+  },
+  "xorg-server": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "xserver-xorg-input-libinput": {
+   "round": 0,
+   "needed_by": [
+    "target"
+   ],
+   "via": []
+  },
+  "xvidcore": {
+   "round": 18,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libxvidcore4:powerpcspe (>= 1.2.2)",
+    "libxvidcore4:powerpcspe (>= 1.2.2)"
+   ]
+  },
+  "z3": {
+   "round": 4,
+   "needed_by": [
+    "libepoxy",
+    "xorg-server"
+   ],
+   "via": [
+    "libz3-4:powerpcspe (>= 4.13.3)",
+    "libz3-4:powerpcspe (>= 4.13.3)"
+   ]
+  },
+  "zeromq3": {
+   "round": 18,
+   "needed_by": [
+    "gegl",
+    "x264"
+   ],
+   "via": [
+    "libzmq5:powerpcspe (>= 4.0.1+dfsg)",
+    "libzmq5:powerpcspe (>= 4.0.1+dfsg)"
+   ]
+  },
+  "zimg": {
+   "round": 28,
+   "needed_by": [
+    "kvazaar"
+   ],
+   "via": [
+    "libzimg2:powerpcspe (>= 0.3.1)"
+   ]
+  },
+  "zix": {
+   "round": 14,
+   "needed_by": [
+    "libsdl2",
+    "openal-soft",
+    "sord"
+   ],
+   "via": [
+    "libzix-0-0:powerpcspe (>= 0.4.2)",
+    "libzix-0-0:powerpcspe (>= 0.4.2)",
+    "libzix-dev:powerpcspe"
+   ]
+  },
+  "zvbi": {
+   "round": 19,
+   "needed_by": [
+    "chromaprint",
+    "libheif"
+   ],
+   "via": [
+    "libzvbi0t64:powerpcspe (>= 0.2.35)",
+    "libzvbi0t64:powerpcspe (>= 0.2.35)"
+   ]
+  },
+  "zziplib": {
+   "round": 16,
+   "needed_by": [
+    "texlive-bin"
+   ],
+   "via": [
+    "libzzip-dev:powerpcspe"
+   ]
+  }
+ },
+ "unresolved_dependencies": {},
+ "conflicts": {
+  "boost1.83": [
+   "g++ vs g++"
+  ],
+  "cracklib2": [
+   "python3 vs python3"
+  ],
+  "fftw3": [
+   "gcc vs gcc"
+  ],
+  "fprintd": [
+   "python3-dbus vs python3-dbus"
+  ],
+  "gcc-14": [
+   "binutils vs binutils"
+  ],
+  "gcc-mingw-w64": [
+   "g++-14 vs g++-14"
+  ],
+  "gexiv2": [
+   "python3 vs python3"
+  ],
+  "glibc": [
+   "perl vs perl"
+  ],
+  "glibmm2.4": [
+   "perl vs perl"
+  ],
+  "glibmm2.68": [
+   "perl vs perl"
+  ],
+  "gobject-introspection": [
+   "python3 vs python3"
+  ],
+  "graphite2": [
+   "python3 vs python3"
+  ],
+  "gstreamer1.0": [
+   "gcc vs gcc"
+  ],
+  "libxfce4util": [
+   "python3 vs python3"
+  ],
+  "lirc": [
+   "python3 vs python3"
+  ],
+  "modemmanager": [
+   "python3 vs python3"
+  ],
+  "mpfi": [
+   "gcc vs gcc"
+  ],
+  "mpi-defaults": [
+   "g++ vs g++"
+  ],
+  "mpich": [
+   "python3 vs python3"
+  ],
+  "network-manager": [
+   "python3 vs python3"
+  ],
+  "postgresql-17": [
+   "perl vs perl"
+  ],
+  "pyqt5-sip": [
+   "python3 vs python3"
+  ],
+  "pyyaml": [
+   "python3 vs python3"
+  ],
+  "rocm-compilersupport": [
+   "binutils vs binutils"
+  ],
+  "rocm-device-libs": [
+   "binutils vs binutils"
+  ],
+  "rocm-hipamd": [
+   "binutils vs binutils"
+  ],
+  "rust-cbindgen": [
+   "python3 vs python3"
+  ],
+  "rust-clang-sys": [
+   "binutils vs binutils"
+  ],
+  "subunit": [
+   "perl vs perl"
+  ],
+  "suitesparse": [
+   "gcc vs gcc"
+  ],
+  "sysprof": [
+   "binutils vs binutils"
+  ],
+  "systemtap": [
+   "python3 vs python3"
+  ],
+  "xfconf": [
+   "python3 vs python3"
+  ]
+ }
+}

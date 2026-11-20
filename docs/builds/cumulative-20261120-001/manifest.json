@@ -1,0 +1,432 @@
+{
+ "schema": 1,
+ "architectures": [
+  "powerpcspe"
+ ],
+ "suite": "tabor-trixie",
+ "components": [
+  "main"
+ ],
+ "status": "Cumulative newest clean GCC14 builds per source; apt installation unvalidated",
+ "inputs": [
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-a52dec/receipt.json",
+   "receipt_sha256": "56801a932ad94687d48931dd4124ffe2ea2eba8a2ca93428b8514ce0965a0cf3",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-acl/receipt.json",
+   "receipt_sha256": "1dc8e605a7ce8d9043c37b3893f6210e510fc7547f3300dad22e1fdf7c7b68d0",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-aribb24/receipt.json",
+   "receipt_sha256": "e0ab03e19b4dd1414891c55573a5cb384cef186defca1f4a1199a0a0f9d5afb0",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-aspell/receipt.json",
+   "receipt_sha256": "d6750772a780858b0311ea31c7e470a04e388dd763b2c574b6018d81ddd560d7",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-001-desktop-services-cups/receipt.json",
+   "receipt_sha256": "50151e2fd6289bd1c89c754240f7f08c330851102c11f311eeb93e9d620feaf4",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-double-conversion/receipt.json",
+   "receipt_sha256": "bcef8d7487540f4b997e3dcea18b779446eb49c87065c2af09efca4183c4344c",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-exempi/receipt.json",
+   "receipt_sha256": "31546162c4e7b2b58a1fac9f6327eb3e28cc2fb50ceb62dbdf821a710b3ba455",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-faad2/receipt.json",
+   "receipt_sha256": "95aaf7165671b5171427ce2ef07618a438563a8df629d85eee0f2b2628734c7d",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-001-desktop-services-flite/receipt.json",
+   "receipt_sha256": "e29408ecd6b0badd280b891d25511d6db560f4e885fb3b096df50889f6d7542e",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-game-music-emu/receipt.json",
+   "receipt_sha256": "780ae611154cca65bb218b9bb022d76424c085b0b9e02ad2cff57a5f14540d5b",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-001-desktop-services-glew/receipt.json",
+   "receipt_sha256": "2811bba1fdbb146b1ea4ffd5ba4e26f46028500b22de2f9346a986f2df3dd813",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-glslang/receipt.json",
+   "receipt_sha256": "00b993e4cdac52ca4cd22c82b083e0cd474dd05294635a3da40edce875fa6352",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-gpm/receipt.json",
+   "receipt_sha256": "dad4ac27bc46a487bbdd57229f6fc5b85b5e089f347d338ef533b043df480c12",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-graphene/receipt.json",
+   "receipt_sha256": "24bbd797f9a39c28be30d595196b0e5a1bb401074bfe2033d626bf839c834131",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-001-desktop-services-gstreamer1.0/receipt.json",
+   "receipt_sha256": "69b8c9bdc8fa08015f851e9835c831ef72fec0c2111eccd053727713eb708014",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-hunspell/receipt.json",
+   "receipt_sha256": "09873fa8bab5e8955fc998a274ce7891b87cb31a499a815729e7a710e5acb1ab",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/overnight-mass-20261119-004-desktop-services-java-common/receipt.json",
+   "receipt_sha256": "d5d00a427dee36485a51e1ee011bc48ab58968dcb16402936c60cfb0336179fd",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libavtp/receipt.json",
+   "receipt_sha256": "077c1a47eb5a93a4e0221f1ef20a13cf31dea601c9c4f530a1719ac39d4abe86",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libcdio/receipt.json",
+   "receipt_sha256": "7b4a0e61c31d5bea991188168410b7a12b70eff6959af4878964afb5a6181223",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libcdio-paranoia/receipt.json",
+   "receipt_sha256": "88e27f844ef445be34642073b603677c4e1d077977d7901d8b9826a7f23101f6",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libdc1394/receipt.json",
+   "receipt_sha256": "9bf26024751df1c557767ecdc78121e9f9c4f76f1ecbc92981801de10050ecb9",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libdca/receipt.json",
+   "receipt_sha256": "0ed67ccb27baa2e611cd453393fdfe347aef8aaa4e7ba7384a5559962e90ea1c",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libdvdnav/receipt.json",
+   "receipt_sha256": "160ee0d923c8ac0d6c2dbc2c64bcd469733eab5d779d0d04d814662315fde926",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libdvdread/receipt.json",
+   "receipt_sha256": "b0b7c139af9ada4951af49724ec1db7fcb1fb0334aa52edc63763512f6f249d6",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libfontenc/receipt.json",
+   "receipt_sha256": "246b7c94bcf667a7ec8f2406a5da8fbe96655905f5ee482be488c0e6bd4e161f",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libfreeaptx/receipt.json",
+   "receipt_sha256": "16621f6f98c0512921aa910299d9e8e0f1f894a9110173a04532c86ca9c201ce",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libgsm/receipt.json",
+   "receipt_sha256": "64b07e4d65bf591dca0174f579efc7e7471c1e09a68f06e893271a143fd85639",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-liblc3/receipt.json",
+   "receipt_sha256": "e1d2bff8eac18098ec15bdcc1e7dd1114c603689eb3d815e8243dbc1add9942f",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libltc/receipt.json",
+   "receipt_sha256": "46a2f0fe3098953e0f19ebb0b644a5ca1ab87683f7ba208962a05d11c4040f3e",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libmd/receipt.json",
+   "receipt_sha256": "7a6bbd888cf4d6e7dee8fd2c1b94e198a3473b835614315da6f2e19be3c3b26a",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libmodplug/receipt.json",
+   "receipt_sha256": "5b7fe1964a21b2cad0df19fdef7ad424d8821ef11a8e69ffd22bf27ab243c58e",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libonig/receipt.json",
+   "receipt_sha256": "f18b9cab83c7f62552f50221a6d6af3fce0c073712c0ca5484e158bad51003e3",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libpciaccess/receipt.json",
+   "receipt_sha256": "85b6b789d367372492fd95907e5db2c1e8736d69db1f876d1c98523f89f64874",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-librabbitmq/receipt.json",
+   "receipt_sha256": "90b5cafbb2c61a158423ace15436f2ea9f192006c6fdf80803d7101d7caccfca",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-librist/receipt.json",
+   "receipt_sha256": "ac41cfde3d9b317783fa3fec8576189b3ac48a9d42cb18181a9f45515670e27a",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libsidplay/receipt.json",
+   "receipt_sha256": "ab521498ebbbbca07a06bb7f190099648047cd732c4bd07ace51359d3afabf90",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libsoxr/receipt.json",
+   "receipt_sha256": "3df2f9eac4047eba39f5a828beedfe90912d1785fe0742893a44f4f8621cd920",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libspiro/receipt.json",
+   "receipt_sha256": "ab8bd0904d5ee8bd531916639a908881a05540ac40fbbc9dbd6f093477040520",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libsrtp2/receipt.json",
+   "receipt_sha256": "10e103ac47f45a42ff8076d97b03ab18eee8874a2a7382013da50f1dbb18ce37",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libxdamage/receipt.json",
+   "receipt_sha256": "9ff43d915dd8efbe16aee1a79ea28be0e559361c82668f607f939cd9cfe23c25",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libxfixes/receipt.json",
+   "receipt_sha256": "44a5831846a79bb61d60bf606dec0cf143c5d37af9d4072a1bf5762a239099ce",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-libxkbfile/receipt.json",
+   "receipt_sha256": "fb729898be6a419247976c90be38e9241f7fb5f27033094a6c545ff2312f2a59",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libxnvctrl/receipt.json",
+   "receipt_sha256": "68d5cd236b15b403ebd1c70c105c67a71d29a6c5a990624a80dd882cf40593c0",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-libxslt/receipt.json",
+   "receipt_sha256": "62b77d0d758ccd028773dc12b05b812cc6d5016c450895815d4806288897c7ee",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-maxflow/receipt.json",
+   "receipt_sha256": "cb5c0f74cb714c467531cf4ca3a457caef100a3731f4735174a0f52319c453f0",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-neon27/receipt.json",
+   "receipt_sha256": "48a16fba4bf25c93c51062a2462db5dc4e89fb8de83a5343ea5eac0707dc8158",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-ocl-icd/receipt.json",
+   "receipt_sha256": "9b4e7748ff1b410c0e06b346d30c8ab7034d845842efc1efebe04f5d9d09eff4",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-openh264/receipt.json",
+   "receipt_sha256": "43bee016c44786f03bdc434e1a3fe3f70c1748628bafa03f3f4b779043b3f3c0",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-sbc/receipt.json",
+   "receipt_sha256": "dfb189270f5731dbc5f490301152bedd7ac67ddf4dd900475bb94b72c6732ad9",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-shine/receipt.json",
+   "receipt_sha256": "c413bf67f2f6dbcf4095676b339ba2b54521d3f81d0e3a4e088f44ddf7b28e82",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-soundtouch/receipt.json",
+   "receipt_sha256": "fe796e573b90ad650b294df5e6d65f63ceaa246765e838031b0ae55c70244188",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-spirv-tools/receipt.json",
+   "receipt_sha256": "b327ec84720190319199b7b987bb5414cc6c1eb5349482bd9dc4e5f81db4cc1b",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-tree/receipt.json",
+   "receipt_sha256": "ae932a0192d548a170a8275bb01fd96b0c52a0557ba35fb46894522b97da8389",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-vo-aacenc/receipt.json",
+   "receipt_sha256": "55a344cdaecffa55080eb8cf96bb888d4c6af153c4529897144a74d43cbca50b",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-vo-amrwbenc/receipt.json",
+   "receipt_sha256": "28c756ad8266a506a33cfacb04665a5d3523252802271629b2bb005e2581e6be",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-wildmidi/receipt.json",
+   "receipt_sha256": "2d70b90e623c6ede8f395be3156d66d28ac417bae30b3fa3528491925950ab01",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/overnight-mass-20261119-004-desktop-services-x11vnc/receipt.json",
+   "receipt_sha256": "dafc74412a1dc32b0ad5c2d6a8a37b3354c6f111a6a6e72e78856fa12411914f",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-xfce4-dev-tools/receipt.json",
+   "receipt_sha256": "e15598bc83a369d9ade7ff28e0efe1fa5e24ce0c60b3c5edd5ab07b8d7041bb3",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/recondition-20261120-001-binary-rebuilds-xft/receipt.json",
+   "receipt_sha256": "cdf333401a5fc09b07e392a2a9f0f6a13affe34ed4c76e9dd3d2b24dd5f3ff45",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-xvidcore/receipt.json",
+   "receipt_sha256": "2b96fdb3fa6a1f16156e5a88dc779be28e06eddae6b8052e81325c52a41bb8d9",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/z3-native-tools-qualification-20261119-001-z3/receipt.json",
+   "receipt_sha256": "d7d9d312dffa9751fb8ffd28347063dec0decfcaa55bc81a4aaff0fc7e4a28c2",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-zimg/receipt.json",
+   "receipt_sha256": "8ed926d67fe2c38b0d13664b26d5d42f4c8ff177be441cd7b42a13ba10a70612",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-zita-alsa-pcmi/receipt.json",
+   "receipt_sha256": "ae1dc7e2eb45fbf3d4f08a009b430d2c3e7deee0c6a06f6eae1b844ab9d46176",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/demo-preflight-complete-20261119-008-desktop-services-zvbi/receipt.json",
+   "receipt_sha256": "0091d2f92165c1adc4ca5f0a2707329cc036d2ca992aba86594ab43fc36410e3",
+   "kind": "debian-build",
+   "component": "main"
+  },
+  {
+   "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+   "receipt_sha256": "70a705e337d55bd1388fded45c6e109c9dc3c54cd3505e71ebc6eb14b8578873",
+   "kind": "frozen-debian-architecture-all",
+   "component": "main"
+  },
+  {
+   "receipt": "work/frozen-base-architecture-all-20261114-002/receipt.json",
+   "receipt_sha256": "7901e1b90232b8a39e28311be2519aa634774fa8cf64ffc45b4b8c2c99a1214b",
+   "kind": "frozen-debian-architecture-all",
+   "component": "main"
+  },
+  {
+   "receipt": "work/frozen-standard-all-20261114-003/receipt.json",
+   "receipt_sha256": "33940cbb0937733aa5c80d8cecf271d6e0a3057d4b606037ff0c5defea093e2a",
+   "kind": "frozen-debian-architecture-all",
+   "component": "main"
+  },
+  {
+   "receipt": "work/frozen-base-gap-all-20261114-002/receipt.json",
+   "receipt_sha256": "fcddcd909db06581a1c39f6a334f24750db1718ad27712582ccf58e0f9cd0165",
+   "kind": "frozen-debian-architecture-all",
+   "component": "main",
+   "exclude_packages": [
+    "ncurses-base",
+    "tzdata"
+   ],
+   "exclusion_reason": "Identical frozen binary selected once from the consolidated standard inventory cache"
+  },
+  {
+   "receipt": "work/desktop-list-stages-20261114-001/all-packages/receipt.json",
+   "receipt_sha256": "3fd1ed039127c60ef0c832272ccfdeb787faef982ea59656040f0dbb237e8f47",
+   "kind": "frozen-debian-architecture-all",
+   "component": "main"
+  }
+ ]
+}

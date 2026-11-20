@@ -1,0 +1,43 @@
+{
+ "sources_selected": 64,
+ "binaries_selected": 231,
+ "carried_frozen_all_inputs": 5,
+ "previous_inputs_still_selected": 0,
+ "previous_debian_inputs": 250,
+ "cross_source_exclusions": {},
+ "rejected_receipts": {
+  "Distribution input lacks a complete declared binary set, including development and data pa": 756,
+  "Distribution input lacks qualified GCC14 provenance": 30,
+  "Bootstrap/build-root outputs require a completed final rebuild": 21,
+  "Staged runtime outputs are not final distribution inputs": 4
+ },
+ "rejected_examples": {
+  "Distribution input lacks a complete declared binary set, including development and data pa": [
+   "all-pinned-dev-factory-20261119-002-desktop-services-apt",
+   "all-pinned-dev-factory-20261119-002-desktop-services-ding-libs",
+   "all-pinned-dev-factory-20261119-002-desktop-services-kronosnet",
+   "all-pinned-dev-factory-20261119-002-desktop-services-libexif",
+   "all-pinned-dev-factory-20261119-002-desktop-services-libqb"
+  ],
+  "Staged runtime outputs are not final distribution inputs": [
+   "debian-glibc-003",
+   "debian-glibc-004",
+   "debian-glibc-401",
+   "debian-glibc-402"
+  ],
+  "Bootstrap/build-root outputs require a completed final rebuild": [
+   "desktop-gl-e-20261115-003-base-libraries-mesa",
+   "gcc14-runtime-package-20261113-003",
+   "gcc14-runtime-package-20261113-004",
+   "port-cross-blockers-20261115-004-base-libraries-gobject-introspection",
+   "port-gcc14-boot-media-20261113-003-base-libraries-apparmor"
+  ],
+  "Distribution input lacks qualified GCC14 provenance": [
+   "overnight-mass-20261119-004-data-packages-adduser",
+   "overnight-mass-20261119-004-data-packages-ca-certificates",
+   "overnight-mass-20261119-004-data-packages-console-setup",
+   "overnight-mass-20261119-004-data-packages-debian-archive-keyring",
+   "overnight-mass-20261119-004-data-packages-fonts-dejavu"
+  ]
+ }
+}
