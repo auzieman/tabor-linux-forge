@@ -90,6 +90,14 @@ def built_versions():
 
 def audit(rnd, sources):
     out = BASE / 'work' / f'tetris-{a.tag}-r{rnd:02d}-audit'
+    if out.exists():
+        # A rerun after a crashed audit: keep the evidence, take the name back.
+        prior = json.loads((out / 'receipt.json').read_text()).get('status') if (out / 'receipt.json').exists() else None
+        assert prior != 'debian-dependency-audit-completed', f'{out} already completed'
+        n = 1
+        while out.with_name(f'{out.name}-failed-{n}').exists():
+            n += 1
+        out.rename(out.with_name(f'{out.name}-failed-{n}'))
     subprocess.run(['/usr/bin/python3', str(a.project / 'scripts/audit-sbuild-dependencies.py'), '--project', str(a.project),
                     '--base', str(BASE), '--output', str(out), '--reuse-native-audit', str(BASE / a.native_audit),
                     '--prepared-sources', str(BASE / a.prepared), '--registry', str(registry_path),
