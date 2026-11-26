@@ -1,7 +1,14 @@
 # Trixie / GCC14 development baseline
 
-The goal is a new Tabor Linux Forge distribution for A1222/P1022 e500v2,
-using GCC14 throughout target runtimes and compiled packages. GCC8 was an earlier
+Tabor Linux is Debian Trixie ported to A1222/P1022 e500v2, using GCC14
+throughout target runtimes and compiled packages. VM132 is the package and
+session reference: retain normal Debian features, dependencies, recommended
+packages, maintainer scripts and service integration. Missing packages or build
+dependencies remain tracked blockers; do not omit them or disable features to
+make a reduced desktop appear complete. Architecture-specific substitutions
+require an explicit recorded mapping. Supported bootstrap profiles are temporary
+and require their normal full builds. This user clarification (2026-11-16)
+supersedes earlier minimal-desktop scope language. GCC8 was an earlier
 bootstrap; its accumulated packages do not satisfy this distribution milestone.
 The machine-readable target is [the baseline profile](../profiles/trixie-spe-baseline.json).
 
@@ -56,3 +63,15 @@ patches, configuration, provenance and build instructions. Keep credentials,
 local account/network configuration, bulk logs and SDK binaries out. Pin exported
 commits/hashes before claiming reproducibility. Publication remains a separate,
 explicitly requested action.
+
+
+## Local factory update — 2026-11-13
+
+The authoritative working tree now records qualified GCC14 SDK SPE5/root008,
+hardened C/C++ regressions and a successful full OpenSSL Debian build. The
+217-source workstation factory has restarted with reviewed successful GCC14
+artifact reuse. [Workstation targets](workstation-targets.md) include the user's
+X/E/Terminology, editor, image, browser and office requests. This updates local
+work status; it does not advance the earlier public source-export pin or claim
+an installed/released image. See the toolchain's
+`docs/builds/gcc14-zero-regs-20261113/README.md` for exact receipts.

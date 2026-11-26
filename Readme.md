@@ -1,3 +1,7 @@
+> Historical design document. The current distribution is Debian Trixie powerpcspe / GCC14.
+> Follow [README.md](README.md) and [the Docker factory workflow](docs/docker-factory.md).
+> Gentoo plans and hardware assumptions below are retained as history, not current build instructions.
+
 # Tabor Linux Forge
 
 A build and experimentation environment for running Linux on unsupported and niche PowerPC hardware, starting with the Amiga A1222 (Tabor).

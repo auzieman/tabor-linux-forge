@@ -3,3 +3,13 @@ build
 downloads
 out
 artifacts
+logs
+upstream
+work
+**/__pycache__
+**/*.pyc
+**/*.deb
+**/*.tar.*
+**/*.pem
+**/*id_rsa*
+.env

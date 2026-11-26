@@ -1,3 +1,4 @@
+# Legacy kernel-only workflow. Current Debian factory: compose.yaml / scripts/factory.sh.
 services:
   kernel-builder:
     build:
