@@ -10,7 +10,7 @@ B=/srv/data1/tabor-build/linux-live-001
 W=/srv/data1/tabor-workbench/$NAME; R=$W/root; CACHE=/srv/data1/tabor-apt-cache/workbench-$NAME
 SDK=/srv/data1/tabor-shared-sdk/26ffb70b80ed99a56a5a8f091efb40162d61786ed00a0e138dea90228c746f3f/usr/lib/tabor-spe-toolchain
 mkdir -p $W $CACHE
-NS=(systemd-nspawn -q -D $R --bind-ro=$SDK:/usr/lib/tabor-spe-toolchain
+NS=(systemd-nspawn -q --timezone=off -D $R --bind-ro=$SDK:/usr/lib/tabor-spe-toolchain
     --bind-ro=/srv/data1/tabor-gcc14-repository-20261113-005:/srv/tabor-sdk-packages
     --bind-ro=$EXTRA:/srv/tabor-extra-packages --bind=$CACHE:/var/cache/apt/archives
     --setenv=QEMU_CPU=e500v2 --setenv=DEBIAN_FRONTEND=noninteractive --setenv=OMP_NUM_THREADS=$JOBS)
