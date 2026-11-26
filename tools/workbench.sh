@@ -24,7 +24,7 @@ if [ ! -f $W/setup.done ]; then
     apt-get install -y -q build-essential fakeroot crossbuild-essential-powerpcspe
     cd /build && { [ -d tree ] || dpkg-source -x src/$(basename $DSC) tree; }
     apt-get build-dep -y -q -a powerpcspe -P $PROFILES ./tree
-    id builder >/dev/null 2>&1 || /usr/sbin/useradd -m builder; chown -R builder /build"
+    grep -q ^builder: /etc/passwd || { echo builder:x:1000:1000::/home/builder:/bin/sh >> /etc/passwd; echo builder:x:1000: >> /etc/group; mkdir -p /home/builder; chown 1000:1000 /home/builder; }; chown -R 1000:1000 /build"
   touch $W/setup.done
 fi
 NC=; [ -f $W/build.started ] && NC=-nc; touch $W/build.started
