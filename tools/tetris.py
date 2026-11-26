@@ -282,7 +282,10 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
                     full_build_sources=[] if a.arch_only else ready, indep_packages=[], initial_audit=str(out.relative_to(BASE)),
                     initial_audit_sha256=sha(out / 'receipt.json'), prepared_sources=str(a.prepared),
                     run_prefix=f'tetris-{a.tag}-r{rnd:02d}', unit_prefix=f'tetris-{a.tag}-r{rnd:02d}',
-                    scope=f'tetris {a.tag} round {rnd}: dependency-ready targets and producers')
+                    scope=f'tetris {a.tag} round {rnd}: dependency-ready targets and producers',
+                    # The template's failure history belongs to its own batch; carried over it put
+                    # changed sources (xorg-server +spe3) on retry_hold. Tetris stops on no progress.
+                    prior_failures=[])
         (w / 'plan.json').write_text(json.dumps(plan, indent=2) + '\n')
         ensure_sdk_mount(plan)
         subprocess.run(['/usr/bin/python3', str(a.project / 'scripts/run-ready-sbuild-batch.py'), '--project', str(a.project),
@@ -297,6 +300,10 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
                 rec['failed'].append(it['package'])
                 state['blocked'][it['package']] = {'class': kind, 'round': rnd, 'log': str(Path(it.get('work', '')) / 'sbuild.log'),
                     'prompt': f'{it["package"]} failed to build ({kind}). {HINT[kind]}\n\nLog: {it.get("work")}/sbuild.log\n\n```\n{excerpt[-3000:]}\n```'}
+            elif it.get('retry_hold') or it['status'] == 'evaluation-required':
+                state['blocked'][it['package']] = {'class': 'held', 'round': rnd,
+                    'prompt': f'{it["package"]} was not built: batch status {it["status"]}, hold {it.get("retry_hold")}. '
+                              f'See {w}/builds/receipt.json.'}
         save()
     print(f'round {rnd}: ready={ready} built={rec["built"]} failed={rec["failed"]} repairs={repairs} '
           f'blocked={sorted(state["blocked"])}', flush=True)
