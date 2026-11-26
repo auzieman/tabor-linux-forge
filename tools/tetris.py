@@ -31,6 +31,7 @@ p.add_argument('--targets', nargs='+', required=True)
 p.add_argument('--max-rounds', type=int, default=10)
 p.add_argument('--max-intake', type=int, default=40)
 p.add_argument('--concurrency', type=int, default=2)
+p.add_argument('--arch-only', action='store_true', help='build arch-dependent packages only (Build-Depends-Indep ignored); for sources whose Architecture: all packages already exist')
 p.add_argument('--check-audit', type=Path, help='dry run: classify an existing audit against a scratch registry and exit')
 a = p.parse_args()
 
@@ -88,7 +89,8 @@ def audit(rnd, sources):
     out = BASE / 'work' / f'tetris-{a.tag}-r{rnd:02d}-audit'
     subprocess.run(['/usr/bin/python3', str(a.project / 'scripts/audit-sbuild-dependencies.py'), '--project', str(a.project),
                     '--base', str(BASE), '--output', str(out), '--reuse-native-audit', str(BASE / a.native_audit),
-                    '--prepared-sources', str(BASE / a.prepared), '--registry', str(registry_path), '--sources', *sources],
+                    '--prepared-sources', str(BASE / a.prepared), '--registry', str(registry_path),
+                    *(['--arch-only'] if a.arch_only else []), '--sources', *sources],
                    check=True)
     r = json.loads((out / 'receipt.json').read_text())
     assert r['status'] == 'debian-dependency-audit-completed', r['status']
@@ -229,8 +231,8 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
         w = BASE / 'work' / f'tetris-{a.tag}-r{rnd:02d}-wave'
         w.mkdir()
         plan = json.loads((BASE / a.plan_template).read_text())
-        plan.update(packages=ready, concurrency=a.concurrency, build_jobs={n: 3 for n in ready}, arch_only=False,
-                    full_build_sources=ready, indep_packages=[], initial_audit=str(out.relative_to(BASE)),
+        plan.update(packages=ready, concurrency=a.concurrency, build_jobs={n: 3 for n in ready}, arch_only=a.arch_only,
+                    full_build_sources=[] if a.arch_only else ready, indep_packages=[], initial_audit=str(out.relative_to(BASE)),
                     initial_audit_sha256=sha(out / 'receipt.json'), prepared_sources=str(a.prepared),
                     run_prefix=f'tetris-{a.tag}-r{rnd:02d}', unit_prefix=f'tetris-{a.tag}-r{rnd:02d}',
                     scope=f'tetris {a.tag} round {rnd}: dependency-ready targets and producers')
