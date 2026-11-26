@@ -137,6 +137,12 @@ def repair_audit(out, native):
     """Return (repairs made, sources blocked this round with prompts)."""
     report = json.loads((out / 'dependency-report.json').read_text())['report']
     src_of = {n: f.get('Source', n).split()[0] for n, f in native.items()}
+    # Virtual names (gir1.2-*-dev and friends) resolve to whichever source's binary Provides them.
+    for n, f in native.items():
+        for virtual in f.get('Provides', '').split(','):
+            virtual = virtual.strip().split(' ')[0]
+            if virtual:
+                src_of.setdefault(virtual, f.get('Source', n).split()[0])
     known = set(state['targets']) | set(state['producers'])
     repairs, blocked = 0, {}
     for item in report:
