@@ -27,6 +27,15 @@ SSH = ['ssh', '-o', 'BatchMode=yes', '-o', 'LogLevel=ERROR']
 APPS = ['x11-apps', 'mousepad', 'galculator', 'geany', 'firefox-esr', 'libreoffice-writer', 'gimp']
 
 
+BUILT_NAMES = """import json, sys
+from pathlib import Path
+base = Path(sys.argv[1]); names = set()
+for receipt in RECEIPTS:
+    names |= {n.split('_')[0] for n in json.loads((base / receipt).read_text())['packages'] if n.endswith('.deb')}
+print(json.dumps({'names': sorted(names)}))
+"""
+
+
 def ssh(host, command, stdin=None, check=True):
     out = subprocess.run(SSH + [host, command], input=stdin, capture_output=True, text=True)
     if check and out.returncode:
@@ -100,6 +109,21 @@ def main():
         else:
             sys.exit('Architecture: all cache incomplete; not publishing split sources without their data half')
         (record / 'manifest.json').write_text(json.dumps(sel['manifest'], indent=1) + '\n')
+
+    # Built-from-source binaries win over Debian's frozen Architecture: all copies, in every
+    # frozen item (carried ones too). Names come from the build receipts themselves: a split
+    # source's data half is its own receipt and is not in selected_binaries.
+    builds = [i['receipt'] for i in sel['manifest']['inputs'] if i.get('kind') == 'debian-build']
+    built = set(json_out(ssh(SERVER, 'python3 - ' + shlex.quote(BASE), stdin=BUILT_NAMES.replace('RECEIPTS', repr(builds), 1)))['names'])
+    for item in sel['manifest']['inputs']:
+        if item.get('kind') != 'frozen-debian-architecture-all':
+            continue
+        cached = json_out(ssh(SERVER, f'cat {BASE}/{item["receipt"]}'))['packages']
+        shadowed = sorted({n.split('_')[0] for n in cached if n.endswith('.deb')} & built)
+        if shadowed:
+            item.update(exclude_packages=sorted(set(item.get('exclude_packages', [])) | set(shadowed)),
+                        exclusion_reason='binary built from source in this snapshot')
+    (record / 'manifest.json').write_text(json.dumps(sel['manifest'], indent=1) + '\n')
 
     manifest = f'{ARCHIVE}/manifests/{ident}.json'
     ssh(SERVER, f'sudo -n install -d {ARCHIVE}/manifests && sudo -n tee {manifest} >/dev/null',
