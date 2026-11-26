@@ -130,6 +130,11 @@ def repair_audit(out, native):
                                      'produces it. Check for a renamed package or drop the dependency with a patch.')
                 elif producer in known:
                     continue  # waiting on a producer already in the plan
+                elif producer not in inventory:
+                    blocked[name] = ('needs-intake', f'{name} needs `{dep}` from source {producer}, which is not in the '
+                                     'registered source inventory. Run plan-port-dependency-intake.py --only-producers '
+                                     f'{producer} --cache against this audit, register the lock in '
+                                     'profiles/images/debian-package-builder.json, then rerun.')
                 elif len(state['producers']) >= a.max_intake:
                     blocked[name] = ('intake-limit', f'{name} needs `{dep}` from source {producer}; intake limit '
                                      f'{a.max_intake} reached. Review the chain before raising it.')
@@ -193,10 +198,13 @@ HINT = {
 }
 
 native = index(BASE / a.native_audit / 'NativePackages')
+# Sources the audit accepts: the factory's registered source inventory.
+inventory = set(json.loads((a.project / 'profiles/images/debian-package-builder.json').read_text())['packages'])
 if a.check_audit:
     print(repair_audit(a.check_audit, native)); print(open(state_dir / 'repairs.jsonl').read() if (state_dir / 'repairs.jsonl').exists() else ''); sys.exit()
 for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
     done = built_versions()
+    state['producers'] = [s for s in state['producers'] if s in inventory]
     pending = [s for s in dict.fromkeys(state['targets'] + state['producers']) if s not in state['done']]
     if not pending:
         print('all targets built'); break
