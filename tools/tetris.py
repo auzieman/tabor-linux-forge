@@ -57,6 +57,12 @@ def save():
     (state_dir / 'blocked.md').write_text('\n'.join(lines))
 
 
+# Sources that build compilers, linkers or the C library. A dependency chain reaching one of
+# these means a feature upstream is pulling in a toolchain (webkit -> ... -> mpich -> gfortran).
+TOOLCHAIN_SOURCES = {'gcc-defaults', 'binutils', 'glibc', 'rustc', 'rustc-web', 'cargo', 'llvm-defaults',
+                     'gcc-mingw-w64', 'mpi-defaults', 'mpich', 'openmpi'}
+
+
 def bank(kind, source, detail):
     with (state_dir / 'repairs.jsonl').open('a') as f:
         f.write(json.dumps({'time': int(time.time()), 'kind': kind, 'source': source, **detail}) + '\n')
@@ -170,6 +176,10 @@ def repair_audit(out, native):
                                      'registered source inventory. Run plan-port-dependency-intake.py --only-producers '
                                      f'{producer} --cache against this audit, register the lock in '
                                      'profiles/images/debian-package-builder.json, then rerun.')
+                elif producer in TOOLCHAIN_SOURCES or producer.startswith(('gcc-', 'llvm-toolchain-', 'openjdk-')):
+                    blocked[name] = ('toolchain-intake', f'{name} needs `{dep}` from {producer}, a toolchain source. '
+                                     'Rebuilding compilers is never a mechanical repair: cut the chain where a feature '
+                                     'pulls it in (see repairs.jsonl for the path) or qualify the toolchain separately.')
                 elif len(state['producers']) >= a.max_intake:
                     blocked[name] = ('intake-limit', f'{name} needs `{dep}` from source {producer}; intake limit '
                                      f'{a.max_intake} reached. Review the chain before raising it.')
