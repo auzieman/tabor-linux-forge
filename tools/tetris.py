@@ -30,7 +30,8 @@ p.add_argument('--plan-template', default='work/workstation-mass-20261120-007/de
 p.add_argument('--targets', nargs='+', required=True)
 p.add_argument('--max-rounds', type=int, default=10)
 p.add_argument('--max-intake', type=int, default=40)
-p.add_argument('--jobs', type=int, default=3, help='parallel make jobs per package build')
+p.add_argument('--jobs', type=int, default=3, choices=range(1, 13), metavar='1-12',
+               help='parallel make jobs per package build (run-ready-sbuild-batch.py caps reviewed jobs at 12)')
 p.add_argument('--concurrency', type=int, default=2)
 p.add_argument('--arch-only', action='store_true', help='build arch-dependent packages only (Build-Depends-Indep ignored); for sources whose Architecture: all packages already exist')
 p.add_argument('--check-audit', type=Path, help='dry run: classify an existing audit against a scratch registry and exit')
