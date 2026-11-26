@@ -30,6 +30,7 @@ p.add_argument('--plan-template', default='work/workstation-mass-20261120-007/de
 p.add_argument('--targets', nargs='+', required=True)
 p.add_argument('--max-rounds', type=int, default=10)
 p.add_argument('--max-intake', type=int, default=40)
+p.add_argument('--jobs', type=int, default=3, help='parallel make jobs per package build')
 p.add_argument('--concurrency', type=int, default=2)
 p.add_argument('--arch-only', action='store_true', help='build arch-dependent packages only (Build-Depends-Indep ignored); for sources whose Architecture: all packages already exist')
 p.add_argument('--check-audit', type=Path, help='dry run: classify an existing audit against a scratch registry and exit')
@@ -256,7 +257,7 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
         w = BASE / 'work' / f'tetris-{a.tag}-r{rnd:02d}-wave'
         w.mkdir()
         plan = json.loads((BASE / a.plan_template).read_text())
-        plan.update(packages=ready, concurrency=a.concurrency, build_jobs={n: 3 for n in ready}, arch_only=a.arch_only,
+        plan.update(packages=ready, concurrency=a.concurrency, build_jobs={n: a.jobs for n in ready}, arch_only=a.arch_only,
                     full_build_sources=[] if a.arch_only else ready, indep_packages=[], initial_audit=str(out.relative_to(BASE)),
                     initial_audit_sha256=sha(out / 'receipt.json'), prepared_sources=str(a.prepared),
                     run_prefix=f'tetris-{a.tag}-r{rnd:02d}', unit_prefix=f'tetris-{a.tag}-r{rnd:02d}',
