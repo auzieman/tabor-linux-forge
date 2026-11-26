@@ -13,16 +13,16 @@ mkdir -p $W $CACHE
 NS=(systemd-nspawn -q -D $R --bind-ro=$SDK:/usr/lib/tabor-spe-toolchain
     --bind-ro=/srv/data1/tabor-gcc14-repository-20261113-005:/srv/tabor-sdk-packages
     --bind-ro=$EXTRA:/srv/tabor-extra-packages --bind=$CACHE:/var/cache/apt/archives
-    --setenv=QEMU_CPU=e500v2 --setenv=OMP_NUM_THREADS=$JOBS)
+    --setenv=QEMU_CPU=e500v2 --setenv=DEBIAN_FRONTEND=noninteractive --setenv=OMP_NUM_THREADS=$JOBS)
 if [ ! -f $W/setup.done ]; then
-  mkdir -p $R; tar -xf $B/work/gcc14-shared-buildd-20261113-008/trixie-amd64.tar -C $R
+  [ -d $R/etc ] || { mkdir -p $R; tar -xf $B/work/gcc14-shared-buildd-20261113-008/trixie-amd64.tar -C $R; }
   echo "deb [trusted=yes] file:/srv/tabor-extra-packages ./" > $R/etc/apt/sources.list.d/tabor-extra.list
   echo "deb [trusted=yes] file:/srv/tabor-sdk-packages ./" > $R/etc/apt/sources.list.d/tabor-sdk.list
   mkdir -p $R/build/src; cp $(dirname $DSC)/$(basename $DSC .dsc)*.* $(dirname $DSC)/*.orig*.tar.* $R/build/src/ 2>/dev/null || true
   cp $DSC $R/build/src/
-  "${NS[@]}" sh -ec "dpkg --add-architecture powerpcspe; apt-get update -q
+  "${NS[@]}" sh -ec "dpkg --configure -a; dpkg --add-architecture powerpcspe; apt-get update -q
     apt-get install -y -q build-essential fakeroot crossbuild-essential-powerpcspe
-    cd /build && dpkg-source -x src/$(basename $DSC) tree
+    cd /build && { [ -d tree ] || dpkg-source -x src/$(basename $DSC) tree; }
     apt-get build-dep -y -q -a powerpcspe -P $PROFILES ./tree
     id builder >/dev/null 2>&1 || useradd -m builder; chown -R builder /build"
   touch $W/setup.done
