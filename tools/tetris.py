@@ -291,7 +291,15 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
         subprocess.run(['/usr/bin/python3', str(a.project / 'scripts/run-ready-sbuild-batch.py'), '--project', str(a.project),
                         '--base', str(BASE), '--plan', str(w / 'plan.json'), '--output', str(w / 'builds')])
         receipt = w / 'builds/receipt.json'
-        items = json.loads(receipt.read_text()).get('latest_items', []) if receipt.exists() else []
+        batch = json.loads(receipt.read_text()) if receipt.exists() else {}
+        items = batch.get('latest_items', [])
+        for hold in batch.get('role_holds', []):
+            # The batch's cross-role check (e.g. a target Python in native generator deps) holds a
+            # package without building it; surface the prescribed split instead of a silent round.
+            state['blocked'][hold['package']] = {'class': 'role-hold', 'round': rnd,
+                'prompt': f'{hold["package"]} held by the batch role check: ' + '; '.join(
+                    f'{i.get("dependency")}: {i.get("reason")} (use {i.get("native_tool")} + {i.get("target_library")})'
+                    for i in hold.get('issues', []))}
         for it in items:
             if it['status'] == 'debian-packages-built-not-target-installed':
                 rec['built'].append(it['package']); state['done'].append(it['package']); state['blocked'].pop(it['package'], None)
