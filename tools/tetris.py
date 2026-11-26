@@ -88,6 +88,20 @@ def built_versions():
     return done
 
 
+def ensure_sdk_mount(plan):
+    """A server reboot drops the shared SDK's read-only bind mount and every build then stops in
+    its wrapper. Restore it through the manifest-verifying path the factory already provides."""
+    defaults = json.loads((a.project / plan['defaults']).read_text())
+    root = json.loads((BASE / defaults['native_root_receipt']).read_text())
+    if not root.get('shared_sdk'):
+        return
+    subprocess.run(['/usr/bin/python3', '-c',
+                    'import json,sys;from pathlib import Path;from shared_sdk_mount import ensure_read_only,require_read_only\n'
+                    's=json.loads(Path(sys.argv[1]).read_text())["shared_sdk"]\n'
+                    'ensure_read_only(Path(s["path"]),json.loads((Path(sys.argv[2])/s["manifest"]).read_text()));require_read_only(s["path"])',
+                    str(BASE / defaults['native_root_receipt']), str(BASE)], cwd=a.project / 'scripts', check=True)
+
+
 def audit(rnd, sources):
     out = BASE / 'work' / f'tetris-{a.tag}-r{rnd:02d}-audit'
     if out.exists():
@@ -248,6 +262,7 @@ for rnd in range(len(state['rounds']) + 1, a.max_rounds + 1):
                     run_prefix=f'tetris-{a.tag}-r{rnd:02d}', unit_prefix=f'tetris-{a.tag}-r{rnd:02d}',
                     scope=f'tetris {a.tag} round {rnd}: dependency-ready targets and producers')
         (w / 'plan.json').write_text(json.dumps(plan, indent=2) + '\n')
+        ensure_sdk_mount(plan)
         subprocess.run(['/usr/bin/python3', str(a.project / 'scripts/run-ready-sbuild-batch.py'), '--project', str(a.project),
                         '--base', str(BASE), '--plan', str(w / 'plan.json'), '--output', str(w / 'builds')])
         receipt = w / 'builds/receipt.json'
