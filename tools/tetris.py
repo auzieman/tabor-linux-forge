@@ -80,6 +80,9 @@ def built_versions():
             d = json.loads(f.read_text())
         except (ValueError, OSError):
             continue
+        # Indep-only receipts (Architecture: all data packages) don't make a source's libraries exist.
+        if d.get('binary_output_mode') == 'indep-only' or d.get('host_architecture') == 'amd64':
+            continue
         if d.get('status') == 'debian-packages-built-not-target-installed' and d.get('package_set', {}).get('complete'):
             done.setdefault(d.get('package'), set()).add((d.get('source_version'), int(d.get('binary_nmu') or 0)))
     return done
