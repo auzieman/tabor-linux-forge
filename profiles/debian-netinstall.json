@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "status": "specified-not-built",
+  "distribution": "trixie",
+  "architecture": "powerpcspe",
+  "required_gcc_major": 14,
+  "installed_base": "profiles/debian-base-image.json",
+  "installer": "Debian Installer with reviewed powerpcspe/A1222 platform support",
+  "dependency_authority": "Debian Installer build metadata, udeb dependencies and Debian apt/dpkg target dependencies",
+  "required_functions": [
+    "bootable installer kernel/initramfs and appropriate platform boot files",
+    "text installer, localization, keyboard and console setup",
+    "hardware, storage, networking and required firmware detection",
+    "DHCP and manual networking configuration",
+    "signed port repository selection and network package acquisition",
+    "interactive partitioning, filesystem creation and mount setup",
+    "base installation and normal package configuration",
+    "timezone, accounts, passwords and PAM-backed installed-system login",
+    "package/task selection and progressive apt installation",
+    "installed kernel, initramfs and platform boot integration",
+    "installer shell, diagnostics, log retrieval and rescue mode",
+    "optional Debian-supported preseed automation and remote installation"
+  ],
+  "remote_additions": {
+    "installer": "Debian Installer network-console for remote installation; target availability and integration require validation",
+    "installed_system": "normal packaged OpenSSH server/client, PAM session integration and automatic startup after networking",
+    "operator_access": "privately supplied operator public keys; retain reviewed key-only administrative access as a lab configuration",
+    "identity": "independent SSH host keys and machine identity for each installed instance",
+    "diagnostics": "connection details on the local console and retained network/SSH logs",
+    "secrets": "private keys, passwords and password hashes supplied outside the public image and version control",
+    "desktop": "existing remote desktop capability follows the software X/E layer"
+  },
+  "validation": [
+    "build and verify required installer udebs and target debs for the selected port",
+    "boot installer in QEMU, install to a separate disposable disk and boot that installed disk",
+    "validate base profile acceptance, remote installation/login, package installation and reboot persistence",
+    "validate A1222 installer boot and installation to explicitly selected test media",
+    "retain separate QEMU and physical acceptance evidence"
+  ],
+  "storage_boundary": "Partitioning tests use disposable QEMU disks and explicitly selected test media; AmigaOS partition resizing remains a separate future capability",
+  "references": [
+    "https://www.debian.org/releases/trixie/amd64/ch06s03.en.html",
+    "https://www.debian.org/releases/trixie/amd64/apbs04.en.html"
+  ],
+  "reference_scope": "Debian installer workflow reference only; amd64 bootloader examples do not establish powerpcspe or A1222 support",
+  "build_authorities": {
+    "installer_source": "debian-installer",
+    "installer_package_lists": "build/pkg-lists and architecture/image build configuration in the frozen debian-installer source",
+    "netinst_media_builder": "debian-cd",
+    "installed_base": "debootstrap suite rules plus Debian Essential/Required package metadata",
+    "standard_userland": "tasksel standard task; separate from installer image contents",
+    "status": "Exact frozen source intake and powerpcspe image configuration not yet qualified"
+  }
+}

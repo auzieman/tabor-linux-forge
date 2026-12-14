@@ -1,0 +1,12 @@
+{
+ "mousepad": {
+  "installable": true,
+  "new_packages": 23
+ },
+ "ejamz": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ }
+}

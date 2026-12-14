@@ -1,0 +1,26 @@
+--- a/debian/control
++++ b/debian/control
+@@ -19,7 +19,7 @@
+                libjson-glib-dev,
+                libkeyutils-dev (>= 1.6.2) [linux-any],
+                libkrb5-dev,
+-               libmsgraph-dev,
++               libmsgraph-dev <!stage1>,
+                librest-dev (>= 0.9),
+                libsecret-1-dev,
+                libsoup-3.0-dev (>= 2.42),
+--- a/debian/rules
++++ b/debian/rules
+@@ -12,6 +12,12 @@
+ BUILD_DOCS := -Ddocumentation=false
+ endif
+ 
++# stage1 (Tabor bootstrap): gnome-online-accounts <-> msgraph build-dep cycle; build once without the
++# Microsoft 365 provider so msgraph can build against libgoa, then rebuild without the profile.
++ifneq (,$(filter stage1,$(DEB_BUILD_PROFILES)))
++BUILD_DOCS += -Dms_graph=false
++endif
++
+ %:
+ 	dh $@
+ 

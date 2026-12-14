@@ -1,0 +1,455 @@
+{
+  "schema": 1,
+  "audit_run": "all-pinned-dev-audit-20261119-001",
+  "scope": "direct -dev candidate gaps only; alternative groups and architecture/profile restrictions require dose review",
+  "gap_file_sha256": "96433b43374421c15e76ac284d736dd2d5395f3d649c6b68ab6ad8341c6b726c",
+  "candidate_file_sha256": "7809ed40aa80f2ddb5a3cca604edddb1628a6c650fc6026f5fb0b9feeb476393",
+  "group_count": 1023,
+  "unique_dev_candidate_names": 451,
+  "candidate_names_with_pinned_source": 148,
+  "candidate_names_without_pinned_source": 303,
+  "top_mapped": [
+    {
+      "binary": "dpkg-dev",
+      "consumer_count": 101,
+      "pinned_sources": [
+        "dpkg"
+      ]
+    },
+    {
+      "binary": "systemd-dev",
+      "consumer_count": 30,
+      "pinned_sources": [
+        "systemd"
+      ]
+    },
+    {
+      "binary": "libgtk-3-dev",
+      "consumer_count": 28,
+      "pinned_sources": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "binary": "libpango1.0-dev",
+      "consumer_count": 12,
+      "pinned_sources": [
+        "pango1.0"
+      ]
+    },
+    {
+      "binary": "libgdk-pixbuf-2.0-dev",
+      "consumer_count": 11,
+      "pinned_sources": [
+        "gdk-pixbuf"
+      ]
+    },
+    {
+      "binary": "libtiff-dev",
+      "consumer_count": 11,
+      "pinned_sources": [
+        "tiff"
+      ]
+    },
+    {
+      "binary": "libharfbuzz-dev",
+      "consumer_count": 10,
+      "pinned_sources": [
+        "harfbuzz"
+      ]
+    },
+    {
+      "binary": "liblcms2-dev",
+      "consumer_count": 10,
+      "pinned_sources": [
+        "lcms2"
+      ]
+    },
+    {
+      "binary": "librsvg2-dev",
+      "consumer_count": 10,
+      "pinned_sources": [
+        "librsvg"
+      ]
+    },
+    {
+      "binary": "libgudev-1.0-dev",
+      "consumer_count": 9,
+      "pinned_sources": [
+        "libgudev"
+      ]
+    },
+    {
+      "binary": "libpolkit-gobject-1-dev",
+      "consumer_count": 9,
+      "pinned_sources": [
+        "policykit-1"
+      ]
+    },
+    {
+      "binary": "libgstreamer-plugins-base1.0-dev",
+      "consumer_count": 8,
+      "pinned_sources": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "binary": "libldap2-dev",
+      "consumer_count": 8,
+      "pinned_sources": [
+        "openldap"
+      ]
+    },
+    {
+      "binary": "libpulse-dev",
+      "consumer_count": 8,
+      "pinned_sources": [
+        "pulseaudio"
+      ]
+    },
+    {
+      "binary": "qtbase5-dev",
+      "consumer_count": 8,
+      "pinned_sources": [
+        "qtbase-opensource-src"
+      ]
+    },
+    {
+      "binary": "libcups2-dev",
+      "consumer_count": 7,
+      "pinned_sources": [
+        "cups"
+      ]
+    },
+    {
+      "binary": "libgstreamer1.0-dev",
+      "consumer_count": 7,
+      "pinned_sources": [
+        "gstreamer1.0"
+      ]
+    },
+    {
+      "binary": "libsndfile1-dev",
+      "consumer_count": 7,
+      "pinned_sources": [
+        "libsndfile"
+      ]
+    },
+    {
+      "binary": "libwebp-dev",
+      "consumer_count": 7,
+      "pinned_sources": [
+        "libwebp"
+      ]
+    },
+    {
+      "binary": "libavahi-client-dev",
+      "consumer_count": 6,
+      "pinned_sources": [
+        "avahi"
+      ]
+    },
+    {
+      "binary": "libbluetooth-dev",
+      "consumer_count": 6,
+      "pinned_sources": [
+        "bluez"
+      ]
+    },
+    {
+      "binary": "libgtk2.0-dev",
+      "consumer_count": 6,
+      "pinned_sources": [
+        "gtk+2.0"
+      ]
+    },
+    {
+      "binary": "libvulkan-dev",
+      "consumer_count": 6,
+      "pinned_sources": [
+        "vulkan-loader"
+      ]
+    },
+    {
+      "binary": "qt6-base-dev",
+      "consumer_count": 6,
+      "pinned_sources": [
+        "qt6-base"
+      ]
+    },
+    {
+      "binary": "libatk1.0-dev",
+      "consumer_count": 5,
+      "pinned_sources": [
+        "at-spi2-core"
+      ]
+    },
+    {
+      "binary": "libboost-dev",
+      "consumer_count": 5,
+      "pinned_sources": [
+        "boost-defaults"
+      ]
+    },
+    {
+      "binary": "libjson-glib-dev",
+      "consumer_count": 5,
+      "pinned_sources": [
+        "json-glib"
+      ]
+    },
+    {
+      "binary": "libopenjp2-7-dev",
+      "consumer_count": 5,
+      "pinned_sources": [
+        "openjpeg2"
+      ]
+    },
+    {
+      "binary": "libfftw3-dev",
+      "consumer_count": 4,
+      "pinned_sources": [
+        "fftw3"
+      ]
+    },
+    {
+      "binary": "libinput-dev",
+      "consumer_count": 4,
+      "pinned_sources": [
+        "libinput"
+      ]
+    },
+    {
+      "binary": "gsettings-desktop-schemas-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "gsettings-desktop-schemas"
+      ]
+    },
+    {
+      "binary": "libatspi2.0-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "at-spi2-core"
+      ]
+    },
+    {
+      "binary": "libcaca-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "libcaca"
+      ]
+    },
+    {
+      "binary": "libebook1.2-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "evolution-data-server"
+      ]
+    },
+    {
+      "binary": "libgtk-4-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "gtk4"
+      ]
+    },
+    {
+      "binary": "libmpg123-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "mpg123"
+      ]
+    },
+    {
+      "binary": "libpipewire-0.3-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "pipewire"
+      ]
+    },
+    {
+      "binary": "libpoppler-glib-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "poppler"
+      ]
+    },
+    {
+      "binary": "libproxy-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "libproxy"
+      ]
+    },
+    {
+      "binary": "libsdl1.2-dev",
+      "consumer_count": 3,
+      "pinned_sources": [
+        "sdl12-compat"
+      ]
+    }
+  ],
+  "top_unmapped": [
+    {
+      "binary": "xutils-dev",
+      "consumer_count": 62
+    },
+    {
+      "binary": "gir1.2-gio-2.0-dev",
+      "consumer_count": 14
+    },
+    {
+      "binary": "gir1.2-gobject-2.0-dev",
+      "consumer_count": 12
+    },
+    {
+      "binary": "libsysprof-capture-4-dev",
+      "consumer_count": 5
+    },
+    {
+      "binary": "gir1.2-cairo-1.0-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "gir1.2-gdkpixbuf-2.0-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libdouble-conversion-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libgit2-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libjack-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libncurses5-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libpq-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libsdl2-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "libwpg-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "unixodbc-dev",
+      "consumer_count": 4
+    },
+    {
+      "binary": "firebird-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libargon2-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libcdr-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libexpat-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libgsl-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libical-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libjack-jackd2-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "liblua5.2-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libprotobuf-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libqt5x11extras5-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "librevenge-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libsecret-1-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libumockdev-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libvisio-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libwpd-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libwps-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "libxslt1-dev",
+      "consumer_count": 3
+    },
+    {
+      "binary": "autotools-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "binutils-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "gir1.2-pango-1.0-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libabw-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libass-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libavcodec-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libavformat-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libbluray-dev",
+      "consumer_count": 2
+    },
+    {
+      "binary": "libcmis-dev",
+      "consumer_count": 2
+    }
+  ]
+}

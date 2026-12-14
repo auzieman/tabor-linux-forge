@@ -1,0 +1,56 @@
+From: Tabor port development
+Subject: [PATCH] PPC32: marshal modern indirect XPTCall variants
+
+The PPC32 caller still uses the removed IsPtrData()/ptr interface.
+Use IsIndirect() and the address of inline val storage, matching the
+current PPC64 and x86_64 callers without changing nsXPTCVariant layout.
+
+Validated against the configured Firefox 153.6.0esr +spe8 headers with
+GCC14 powerpc-linux-gnuspe: original fails, patched caller compiles.
+A static e500v2 QEMU probe passes indirect and JS-value addresses,
+float/double/u64 register placement and scalar stack spill. This does
+not qualify the assembly call path, reverse dispatch or browser runtime.
+
+--- a/xpcom/reflect/xptcall/md/unix/xptcinvoke_ppc_linux.cpp
++++ b/xpcom/reflect/xptcall/md/unix/xptcinvoke_ppc_linux.cpp
+@@ -44,11 +44,8 @@
+     uint64_t tempu64;
+ 
+     for(uint32_t i = 0; i < paramCount; i++, s++) {
+-        if(s->IsPtrData()) {
+-            if(s->type == nsXPTType::T_JSVAL)
+-                tempu32 = (uint32_t) &s->ptr;
+-            else
+-                tempu32 = (uint32_t) s->ptr;
++        if (s->IsIndirect()) {
++            tempu32 = (uint32_t) &s->val;
+         }
+         else {
+             switch(s->type) {
+@@ -69,7 +66,7 @@
+             }
+         }
+ 
+-        if (!s->IsPtrData() && s->type == nsXPTType::T_DOUBLE) {
++        if (!s->IsIndirect() && s->type == nsXPTType::T_DOUBLE) {
+ #ifndef __NO_FPRS__
+             if (fpr < FPR_COUNT)
+                 fpregs[fpr++]    = s->val.d;
+@@ -87,7 +84,7 @@
+                 d += 2;
+             }
+         }
+-        else if (!s->IsPtrData() && s->type == nsXPTType::T_FLOAT) {
++        else if (!s->IsIndirect() && s->type == nsXPTType::T_FLOAT) {
+ #ifndef __NO_FPRS__
+             if (fpr < FPR_COUNT)
+                 fpregs[fpr++]   = s->val.f; // if passed in registers, floats are promoted to doubles
+@@ -98,7 +95,7 @@
+             else
+                 *((float*) d++) = s->val.f;
+         }
+-        else if (!s->IsPtrData() && (s->type == nsXPTType::T_I64
++        else if (!s->IsIndirect() && (s->type == nsXPTType::T_I64
+                                      || s->type == nsXPTType::T_U64)) {
+             if (gpr & 1) gpr++; // longlongs are aligned in odd/even register pairs, eg. r5/r6
+             if ((gpr + 1) < GPR_COUNT) {

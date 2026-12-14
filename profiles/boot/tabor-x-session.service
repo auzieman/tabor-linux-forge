@@ -1,0 +1,16 @@
+[Unit]
+Description=Tabor software Xorg and xterm session
+After=systemd-user-sessions.service
+Conflicts=tabor-e-test.service
+
+[Service]
+Type=simple
+Environment=HOME=/root
+ExecStart=/usr/bin/xinit /usr/bin/xterm -- /usr/bin/Xorg :0 vt2 -nolisten tcp
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=graphical.target

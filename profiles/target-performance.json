@@ -1,0 +1,29 @@
+{
+  "status": "target-tuning-policy-not-benchmark-qualification",
+  "target": "a1222",
+  "architecture": "powerpcspe",
+  "cpu": "P1022 e500v2",
+  "observed_hardware": {
+    "date": "2026-11-19",
+    "online_cpus": 2,
+    "clock_mhz_approx": 1200,
+    "installed_ram_mib": 8192,
+    "swap_mib_approx": 8192
+  },
+  "compiler_policy": "Consume qualified toolchain defaults; no global flag override in Forge",
+  "optimization_policy": {
+    "baseline": "Debian package defaults plus qualified SPE toolchain configuration",
+    "global_o3": false,
+    "global_fast_math": false,
+    "global_lto": false,
+    "global_native_cpu_flags": false,
+    "changes_require": "Per-package evidence, correctness checks, physical measurements and rollback"
+  },
+  "runtime_policy": {
+    "parallelism": "Bound CPU-heavy work by target CPUs and memory; do not inherit build-server worker counts",
+    "memory": "Measure idle and workload RSS, peak memory and swap activity; swap is not a substitute for resident working-set control",
+    "features": "Preserve requested application features; optimize implementation and defaults rather than hiding missing dependencies",
+    "gpu": "Prefer validated acceleration; retain working software fallback until accepted"
+  },
+  "board_family_policy": "Share source fixes where valid; qualify ISA, ABI, endian and CPU defaults separately for each board"
+}

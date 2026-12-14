@@ -1,0 +1,3642 @@
+{
+  "schema": 1,
+  "purpose": "Binary-field -dev candidates from frozen pinned-source audit; not proof of arch-specific output or successful build",
+  "sources_sha256": "87f215577b6041374ba1f4b4bfdee128fe87ffbaca463e68840a921cd0e7586a",
+  "source_count": 500,
+  "sources_with_dev_candidates": 386,
+  "distinct_dev_binary_candidates": 746,
+  "sources": [
+    {
+      "source": "libmd",
+      "version": "1.1.0-2",
+      "dev_binary_candidates": [
+        "libmd-dev"
+      ]
+    },
+    {
+      "source": "attr",
+      "version": "1:2.5.2-3",
+      "dev_binary_candidates": [
+        "libattr1-dev"
+      ]
+    },
+    {
+      "source": "dash",
+      "version": "0.5.12-12",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "glibc",
+      "version": "2.41-12+deb13u4",
+      "dev_binary_candidates": [
+        "libc0.3-dev",
+        "libc6-dev",
+        "libc6.1-dev"
+      ]
+    },
+    {
+      "source": "libcap-ng",
+      "version": "0.8.5-4",
+      "dev_binary_candidates": [
+        "libcap-ng-dev"
+      ]
+    },
+    {
+      "source": "libsepol",
+      "version": "3.8.1-1",
+      "dev_binary_candidates": [
+        "libsepol-dev"
+      ]
+    },
+    {
+      "source": "pcre2",
+      "version": "10.46-1~deb13u3",
+      "dev_binary_candidates": [
+        "libpcre2-dev"
+      ]
+    },
+    {
+      "source": "libselinux",
+      "version": "3.8.1-1",
+      "dev_binary_candidates": [
+        "libselinux1-dev"
+      ]
+    },
+    {
+      "source": "audit",
+      "version": "1:4.0.2-2+deb13u1",
+      "dev_binary_candidates": [
+        "golang-redhat-audit-dev",
+        "libaudit-dev",
+        "libauparse-dev"
+      ]
+    },
+    {
+      "source": "libcap2",
+      "version": "1:2.75-10+deb13u1",
+      "dev_binary_candidates": [
+        "golang-kernel-pub-linux-libs-security-libcap-dev",
+        "libcap-dev"
+      ]
+    },
+    {
+      "source": "gzip",
+      "version": "1.13-1+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "base-files",
+      "version": "13.8+deb13u7",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "debianutils",
+      "version": "5.23.2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "diffutils",
+      "version": "1:3.10-4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "findutils",
+      "version": "4.10.0-3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "grep",
+      "version": "3.11-4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "sed",
+      "version": "4.9-2+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "mawk",
+      "version": "1.3.4.20250131-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "dpkg",
+      "version": "1.22.22",
+      "dev_binary_candidates": [
+        "dpkg-dev",
+        "libdpkg-dev"
+      ]
+    },
+    {
+      "source": "base-passwd",
+      "version": "3.6.7",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "init-system-helpers",
+      "version": "1.69~deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "debconf",
+      "version": "1.5.91",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "acl",
+      "version": "2.3.2-2",
+      "dev_binary_candidates": [
+        "libacl1-dev"
+      ]
+    },
+    {
+      "source": "tar",
+      "version": "1.35+dfsg-3.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "bash",
+      "version": "5.2.37-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "coreutils",
+      "version": "9.7-3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "adduser",
+      "version": "3.152",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "debian-archive-keyring",
+      "version": "2025.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "media-types",
+      "version": "13.0.0",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "tzdata",
+      "version": "2026c-0+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "ca-certificates",
+      "version": "20250419+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "zlib",
+      "version": "1:1.3.dfsg+really1.3.1-1",
+      "dev_binary_candidates": [
+        "lib32z1-dev",
+        "lib64z1-dev",
+        "libminizip-dev",
+        "libn32z1-dev",
+        "zlib1g-dev"
+      ]
+    },
+    {
+      "source": "libpng1.6",
+      "version": "1.6.48-1+deb13u6",
+      "dev_binary_candidates": [
+        "libpng-dev"
+      ]
+    },
+    {
+      "source": "pixman",
+      "version": "0.44.0-3",
+      "dev_binary_candidates": [
+        "libpixman-1-dev"
+      ]
+    },
+    {
+      "source": "efl",
+      "version": "1.28.1-1",
+      "dev_binary_candidates": [
+        "libefl-all-dev"
+      ]
+    },
+    {
+      "source": "e17",
+      "version": "0.27.1-1",
+      "dev_binary_candidates": [
+        "enlightenment-dev"
+      ]
+    },
+    {
+      "source": "terminology",
+      "version": "1.14.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libdrm",
+      "version": "2.4.124-2",
+      "dev_binary_candidates": [
+        "libdrm-dev"
+      ]
+    },
+    {
+      "source": "mesa",
+      "version": "25.0.7-2+deb13u1",
+      "dev_binary_candidates": [
+        "libd3dadapter9-mesa-dev",
+        "libegl1-mesa-dev",
+        "libgbm-dev",
+        "libgl1-mesa-dev",
+        "libgles2-mesa-dev",
+        "libosmesa6-dev",
+        "libxatracker-dev",
+        "mesa-common-dev"
+      ]
+    },
+    {
+      "source": "libpciaccess",
+      "version": "0.17-3",
+      "dev_binary_candidates": [
+        "libpciaccess-dev"
+      ]
+    },
+    {
+      "source": "libevdev",
+      "version": "1.13.4+dfsg-1",
+      "dev_binary_candidates": [
+        "libevdev-dev"
+      ]
+    },
+    {
+      "source": "xserver-xorg-input-evdev",
+      "version": "1:2.11.0-1",
+      "dev_binary_candidates": [
+        "xserver-xorg-input-evdev-dev"
+      ]
+    },
+    {
+      "source": "xinit",
+      "version": "1.4.2-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xorg-server",
+      "version": "2:21.1.16-1.3+deb13u4",
+      "dev_binary_candidates": [
+        "xserver-xorg-dev"
+      ]
+    },
+    {
+      "source": "mtdev",
+      "version": "1.1.7-1",
+      "dev_binary_candidates": [
+        "libmtdev-dev"
+      ]
+    },
+    {
+      "source": "libxcrypt",
+      "version": "1:4.4.38-1",
+      "dev_binary_candidates": [
+        "libcrypt-dev"
+      ]
+    },
+    {
+      "source": "openssh",
+      "version": "1:10.0p1-7+deb13u4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "expat",
+      "version": "2.9.0-1~deb13u1",
+      "dev_binary_candidates": [
+        "libexpat1-dev"
+      ]
+    },
+    {
+      "source": "freetype",
+      "version": "2.13.3+dfsg-1+deb13u1",
+      "dev_binary_candidates": [
+        "libfreetype-dev"
+      ]
+    },
+    {
+      "source": "fontconfig",
+      "version": "2.15.0-2.3",
+      "dev_binary_candidates": [
+        "libfontconfig-dev",
+        "libfontconfig1-dev"
+      ]
+    },
+    {
+      "source": "libjpeg-turbo",
+      "version": "1:2.1.5-4",
+      "dev_binary_candidates": [
+        "libjpeg-dev",
+        "libjpeg62-turbo-dev",
+        "libturbojpeg0-dev"
+      ]
+    },
+    {
+      "source": "fribidi",
+      "version": "1.0.16-1",
+      "dev_binary_candidates": [
+        "libfribidi-dev"
+      ]
+    },
+    {
+      "source": "harfbuzz",
+      "version": "10.2.0-1+deb13u1",
+      "dev_binary_candidates": [
+        "libharfbuzz-dev"
+      ]
+    },
+    {
+      "source": "openssl",
+      "version": "3.5.7-1~deb13u3",
+      "dev_binary_candidates": [
+        "libssl-dev"
+      ]
+    },
+    {
+      "source": "curl",
+      "version": "8.14.1-2+deb13u7",
+      "dev_binary_candidates": [
+        "libcurl4-gnutls-dev",
+        "libcurl4-openssl-dev"
+      ]
+    },
+    {
+      "source": "dbus",
+      "version": "1.16.2-2",
+      "dev_binary_candidates": [
+        "libdbus-1-dev"
+      ]
+    },
+    {
+      "source": "lua5.1",
+      "version": "5.1.5-11",
+      "dev_binary_candidates": [
+        "liblua5.1-0-dev"
+      ]
+    },
+    {
+      "source": "libxkbcommon",
+      "version": "1.7.0-2",
+      "dev_binary_candidates": [
+        "libxkbcommon-dev",
+        "libxkbcommon-x11-dev",
+        "libxkbregistry-dev"
+      ]
+    },
+    {
+      "source": "libxkbfile",
+      "version": "1:1.1.0-1",
+      "dev_binary_candidates": [
+        "libxkbfile-dev"
+      ]
+    },
+    {
+      "source": "libfontenc",
+      "version": "1:1.1.8-1",
+      "dev_binary_candidates": [
+        "libfontenc-dev"
+      ]
+    },
+    {
+      "source": "libxfont",
+      "version": "1:2.0.6-1+deb13u1",
+      "dev_binary_candidates": [
+        "libxfont-dev"
+      ]
+    },
+    {
+      "source": "libxcvt",
+      "version": "0.1.3-1",
+      "dev_binary_candidates": [
+        "libxcvt-dev"
+      ]
+    },
+    {
+      "source": "libxshmfence",
+      "version": "1.3.3-1",
+      "dev_binary_candidates": [
+        "libxshmfence-dev"
+      ]
+    },
+    {
+      "source": "xkeyboard-config",
+      "version": "2.42-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "x11-xkb-utils",
+      "version": "7.7+9",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libvncserver",
+      "version": "0.9.15+dfsg-1+deb13u2",
+      "dev_binary_candidates": [
+        "libvncserver-dev"
+      ]
+    },
+    {
+      "source": "x11vnc",
+      "version": "0.9.17-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "fonts-dejavu",
+      "version": "2.37-8",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libsndfile",
+      "version": "1.2.2-2+deb13u1",
+      "dev_binary_candidates": [
+        "libsndfile1-dev"
+      ]
+    },
+    {
+      "source": "giflib",
+      "version": "5.2.2-1+deb13u1",
+      "dev_binary_candidates": [
+        "libgif-dev"
+      ]
+    },
+    {
+      "source": "xorgproto",
+      "version": "2024.1-1",
+      "dev_binary_candidates": [
+        "x11proto-core-dev",
+        "x11proto-dev",
+        "x11proto-dri2-dev",
+        "x11proto-fonts-dev",
+        "x11proto-gl-dev",
+        "x11proto-input-dev",
+        "x11proto-kb-dev",
+        "x11proto-present-dev",
+        "x11proto-randr-dev",
+        "x11proto-record-dev",
+        "x11proto-render-dev",
+        "x11proto-scrnsaver-dev",
+        "x11proto-video-dev",
+        "x11proto-xext-dev",
+        "x11proto-xf86dri-dev",
+        "x11proto-xf86vidmode-dev",
+        "x11proto-xinerama-dev"
+      ]
+    },
+    {
+      "source": "xtrans",
+      "version": "1.4.0-1",
+      "dev_binary_candidates": [
+        "xtrans-dev"
+      ]
+    },
+    {
+      "source": "libpthread-stubs",
+      "version": "0.5-1",
+      "dev_binary_candidates": [
+        "libpthread-stubs0-dev"
+      ]
+    },
+    {
+      "source": "libxau",
+      "version": "1:1.0.11-1",
+      "dev_binary_candidates": [
+        "libxau-dev"
+      ]
+    },
+    {
+      "source": "libxdmcp",
+      "version": "1:1.1.5-1",
+      "dev_binary_candidates": [
+        "libxdmcp-dev"
+      ]
+    },
+    {
+      "source": "xcb-proto",
+      "version": "1.17.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libxcb",
+      "version": "1.17.0-2",
+      "dev_binary_candidates": [
+        "libxcb-composite0-dev",
+        "libxcb-damage0-dev",
+        "libxcb-dpms0-dev",
+        "libxcb-dri2-0-dev",
+        "libxcb-dri3-dev",
+        "libxcb-glx0-dev",
+        "libxcb-present-dev",
+        "libxcb-randr0-dev",
+        "libxcb-record0-dev",
+        "libxcb-render0-dev",
+        "libxcb-res0-dev",
+        "libxcb-screensaver0-dev",
+        "libxcb-shape0-dev",
+        "libxcb-shm0-dev",
+        "libxcb-sync-dev",
+        "libxcb-xf86dri0-dev",
+        "libxcb-xfixes0-dev",
+        "libxcb-xinerama0-dev",
+        "libxcb-xinput-dev",
+        "libxcb-xkb-dev",
+        "libxcb-xtest0-dev",
+        "libxcb-xv0-dev",
+        "libxcb-xvmc0-dev",
+        "libxcb1-dev"
+      ]
+    },
+    {
+      "source": "libx11",
+      "version": "2:1.8.12-1",
+      "dev_binary_candidates": [
+        "libx11-dev",
+        "libx11-xcb-dev"
+      ]
+    },
+    {
+      "source": "libxext",
+      "version": "2:1.3.4-1",
+      "dev_binary_candidates": [
+        "libxext-dev"
+      ]
+    },
+    {
+      "source": "libxrender",
+      "version": "1:0.9.12-1",
+      "dev_binary_candidates": [
+        "libxrender-dev"
+      ]
+    },
+    {
+      "source": "libxfixes",
+      "version": "1:6.0.0-2",
+      "dev_binary_candidates": [
+        "libxfixes-dev"
+      ]
+    },
+    {
+      "source": "libxdamage",
+      "version": "1:1.1.6-1",
+      "dev_binary_candidates": [
+        "libxdamage-dev"
+      ]
+    },
+    {
+      "source": "libxcomposite",
+      "version": "1:0.4.6-1",
+      "dev_binary_candidates": [
+        "libxcomposite-dev"
+      ]
+    },
+    {
+      "source": "libxi",
+      "version": "2:1.8.2-1",
+      "dev_binary_candidates": [
+        "libxi-dev"
+      ]
+    },
+    {
+      "source": "libxinerama",
+      "version": "2:1.1.4-3",
+      "dev_binary_candidates": [
+        "libxinerama-dev"
+      ]
+    },
+    {
+      "source": "libxcursor",
+      "version": "1:1.2.3-1",
+      "dev_binary_candidates": [
+        "libxcursor-dev"
+      ]
+    },
+    {
+      "source": "libxrandr",
+      "version": "2:1.5.4-1",
+      "dev_binary_candidates": [
+        "libxrandr-dev"
+      ]
+    },
+    {
+      "source": "libxtst",
+      "version": "2:1.2.5-1",
+      "dev_binary_candidates": [
+        "libxtst-dev"
+      ]
+    },
+    {
+      "source": "libxss",
+      "version": "1:1.2.3-1",
+      "dev_binary_candidates": [
+        "libxss-dev"
+      ]
+    },
+    {
+      "source": "xcb-util",
+      "version": "0.4.1-1",
+      "dev_binary_candidates": [
+        "libxcb-util-dev",
+        "libxcb-util0-dev"
+      ]
+    },
+    {
+      "source": "xcb-util-image",
+      "version": "0.4.0-2",
+      "dev_binary_candidates": [
+        "libxcb-image0-dev"
+      ]
+    },
+    {
+      "source": "xcb-util-keysyms",
+      "version": "0.4.1-1",
+      "dev_binary_candidates": [
+        "libxcb-keysyms1-dev"
+      ]
+    },
+    {
+      "source": "bzip2",
+      "version": "1.0.8-6",
+      "dev_binary_candidates": [
+        "libbz2-dev"
+      ]
+    },
+    {
+      "source": "xz-utils",
+      "version": "5.8.1-1+deb13u2",
+      "dev_binary_candidates": [
+        "liblzma-dev"
+      ]
+    },
+    {
+      "source": "libzstd",
+      "version": "1.5.7+dfsg-1",
+      "dev_binary_candidates": [
+        "libzstd-dev"
+      ]
+    },
+    {
+      "source": "ncurses",
+      "version": "6.5+20250216-2",
+      "dev_binary_candidates": [
+        "lib32ncurses-dev",
+        "lib64ncurses-dev",
+        "libncurses-dev"
+      ]
+    },
+    {
+      "source": "gmp",
+      "version": "2:6.3.0+dfsg-3",
+      "dev_binary_candidates": [
+        "libgmp-dev",
+        "libgmp3-dev"
+      ]
+    },
+    {
+      "source": "systemd",
+      "version": "257.13-1~deb13u1",
+      "dev_binary_candidates": [
+        "libsystemd-dev",
+        "libudev-dev",
+        "systemd-dev"
+      ]
+    },
+    {
+      "source": "pam",
+      "version": "1.7.0-5",
+      "dev_binary_candidates": [
+        "libpam0g-dev"
+      ]
+    },
+    {
+      "source": "cdebconf",
+      "version": "0.280",
+      "dev_binary_candidates": [
+        "libdebconfclient0-dev"
+      ]
+    },
+    {
+      "source": "pkgconf",
+      "version": "1.8.1-4",
+      "dev_binary_candidates": [
+        "libpkgconf-dev"
+      ]
+    },
+    {
+      "source": "gpm",
+      "version": "1.20.7-11",
+      "dev_binary_candidates": [
+        "libgpm-dev"
+      ]
+    },
+    {
+      "source": "lz4",
+      "version": "1.10.0-4",
+      "dev_binary_candidates": [
+        "liblz4-dev"
+      ]
+    },
+    {
+      "source": "xxhash",
+      "version": "0.8.3-2",
+      "dev_binary_candidates": [
+        "libxxhash-dev"
+      ]
+    },
+    {
+      "source": "libbsd",
+      "version": "0.12.2-2",
+      "dev_binary_candidates": [
+        "libbsd-dev"
+      ]
+    },
+    {
+      "source": "readline",
+      "version": "8.2-6",
+      "dev_binary_candidates": [
+        "lib32readline-dev",
+        "lib64readline-dev",
+        "libreadline-dev"
+      ]
+    },
+    {
+      "source": "libffi",
+      "version": "3.4.8-2",
+      "dev_binary_candidates": [
+        "libffi-dev"
+      ]
+    },
+    {
+      "source": "brotli",
+      "version": "1.1.0-2+deb13u1",
+      "dev_binary_candidates": [
+        "libbrotli-dev"
+      ]
+    },
+    {
+      "source": "alsa-lib",
+      "version": "1.2.14-1+deb13u1",
+      "dev_binary_candidates": [
+        "libasound2-dev",
+        "libatopology-dev"
+      ]
+    },
+    {
+      "source": "apparmor",
+      "version": "4.1.0-1",
+      "dev_binary_candidates": [
+        "libapparmor-dev"
+      ]
+    },
+    {
+      "source": "avahi",
+      "version": "0.8-16",
+      "dev_binary_candidates": [
+        "libavahi-client-dev",
+        "libavahi-common-dev",
+        "libavahi-compat-libdnssd-dev",
+        "libavahi-core-dev",
+        "libavahi-glib-dev",
+        "libavahi-gobject-dev",
+        "libavahi-ui-gtk3-dev"
+      ]
+    },
+    {
+      "source": "bluez",
+      "version": "5.82-1.1",
+      "dev_binary_candidates": [
+        "libbluetooth-dev"
+      ]
+    },
+    {
+      "source": "connman",
+      "version": "1.44-3",
+      "dev_binary_candidates": [
+        "connman-dev"
+      ]
+    },
+    {
+      "source": "db-defaults",
+      "version": "5.3.4",
+      "dev_binary_candidates": [
+        "libdb-dev"
+      ]
+    },
+    {
+      "source": "e2fsprogs",
+      "version": "1.47.2-3",
+      "dev_binary_candidates": [
+        "comerr-dev",
+        "libext2fs-dev",
+        "ss-dev"
+      ]
+    },
+    {
+      "source": "elfutils",
+      "version": "0.192-4",
+      "dev_binary_candidates": [
+        "libasm-dev",
+        "libdebuginfod-dev",
+        "libdw-dev",
+        "libelf-dev"
+      ]
+    },
+    {
+      "source": "fuse3",
+      "version": "3.17.2-3",
+      "dev_binary_candidates": [
+        "libfuse3-dev"
+      ]
+    },
+    {
+      "source": "gcc-14",
+      "version": "14.2.0-19",
+      "dev_binary_candidates": [
+        "gcc-14-plugin-dev",
+        "lib32gcc-14-dev",
+        "lib32gfortran-14-dev",
+        "lib32go-14-dev",
+        "lib32gphobos-14-dev",
+        "lib32objc-14-dev",
+        "lib32stdc++-14-dev",
+        "lib64gcc-14-dev",
+        "lib64gfortran-14-dev",
+        "lib64go-14-dev",
+        "lib64gphobos-14-dev",
+        "lib64objc-14-dev",
+        "lib64stdc++-14-dev",
+        "libgcc-14-dev",
+        "libgccjit-14-dev",
+        "libgfortran-14-dev",
+        "libgm2-14-dev",
+        "libgo-14-dev",
+        "libgphobos-14-dev",
+        "libn32gcc-14-dev",
+        "libn32gfortran-14-dev",
+        "libn32go-14-dev",
+        "libn32gphobos-14-dev",
+        "libn32objc-14-dev",
+        "libn32stdc++-14-dev",
+        "libobjc-14-dev",
+        "libstdc++-14-dev",
+        "libx32gcc-14-dev",
+        "libx32gfortran-14-dev",
+        "libx32go-14-dev",
+        "libx32gphobos-14-dev",
+        "libx32objc-14-dev",
+        "libx32stdc++-14-dev"
+      ]
+    },
+    {
+      "source": "gcc-defaults",
+      "version": "1.220",
+      "dev_binary_candidates": [
+        "libgphobos-dev"
+      ]
+    },
+    {
+      "source": "glib2.0",
+      "version": "2.84.4-3~deb13u5",
+      "dev_binary_candidates": [
+        "gir1.2-girepository-3.0-dev",
+        "gir1.2-glib-2.0-dev",
+        "libgio-2.0-dev",
+        "libgirepository-2.0-dev",
+        "libglib2.0-dev"
+      ]
+    },
+    {
+      "source": "gnutls28",
+      "version": "3.8.9-3+deb13u4",
+      "dev_binary_candidates": [
+        "libgnutls28-dev"
+      ]
+    },
+    {
+      "source": "gobject-introspection",
+      "version": "1.84.0-1",
+      "dev_binary_candidates": [
+        "gir1.2-freedesktop-dev",
+        "gir1.2-girepository-2.0-dev",
+        "libgirepository-1.0-dev",
+        "libgirepository1.0-dev"
+      ]
+    },
+    {
+      "source": "java-common",
+      "version": "0.76",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "krb5",
+      "version": "1.21.3-5+deb13u1",
+      "dev_binary_candidates": [
+        "libkrad-dev",
+        "libkrb5-dev"
+      ]
+    },
+    {
+      "source": "libarchive",
+      "version": "3.7.4-4+deb13u1",
+      "dev_binary_candidates": [
+        "libarchive-dev"
+      ]
+    },
+    {
+      "source": "libice",
+      "version": "2:1.1.1-1",
+      "dev_binary_candidates": [
+        "libice-dev"
+      ]
+    },
+    {
+      "source": "libidn2",
+      "version": "2.3.8-2",
+      "dev_binary_candidates": [
+        "libidn2-dev"
+      ]
+    },
+    {
+      "source": "libonig",
+      "version": "6.9.9-1",
+      "dev_binary_candidates": [
+        "libonig-dev"
+      ]
+    },
+    {
+      "source": "libsm",
+      "version": "2:1.2.6-1",
+      "dev_binary_candidates": [
+        "libsm-dev"
+      ]
+    },
+    {
+      "source": "libtool",
+      "version": "2.5.4-4",
+      "dev_binary_candidates": [
+        "libltdl-dev"
+      ]
+    },
+    {
+      "source": "libunistring",
+      "version": "1.3-2",
+      "dev_binary_candidates": [
+        "libunistring-dev"
+      ]
+    },
+    {
+      "source": "libxaw",
+      "version": "2:1.0.16-1",
+      "dev_binary_candidates": [
+        "libxaw7-dev"
+      ]
+    },
+    {
+      "source": "libxt",
+      "version": "1:1.2.1-1.2",
+      "dev_binary_candidates": [
+        "libxt-dev"
+      ]
+    },
+    {
+      "source": "python3-defaults",
+      "version": "3.13.5-1",
+      "dev_binary_candidates": [
+        "libpython3-all-dev",
+        "libpython3-dev",
+        "python3-all-dev",
+        "python3-dev"
+      ]
+    },
+    {
+      "source": "ruby-defaults",
+      "version": "1:3.3",
+      "dev_binary_candidates": [
+        "ruby-all-dev",
+        "ruby-dev"
+      ]
+    },
+    {
+      "source": "slang2",
+      "version": "2.3.3-5",
+      "dev_binary_candidates": [
+        "libslang2-dev"
+      ]
+    },
+    {
+      "source": "util-linux",
+      "version": "2.41.5-0+deb13u1",
+      "dev_binary_candidates": [
+        "libblkid-dev",
+        "libfdisk-dev",
+        "liblastlog2-dev",
+        "libmount-dev",
+        "libsmartcols-dev",
+        "uuid-dev"
+      ]
+    },
+    {
+      "source": "wayland",
+      "version": "1.23.1-3",
+      "dev_binary_candidates": [
+        "libwayland-dev",
+        "libwayland-egl-backend-dev"
+      ]
+    },
+    {
+      "source": "db5.3",
+      "version": "5.3.28+dfsg2-9",
+      "dev_binary_candidates": [
+        "libdb5.3++-dev",
+        "libdb5.3-dev"
+      ]
+    },
+    {
+      "source": "newt",
+      "version": "0.52.25-1",
+      "dev_binary_candidates": [
+        "libnewt-dev"
+      ]
+    },
+    {
+      "source": "p11-kit",
+      "version": "0.25.5-3",
+      "dev_binary_candidates": [
+        "libp11-kit-dev"
+      ]
+    },
+    {
+      "source": "popt",
+      "version": "1.19+dfsg-2",
+      "dev_binary_candidates": [
+        "libpopt-dev"
+      ]
+    },
+    {
+      "source": "tcltk-defaults",
+      "version": "8.6.16",
+      "dev_binary_candidates": [
+        "tcl-dev",
+        "tk-dev"
+      ]
+    },
+    {
+      "source": "sqlite3",
+      "version": "3.46.1-7+deb13u2",
+      "dev_binary_candidates": [
+        "libsqlite3-dev"
+      ]
+    },
+    {
+      "source": "icu",
+      "version": "76.1-4",
+      "dev_binary_candidates": [
+        "libicu-dev"
+      ]
+    },
+    {
+      "source": "tcl8.6",
+      "version": "8.6.16+dfsg-1",
+      "dev_binary_candidates": [
+        "tcl8.6-dev"
+      ]
+    },
+    {
+      "source": "libtasn1-6",
+      "version": "4.20.0-2+deb13u1",
+      "dev_binary_candidates": [
+        "libtasn1-6-dev"
+      ]
+    },
+    {
+      "source": "libxml2",
+      "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+      "dev_binary_candidates": [
+        "libxml2-dev"
+      ]
+    },
+    {
+      "source": "flex",
+      "version": "2.6.4-8.2",
+      "dev_binary_candidates": [
+        "libfl-dev"
+      ]
+    },
+    {
+      "source": "nettle",
+      "version": "3.10.1-1",
+      "dev_binary_candidates": [
+        "nettle-dev"
+      ]
+    },
+    {
+      "source": "unbound",
+      "version": "1.26.2-0+deb13u1",
+      "dev_binary_candidates": [
+        "libunbound-dev"
+      ]
+    },
+    {
+      "source": "json-c",
+      "version": "0.18+ds-1",
+      "dev_binary_candidates": [
+        "libjson-c-dev"
+      ]
+    },
+    {
+      "source": "keyutils",
+      "version": "1.6.3-6",
+      "dev_binary_candidates": [
+        "libkeyutils-dev"
+      ]
+    },
+    {
+      "source": "libevent",
+      "version": "2.1.13-stable-1~deb13u1",
+      "dev_binary_candidates": [
+        "libevent-dev"
+      ]
+    },
+    {
+      "source": "libtextwrap",
+      "version": "0.1-17",
+      "dev_binary_candidates": [
+        "libtextwrap-dev"
+      ]
+    },
+    {
+      "source": "libgcrypt20",
+      "version": "1.11.0-7+deb13u1",
+      "dev_binary_candidates": [
+        "libgcrypt-mingw-w64-dev",
+        "libgcrypt20-dev"
+      ]
+    },
+    {
+      "source": "architecture-properties",
+      "version": "0.2.6",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "cyrus-sasl2",
+      "version": "2.1.28+dfsg1-9",
+      "dev_binary_candidates": [
+        "libsasl2-dev"
+      ]
+    },
+    {
+      "source": "iptables",
+      "version": "1.8.11-2",
+      "dev_binary_candidates": [
+        "libip4tc-dev",
+        "libip6tc-dev",
+        "libiptc-dev",
+        "libxtables-dev"
+      ]
+    },
+    {
+      "source": "kmod",
+      "version": "34.2-2",
+      "dev_binary_candidates": [
+        "libkmod-dev"
+      ]
+    },
+    {
+      "source": "libdebian-installer",
+      "version": "0.125",
+      "dev_binary_candidates": [
+        "libdebian-installer4-dev"
+      ]
+    },
+    {
+      "source": "libgpg-error",
+      "version": "1.51-4",
+      "dev_binary_candidates": [
+        "libgpg-error-dev",
+        "libgpg-error-mingw-w64-dev"
+      ]
+    },
+    {
+      "source": "libmnl",
+      "version": "1.0.5-3",
+      "dev_binary_candidates": [
+        "libmnl-dev"
+      ]
+    },
+    {
+      "source": "libnetfilter-conntrack",
+      "version": "1.1.0-1",
+      "dev_binary_candidates": [
+        "libnetfilter-conntrack-dev"
+      ]
+    },
+    {
+      "source": "libnfnetlink",
+      "version": "1.0.2-3",
+      "dev_binary_candidates": [
+        "libnfnetlink-dev"
+      ]
+    },
+    {
+      "source": "libnftnl",
+      "version": "1.2.9-1",
+      "dev_binary_candidates": [
+        "libnftnl-dev"
+      ]
+    },
+    {
+      "source": "lzo2",
+      "version": "2.10-3",
+      "dev_binary_candidates": [
+        "liblzo2-dev"
+      ]
+    },
+    {
+      "source": "openldap",
+      "version": "2.6.10+dfsg-1",
+      "dev_binary_candidates": [
+        "libldap-dev",
+        "libldap2-dev",
+        "slapi-dev"
+      ]
+    },
+    {
+      "source": "python3.13",
+      "version": "3.13.5-2+deb13u5",
+      "dev_binary_candidates": [
+        "libpython3.13-dev",
+        "python3.13-dev"
+      ]
+    },
+    {
+      "source": "blt",
+      "version": "2.5.3+dfsg-8",
+      "dev_binary_candidates": [
+        "blt-dev"
+      ]
+    },
+    {
+      "source": "gdbm",
+      "version": "1.24-2",
+      "dev_binary_candidates": [
+        "libgdbm-compat-dev",
+        "libgdbm-dev"
+      ]
+    },
+    {
+      "source": "libnsl",
+      "version": "1.3.0-3",
+      "dev_binary_candidates": [
+        "libnsl-dev"
+      ]
+    },
+    {
+      "source": "libtirpc",
+      "version": "1.3.6+ds-1",
+      "dev_binary_candidates": [
+        "libtirpc-dev"
+      ]
+    },
+    {
+      "source": "tk8.6",
+      "version": "8.6.16-1",
+      "dev_binary_candidates": [
+        "tk8.6-dev"
+      ]
+    },
+    {
+      "source": "libev",
+      "version": "1:4.33-2.1",
+      "dev_binary_candidates": [
+        "libev-dev",
+        "libev-libevent-dev"
+      ]
+    },
+    {
+      "source": "libverto",
+      "version": "0.3.1-1.2",
+      "dev_binary_candidates": [
+        "libverto-dev"
+      ]
+    },
+    {
+      "source": "libxmu",
+      "version": "2:1.1.3-3",
+      "dev_binary_candidates": [
+        "libxmu-dev",
+        "libxmuu-dev"
+      ]
+    },
+    {
+      "source": "lmdb",
+      "version": "0.9.31-1",
+      "dev_binary_candidates": [
+        "liblmdb-dev"
+      ]
+    },
+    {
+      "source": "xft",
+      "version": "2.3.6-1",
+      "dev_binary_candidates": [
+        "libxft-dev"
+      ]
+    },
+    {
+      "source": "libdaemon",
+      "version": "0.14-7.1",
+      "dev_binary_candidates": [
+        "libdaemon-dev"
+      ]
+    },
+    {
+      "source": "libxpm",
+      "version": "1:3.5.17-1+deb13u1",
+      "dev_binary_candidates": [
+        "libxpm-dev"
+      ]
+    },
+    {
+      "source": "libxxf86vm",
+      "version": "1:1.1.4-1",
+      "dev_binary_candidates": [
+        "libxxf86vm-dev"
+      ]
+    },
+    {
+      "source": "gtk+3.0",
+      "version": "3.24.49-3",
+      "dev_binary_candidates": [
+        "libgail-3-dev",
+        "libgtk-3-dev"
+      ]
+    },
+    {
+      "source": "gtk4",
+      "version": "4.18.6+ds-2",
+      "dev_binary_candidates": [
+        "libgtk-4-dev"
+      ]
+    },
+    {
+      "source": "apt",
+      "version": "3.0.3",
+      "dev_binary_candidates": [
+        "libapt-pkg-dev"
+      ]
+    },
+    {
+      "source": "gnupg2",
+      "version": "2.4.7-21+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "c-ares",
+      "version": "1.34.5-1+deb13u1",
+      "dev_binary_candidates": [
+        "libc-ares-dev"
+      ]
+    },
+    {
+      "source": "libassuan",
+      "version": "3.0.2-2",
+      "dev_binary_candidates": [
+        "libassuan-dev",
+        "libassuan-mingw-w64-dev"
+      ]
+    },
+    {
+      "source": "libksba",
+      "version": "1.6.7-2",
+      "dev_binary_candidates": [
+        "libksba-dev",
+        "libksba-mingw-w64-dev"
+      ]
+    },
+    {
+      "source": "libpsl",
+      "version": "0.21.2-1.1",
+      "dev_binary_candidates": [
+        "libpsl-dev"
+      ]
+    },
+    {
+      "source": "libssh2",
+      "version": "1.11.1-1+deb13u2",
+      "dev_binary_candidates": [
+        "libssh2-1-dev"
+      ]
+    },
+    {
+      "source": "libusb-1.0",
+      "version": "2:1.0.28-1",
+      "dev_binary_candidates": [
+        "libusb-1.0-0-dev"
+      ]
+    },
+    {
+      "source": "lm-sensors",
+      "version": "1:3.6.2-2",
+      "dev_binary_candidates": [
+        "libsensors-dev"
+      ]
+    },
+    {
+      "source": "nghttp2",
+      "version": "1.64.0-1.1+deb13u1",
+      "dev_binary_candidates": [
+        "libnghttp2-dev"
+      ]
+    },
+    {
+      "source": "nghttp3",
+      "version": "1.8.0-1",
+      "dev_binary_candidates": [
+        "libnghttp3-dev"
+      ]
+    },
+    {
+      "source": "ngtcp2",
+      "version": "1.11.0-1+deb13u1",
+      "dev_binary_candidates": [
+        "libngtcp2-crypto-gnutls-dev",
+        "libngtcp2-dev"
+      ]
+    },
+    {
+      "source": "npth",
+      "version": "1.8-3",
+      "dev_binary_candidates": [
+        "libnpth-mingw-w64-dev",
+        "libnpth0-dev"
+      ]
+    },
+    {
+      "source": "publicsuffix",
+      "version": "20250328.1952-0.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "tcp-wrappers",
+      "version": "7.6.q-36",
+      "dev_binary_candidates": [
+        "libwrap0-dev"
+      ]
+    },
+    {
+      "source": "cunit",
+      "version": "2.1-3-dfsg-2.7",
+      "dev_binary_candidates": [
+        "libcunit1-dev",
+        "libcunit1-ncurses-dev"
+      ]
+    },
+    {
+      "source": "jansson",
+      "version": "2.14-2",
+      "dev_binary_candidates": [
+        "libjansson-dev"
+      ]
+    },
+    {
+      "source": "libseccomp",
+      "version": "2.6.0-2",
+      "dev_binary_candidates": [
+        "libseccomp-dev"
+      ]
+    },
+    {
+      "source": "libva",
+      "version": "2.22.0-3",
+      "dev_binary_candidates": [
+        "libva-dev"
+      ]
+    },
+    {
+      "source": "tpm2-tss",
+      "version": "4.1.3-1.2",
+      "dev_binary_candidates": [
+        "libtss2-dev"
+      ]
+    },
+    {
+      "source": "cryptsetup",
+      "version": "2:2.7.5-2",
+      "dev_binary_candidates": [
+        "libcryptsetup-dev"
+      ]
+    },
+    {
+      "source": "libedit",
+      "version": "3.1-20250104-1",
+      "dev_binary_candidates": [
+        "libedit-dev",
+        "libeditreadline-dev"
+      ]
+    },
+    {
+      "source": "libssh",
+      "version": "0.11.5-0+deb13u1",
+      "dev_binary_candidates": [
+        "libssh-dev"
+      ]
+    },
+    {
+      "source": "lvm2",
+      "version": "2.03.31-2",
+      "dev_binary_candidates": [
+        "libdevmapper-dev",
+        "liblvm2-dev"
+      ]
+    },
+    {
+      "source": "libaio",
+      "version": "0.3.113-8",
+      "dev_binary_candidates": [
+        "libaio-dev"
+      ]
+    },
+    {
+      "source": "dhcpcd",
+      "version": "1:10.1.0-11+deb13u4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "ifupdown",
+      "version": "0.8.44+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "iproute2",
+      "version": "6.15.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "less",
+      "version": "668-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "nano",
+      "version": "8.4-1+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "geany",
+      "version": "2.0-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "gimp",
+      "version": "3.0.4-3+deb13u11",
+      "dev_binary_candidates": [
+        "libgimp-3.0-dev"
+      ]
+    },
+    {
+      "source": "libreoffice",
+      "version": "4:25.2.3-2+deb13u8",
+      "dev_binary_candidates": [
+        "libreoffice-dev",
+        "libreofficekit-dev"
+      ]
+    },
+    {
+      "source": "corosync",
+      "version": "3.1.9-2+deb13u1",
+      "dev_binary_candidates": [
+        "libcfg-dev",
+        "libcmap-dev",
+        "libcorosync-common-dev",
+        "libcpg-dev",
+        "libquorum-dev",
+        "libsam-dev",
+        "libvotequorum-dev"
+      ]
+    },
+    {
+      "source": "dlm",
+      "version": "4.3.0-3",
+      "dev_binary_candidates": [
+        "libdlm-dev",
+        "libdlmcontrol-dev"
+      ]
+    },
+    {
+      "source": "sanlock",
+      "version": "3.9.5-1",
+      "dev_binary_candidates": [
+        "libsanlock-dev"
+      ]
+    },
+    {
+      "source": "cmocka",
+      "version": "1.1.7-3",
+      "dev_binary_candidates": [
+        "libcmocka-dev"
+      ]
+    },
+    {
+      "source": "libfido2",
+      "version": "1.15.0-1",
+      "dev_binary_candidates": [
+        "libfido2-dev"
+      ]
+    },
+    {
+      "source": "linux-atm",
+      "version": "1:2.5.1-7",
+      "dev_binary_candidates": [
+        "libatm1-dev"
+      ]
+    },
+    {
+      "source": "valgrind-if-available",
+      "version": "3.18.1-1-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libcbor",
+      "version": "0.10.2-2",
+      "dev_binary_candidates": [
+        "libcbor-dev"
+      ]
+    },
+    {
+      "source": "libgd2",
+      "version": "2.3.3-14~deb13u1",
+      "dev_binary_candidates": [
+        "libgd-dev"
+      ]
+    },
+    {
+      "source": "perl",
+      "version": "5.40.1-6+deb13u1",
+      "dev_binary_candidates": [
+        "libperl-dev"
+      ]
+    },
+    {
+      "source": "libavif",
+      "version": "1.2.1-1.2",
+      "dev_binary_candidates": [
+        "libavif-dev"
+      ]
+    },
+    {
+      "source": "wtmpdb",
+      "version": "0.73.0-3+deb13u1",
+      "dev_binary_candidates": [
+        "libwtmpdb-dev"
+      ]
+    },
+    {
+      "source": "aom",
+      "version": "3.12.1-1+deb13u1",
+      "dev_binary_candidates": [
+        "libaom-dev"
+      ]
+    },
+    {
+      "source": "cjson",
+      "version": "1.7.18-3.1+deb13u1",
+      "dev_binary_candidates": [
+        "libcjson-dev"
+      ]
+    },
+    {
+      "source": "dav1d",
+      "version": "1.5.1-1",
+      "dev_binary_candidates": [
+        "libdav1d-dev"
+      ]
+    },
+    {
+      "source": "gdk-pixbuf",
+      "version": "2.42.12+dfsg-4+deb13u1",
+      "dev_binary_candidates": [
+        "libgdk-pixbuf-2.0-dev"
+      ]
+    },
+    {
+      "source": "libwebp",
+      "version": "1.5.0-0.1",
+      "dev_binary_candidates": [
+        "libsharpyuv-dev",
+        "libwebp-dev"
+      ]
+    },
+    {
+      "source": "libyuv",
+      "version": "0.0.1904.20250204-1",
+      "dev_binary_candidates": [
+        "libyuv-dev"
+      ]
+    },
+    {
+      "source": "svt-av1",
+      "version": "2.3.0+dfsg-1",
+      "dev_binary_candidates": [
+        "libsvtav1enc-dev"
+      ]
+    },
+    {
+      "source": "libbpf",
+      "version": "1.5.0-3",
+      "dev_binary_candidates": [
+        "libbpf-dev"
+      ]
+    },
+    {
+      "source": "kronosnet",
+      "version": "1.31-1",
+      "dev_binary_candidates": [
+        "libknet-dev",
+        "libnozzle-dev"
+      ]
+    },
+    {
+      "source": "libnl3",
+      "version": "3.7.0-2",
+      "dev_binary_candidates": [
+        "libnl-3-dev",
+        "libnl-cli-3-dev",
+        "libnl-genl-3-dev",
+        "libnl-idiag-3-dev",
+        "libnl-nf-3-dev",
+        "libnl-route-3-dev",
+        "libnl-xfrm-3-dev"
+      ]
+    },
+    {
+      "source": "libqb",
+      "version": "2.0.8-2",
+      "dev_binary_candidates": [
+        "libqb-dev"
+      ]
+    },
+    {
+      "source": "libstatgrab",
+      "version": "0.92.1-1.2",
+      "dev_binary_candidates": [
+        "libstatgrab-dev"
+      ]
+    },
+    {
+      "source": "lksctp-tools",
+      "version": "1.0.21+dfsg-1",
+      "dev_binary_candidates": [
+        "libsctp-dev"
+      ]
+    },
+    {
+      "source": "net-snmp",
+      "version": "5.9.4+dfsg-2+deb13u1",
+      "dev_binary_candidates": [
+        "libsnmp-dev"
+      ]
+    },
+    {
+      "source": "nspr",
+      "version": "2:4.36-1",
+      "dev_binary_candidates": [
+        "libnspr4-dev"
+      ]
+    },
+    {
+      "source": "nss",
+      "version": "2:3.110-1+deb13u5",
+      "dev_binary_candidates": [
+        "libnss3-dev"
+      ]
+    },
+    {
+      "source": "jemalloc",
+      "version": "5.3.0-3",
+      "dev_binary_candidates": [
+        "libjemalloc-dev"
+      ]
+    },
+    {
+      "source": "rtmpdump",
+      "version": "2.4+20151223.gitfa8646d.1-2",
+      "dev_binary_candidates": [
+        "librtmp-dev"
+      ]
+    },
+    {
+      "source": "shadow",
+      "version": "1:4.17.4-2",
+      "dev_binary_candidates": [
+        "libsubid-dev"
+      ]
+    },
+    {
+      "source": "libmicrohttpd",
+      "version": "1.0.1-4",
+      "dev_binary_candidates": [
+        "libmicrohttpd-dev"
+      ]
+    },
+    {
+      "source": "libsemanage",
+      "version": "3.8.1-1",
+      "dev_binary_candidates": [
+        "libsemanage-dev"
+      ]
+    },
+    {
+      "source": "libftdi1",
+      "version": "1.5-10",
+      "dev_binary_candidates": [
+        "libftdi1-dev",
+        "libftdipp1-dev"
+      ]
+    },
+    {
+      "source": "policykit-1",
+      "version": "126-2",
+      "dev_binary_candidates": [
+        "libpolkit-agent-1-dev",
+        "libpolkit-gobject-1-dev"
+      ]
+    },
+    {
+      "source": "boost-defaults",
+      "version": "1.83.0.2",
+      "dev_binary_candidates": [
+        "libboost-all-dev",
+        "libboost-atomic-dev",
+        "libboost-chrono-dev",
+        "libboost-container-dev",
+        "libboost-context-dev",
+        "libboost-contract-dev",
+        "libboost-coroutine-dev",
+        "libboost-date-time-dev",
+        "libboost-dev",
+        "libboost-exception-dev",
+        "libboost-fiber-dev",
+        "libboost-filesystem-dev",
+        "libboost-graph-dev",
+        "libboost-graph-parallel-dev",
+        "libboost-iostreams-dev",
+        "libboost-json-dev",
+        "libboost-locale-dev",
+        "libboost-log-dev",
+        "libboost-math-dev",
+        "libboost-mpi-dev",
+        "libboost-mpi-python-dev",
+        "libboost-nowide-dev",
+        "libboost-numpy-dev",
+        "libboost-program-options-dev",
+        "libboost-python-dev",
+        "libboost-random-dev",
+        "libboost-regex-dev",
+        "libboost-serialization-dev",
+        "libboost-stacktrace-dev",
+        "libboost-system-dev",
+        "libboost-test-dev",
+        "libboost-thread-dev",
+        "libboost-timer-dev",
+        "libboost-tools-dev",
+        "libboost-type-erasure-dev",
+        "libboost-url-dev",
+        "libboost-wave-dev"
+      ]
+    },
+    {
+      "source": "boost1.83",
+      "version": "1.83.0-4.2",
+      "dev_binary_candidates": [
+        "libboost-atomic1.83-dev",
+        "libboost-chrono1.83-dev",
+        "libboost-container1.83-dev",
+        "libboost-context1.83-dev",
+        "libboost-contract1.83-dev",
+        "libboost-coroutine1.83-dev",
+        "libboost-date-time1.83-dev",
+        "libboost-exception1.83-dev",
+        "libboost-fiber1.83-dev",
+        "libboost-filesystem1.83-dev",
+        "libboost-graph-parallel1.83-dev",
+        "libboost-graph1.83-dev",
+        "libboost-iostreams1.83-dev",
+        "libboost-json1.83-dev",
+        "libboost-locale1.83-dev",
+        "libboost-log1.83-dev",
+        "libboost-math1.83-dev",
+        "libboost-mpi-python1.83-dev",
+        "libboost-mpi1.83-dev",
+        "libboost-nowide1.83-dev",
+        "libboost-numpy1.83-dev",
+        "libboost-program-options1.83-dev",
+        "libboost-python1.83-dev",
+        "libboost-random1.83-dev",
+        "libboost-regex1.83-dev",
+        "libboost-serialization1.83-dev",
+        "libboost-stacktrace1.83-dev",
+        "libboost-system1.83-dev",
+        "libboost-test1.83-dev",
+        "libboost-thread1.83-dev",
+        "libboost-timer1.83-dev",
+        "libboost-type-erasure1.83-dev",
+        "libboost-url1.83-dev",
+        "libboost-wave1.83-dev",
+        "libboost1.83-all-dev",
+        "libboost1.83-dev",
+        "libboost1.83-tools-dev"
+      ]
+    },
+    {
+      "source": "ding-libs",
+      "version": "0.6.2-3",
+      "dev_binary_candidates": [
+        "libbasicobjects-dev",
+        "libcollection-dev",
+        "libdhash-dev",
+        "libini-config-dev",
+        "libpath-utils-dev",
+        "libref-array-dev"
+      ]
+    },
+    {
+      "source": "duktape",
+      "version": "2.7.0-2",
+      "dev_binary_candidates": [
+        "duktape-dev"
+      ]
+    },
+    {
+      "source": "libconfuse",
+      "version": "3.3-4",
+      "dev_binary_candidates": [
+        "libconfuse-dev"
+      ]
+    },
+    {
+      "source": "libpwquality",
+      "version": "1.4.5-5",
+      "dev_binary_candidates": [
+        "libpwquality-dev"
+      ]
+    },
+    {
+      "source": "libtpms",
+      "version": "0.9.2-3.2",
+      "dev_binary_candidates": [
+        "libtpms-dev"
+      ]
+    },
+    {
+      "source": "qrencode",
+      "version": "4.1.1-2",
+      "dev_binary_candidates": [
+        "libqrencode-dev"
+      ]
+    },
+    {
+      "source": "uthash",
+      "version": "2.3.0-2",
+      "dev_binary_candidates": [
+        "uthash-dev"
+      ]
+    },
+    {
+      "source": "gst-plugins-base1.0",
+      "version": "1.26.2-1+deb13u2",
+      "dev_binary_candidates": [
+        "libgstreamer-plugins-base1.0-dev"
+      ]
+    },
+    {
+      "source": "libglvnd",
+      "version": "1.7.0-1",
+      "dev_binary_candidates": [
+        "libegl-dev",
+        "libgl-dev",
+        "libgles-dev",
+        "libglvnd-core-dev",
+        "libglvnd-dev",
+        "libglx-dev",
+        "libopengl-dev"
+      ]
+    },
+    {
+      "source": "libvdpau",
+      "version": "1.5-3",
+      "dev_binary_candidates": [
+        "libvdpau-dev"
+      ]
+    },
+    {
+      "source": "libxres",
+      "version": "2:1.2.1-1",
+      "dev_binary_candidates": [
+        "libxres-dev"
+      ]
+    },
+    {
+      "source": "libxv",
+      "version": "2:1.0.11-1.1",
+      "dev_binary_candidates": [
+        "libxv-dev"
+      ]
+    },
+    {
+      "source": "libepoxy",
+      "version": "1.5.10-2",
+      "dev_binary_candidates": [
+        "libepoxy-dev"
+      ]
+    },
+    {
+      "source": "xcb-util-renderutil",
+      "version": "0.3.10-1",
+      "dev_binary_candidates": [
+        "libxcb-render-util0-dev"
+      ]
+    },
+    {
+      "source": "xcb-util-wm",
+      "version": "0.4.2-1",
+      "dev_binary_candidates": [
+        "libxcb-ewmh-dev",
+        "libxcb-icccm4-dev"
+      ]
+    },
+    {
+      "source": "abiword",
+      "version": "3.0.6~dfsg-1",
+      "dev_binary_candidates": [
+        "libabiword-dev"
+      ]
+    },
+    {
+      "source": "audacious",
+      "version": "4.4.2-1",
+      "dev_binary_candidates": [
+        "audacious-dev"
+      ]
+    },
+    {
+      "source": "filezilla",
+      "version": "3.68.1-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "inkscape",
+      "version": "1.4-6",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "mousepad",
+      "version": "0.6.3-1",
+      "dev_binary_candidates": [
+        "libmousepad-dev"
+      ]
+    },
+    {
+      "source": "mpv",
+      "version": "0.40.0-3+deb13u1",
+      "dev_binary_candidates": [
+        "libmpv-dev"
+      ]
+    },
+    {
+      "source": "netsurf",
+      "version": "3.11-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "vlc",
+      "version": "3.0.24-0+deb13u1",
+      "dev_binary_candidates": [
+        "libvlc-dev",
+        "libvlccore-dev"
+      ]
+    },
+    {
+      "source": "xauth",
+      "version": "1:1.1.2-1.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xorg",
+      "version": "1:7.7+24+deb13u1",
+      "dev_binary_candidates": [
+        "xorg-dev"
+      ]
+    },
+    {
+      "source": "console-setup",
+      "version": "1.242~deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xterm",
+      "version": "398-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "lightdm",
+      "version": "1.32.0-6",
+      "dev_binary_candidates": [
+        "liblightdm-gobject-dev",
+        "liblightdm-qt5-3-dev"
+      ]
+    },
+    {
+      "source": "lightdm-gtk-greeter",
+      "version": "2.0.9-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libexif",
+      "version": "0.6.25-1+deb13u1",
+      "dev_binary_candidates": [
+        "libexif-dev"
+      ]
+    },
+    {
+      "source": "gstreamer1.0",
+      "version": "1.26.2-2",
+      "dev_binary_candidates": [
+        "libgstreamer1.0-dev"
+      ]
+    },
+    {
+      "source": "accountsservice",
+      "version": "23.13.9-7",
+      "dev_binary_candidates": [
+        "libaccountsservice-dev"
+      ]
+    },
+    {
+      "source": "adwaita-icon-theme",
+      "version": "48.1-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "desktop-file-utils",
+      "version": "0.28-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "hicolor-icon-theme",
+      "version": "0.18-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "mesa-demos",
+      "version": "9.0.0-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "shared-mime-info",
+      "version": "2.4-5",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "udisks2",
+      "version": "2.10.1-12.1+deb13u2",
+      "dev_binary_candidates": [
+        "libudisks2-dev"
+      ]
+    },
+    {
+      "source": "upower",
+      "version": "1.90.9-1",
+      "dev_binary_candidates": [
+        "libupower-glib-dev"
+      ]
+    },
+    {
+      "source": "x11-apps",
+      "version": "7.7+11",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "x11-session-utils",
+      "version": "7.7+6",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "x11-utils",
+      "version": "7.7+7",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "x11-xserver-utils",
+      "version": "7.7+11",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xdg-user-dirs",
+      "version": "0.18-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-base",
+      "version": "1:1.0.5+nmu1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-encodings",
+      "version": "1:1.0.4-2.2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-utils",
+      "version": "1:7.7+7",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "aalib",
+      "version": "1.4p5-51.1",
+      "dev_binary_candidates": [
+        "libaa1-dev"
+      ]
+    },
+    {
+      "source": "abseil",
+      "version": "20240722.0-4",
+      "dev_binary_candidates": [
+        "libabsl-dev"
+      ]
+    },
+    {
+      "source": "acpi-support",
+      "version": "0.143-5.2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "acpid",
+      "version": "1:2.0.34-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "alsa-topology-conf",
+      "version": "1.2.5.1-3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "alsa-ucm-conf",
+      "version": "1.2.14-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "alsa-utils",
+      "version": "1.2.14-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "appstream",
+      "version": "1.0.5-1",
+      "dev_binary_candidates": [
+        "libappstream-compose-dev",
+        "libappstream-dev",
+        "libappstreamqt-dev",
+        "libappstreamqt5-dev"
+      ]
+    },
+    {
+      "source": "at-spi2-core",
+      "version": "2.56.2-1+deb13u2",
+      "dev_binary_candidates": [
+        "libatk-bridge2.0-dev",
+        "libatk1.0-dev",
+        "libatspi2.0-dev"
+      ]
+    },
+    {
+      "source": "ayatana-ido",
+      "version": "0.10.4-1",
+      "dev_binary_candidates": [
+        "libayatana-ido3-dev"
+      ]
+    },
+    {
+      "source": "bc",
+      "version": "1.07.1-4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "bubblewrap",
+      "version": "0.12.0-1~deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "busybox",
+      "version": "1:1.37.0-6",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "cairo",
+      "version": "1.18.4-1",
+      "dev_binary_candidates": [
+        "libcairo2-dev"
+      ]
+    },
+    {
+      "source": "cdparanoia",
+      "version": "3.10.2+debian-14",
+      "dev_binary_candidates": [
+        "libcdparanoia-dev"
+      ]
+    },
+    {
+      "source": "colord",
+      "version": "1.4.7-3",
+      "dev_binary_candidates": [
+        "libcolord-dev",
+        "libcolorhug-dev"
+      ]
+    },
+    {
+      "source": "cups",
+      "version": "2.4.10-3+deb13u2",
+      "dev_binary_candidates": [
+        "libcups2-dev",
+        "libcupsimage2-dev"
+      ]
+    },
+    {
+      "source": "dconf",
+      "version": "0.40.0-5",
+      "dev_binary_candidates": [
+        "libdconf-dev"
+      ]
+    },
+    {
+      "source": "ddcutil",
+      "version": "2.2.0-2",
+      "dev_binary_candidates": [
+        "libddcutil-dev"
+      ]
+    },
+    {
+      "source": "desktop-base",
+      "version": "13.0.4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "dmidecode",
+      "version": "3.6-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "dosfstools",
+      "version": "4.2-1.2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "exfatprogs",
+      "version": "1.2.9-1+deb13u1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "fftw3",
+      "version": "3.3.10-2",
+      "dev_binary_candidates": [
+        "libfftw3-dev",
+        "libfftw3-mpi-dev"
+      ]
+    },
+    {
+      "source": "flac",
+      "version": "1.5.0+ds-2",
+      "dev_binary_candidates": [
+        "libflac++-dev",
+        "libflac-dev"
+      ]
+    },
+    {
+      "source": "fonts-android",
+      "version": "1:8.1.0r7-1~1.gbp36536b",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "fonts-quicksand",
+      "version": "0.2016-2.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "fonts-urw-base35",
+      "version": "20200910-8",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "fprintd",
+      "version": "1.94.5-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "ghostscript",
+      "version": "10.05.1~dfsg-1+deb13u3",
+      "dev_binary_candidates": [
+        "libgs-dev"
+      ]
+    },
+    {
+      "source": "glib-networking",
+      "version": "2.80.1-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "glibmm2.4",
+      "version": "2.66.8-1",
+      "dev_binary_candidates": [
+        "libglibmm-2.4-dev"
+      ]
+    },
+    {
+      "source": "gnome-themes-extra",
+      "version": "3.28-4",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "gpgme1.0",
+      "version": "1.24.2-3",
+      "dev_binary_candidates": [
+        "libgpgme-dev",
+        "libgpgmepp-dev",
+        "libqgpgme-dev",
+        "libqgpgmeqt6-dev"
+      ]
+    },
+    {
+      "source": "graphite2",
+      "version": "1.3.14-2+deb13u1",
+      "dev_binary_candidates": [
+        "libgraphite2-dev"
+      ]
+    },
+    {
+      "source": "groff",
+      "version": "1.23.0-9",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "gsettings-desktop-schemas",
+      "version": "48.0-1",
+      "dev_binary_candidates": [
+        "gsettings-desktop-schemas-dev"
+      ]
+    },
+    {
+      "source": "gst-plugins-good1.0",
+      "version": "1.26.2-1+deb13u2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "gtk+2.0",
+      "version": "2.24.33-7",
+      "dev_binary_candidates": [
+        "libgail-dev",
+        "libgtk2.0-dev"
+      ]
+    },
+    {
+      "source": "highway",
+      "version": "1.2.0-2",
+      "dev_binary_candidates": [
+        "libhwy-dev"
+      ]
+    },
+    {
+      "source": "ijs",
+      "version": "0.35-15.2",
+      "dev_binary_candidates": [
+        "libijs-dev"
+      ]
+    },
+    {
+      "source": "isl",
+      "version": "0.27-1",
+      "dev_binary_candidates": [
+        "libisl-dev"
+      ]
+    },
+    {
+      "source": "iso-codes",
+      "version": "4.18.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "jbig2dec",
+      "version": "0.20-1+deb13u1",
+      "dev_binary_candidates": [
+        "libjbig2dec0-dev"
+      ]
+    },
+    {
+      "source": "jbigkit",
+      "version": "2.1-6.1",
+      "dev_binary_candidates": [
+        "libjbig-dev"
+      ]
+    },
+    {
+      "source": "jpeg-xl",
+      "version": "0.11.2-0.1~deb13u3",
+      "dev_binary_candidates": [
+        "libjxl-dev"
+      ]
+    },
+    {
+      "source": "json-glib",
+      "version": "1.10.6+ds-2",
+      "dev_binary_candidates": [
+        "libjson-glib-dev"
+      ]
+    },
+    {
+      "source": "lame",
+      "version": "3.100-6",
+      "dev_binary_candidates": [
+        "libmp3lame-dev"
+      ]
+    },
+    {
+      "source": "lcms2",
+      "version": "2.16-2+deb13u2",
+      "dev_binary_candidates": [
+        "liblcms2-dev"
+      ]
+    },
+    {
+      "source": "lerc",
+      "version": "4.0.0+ds-5",
+      "dev_binary_candidates": [
+        "liblerc-dev"
+      ]
+    },
+    {
+      "source": "libasyncns",
+      "version": "0.8-6",
+      "dev_binary_candidates": [
+        "libasyncns-dev"
+      ]
+    },
+    {
+      "source": "libatasmart",
+      "version": "0.19-5",
+      "dev_binary_candidates": [
+        "libatasmart-dev"
+      ]
+    },
+    {
+      "source": "libavc1394",
+      "version": "0.5.4-5",
+      "dev_binary_candidates": [
+        "libavc1394-dev"
+      ]
+    },
+    {
+      "source": "libayatana-indicator",
+      "version": "0.9.4-1",
+      "dev_binary_candidates": [
+        "libayatana-indicator3-dev"
+      ]
+    },
+    {
+      "source": "libblockdev",
+      "version": "3.3.0-2.1",
+      "dev_binary_candidates": [
+        "libblockdev-btrfs-dev",
+        "libblockdev-crypto-dev",
+        "libblockdev-dev",
+        "libblockdev-dm-dev",
+        "libblockdev-fs-dev",
+        "libblockdev-loop-dev",
+        "libblockdev-lvm-dbus-dev",
+        "libblockdev-lvm-dev",
+        "libblockdev-mdraid-dev",
+        "libblockdev-mpath-dev",
+        "libblockdev-nvdimm-dev",
+        "libblockdev-nvme-dev",
+        "libblockdev-part-dev",
+        "libblockdev-smart-dev",
+        "libblockdev-swap-dev",
+        "libblockdev-utils-dev"
+      ]
+    },
+    {
+      "source": "libbytesize",
+      "version": "2.11-2",
+      "dev_binary_candidates": [
+        "libbytesize-dev"
+      ]
+    },
+    {
+      "source": "libcaca",
+      "version": "0.99.beta20-5+deb13u1",
+      "dev_binary_candidates": [
+        "libcaca-dev"
+      ]
+    },
+    {
+      "source": "libcloudproviders",
+      "version": "0.3.6-2",
+      "dev_binary_candidates": [
+        "libcloudproviders-dev"
+      ]
+    },
+    {
+      "source": "libconfig",
+      "version": "1.7.3-2",
+      "dev_binary_candidates": [
+        "libconfig++-dev",
+        "libconfig-dev"
+      ]
+    },
+    {
+      "source": "libdatrie",
+      "version": "0.2.13-3",
+      "dev_binary_candidates": [
+        "libdatrie-dev"
+      ]
+    },
+    {
+      "source": "libdeflate",
+      "version": "1.23-2",
+      "dev_binary_candidates": [
+        "libdeflate-dev"
+      ]
+    },
+    {
+      "source": "libdv",
+      "version": "1.0.0-17.1",
+      "dev_binary_candidates": [
+        "libdv4-dev"
+      ]
+    },
+    {
+      "source": "libebur128",
+      "version": "1.2.6-1",
+      "dev_binary_candidates": [
+        "libebur128-dev"
+      ]
+    },
+    {
+      "source": "libffado",
+      "version": "2.4.9-2",
+      "dev_binary_candidates": [
+        "libffado-dev"
+      ]
+    },
+    {
+      "source": "libfprint",
+      "version": "1:1.94.9-1",
+      "dev_binary_candidates": [
+        "libfprint-2-dev"
+      ]
+    },
+    {
+      "source": "libglu",
+      "version": "9.0.2-1.1",
+      "dev_binary_candidates": [
+        "libglu1-mesa-dev"
+      ]
+    },
+    {
+      "source": "libgudev",
+      "version": "238-6",
+      "dev_binary_candidates": [
+        "libgudev-1.0-dev"
+      ]
+    },
+    {
+      "source": "libgusb",
+      "version": "0.4.9-1",
+      "dev_binary_candidates": [
+        "libgusb-dev"
+      ]
+    },
+    {
+      "source": "libidn",
+      "version": "1.43-1",
+      "dev_binary_candidates": [
+        "libidn-dev"
+      ]
+    },
+    {
+      "source": "libiec61883",
+      "version": "1.2.0-7",
+      "dev_binary_candidates": [
+        "libiec61883-dev"
+      ]
+    },
+    {
+      "source": "libinput",
+      "version": "1.28.1-1+deb13u1",
+      "dev_binary_candidates": [
+        "libinput-dev"
+      ]
+    },
+    {
+      "source": "libmysofa",
+      "version": "1.3.3+dfsg-1",
+      "dev_binary_candidates": [
+        "libmysofa-dev"
+      ]
+    },
+    {
+      "source": "libnvme",
+      "version": "1.13-2",
+      "dev_binary_candidates": [
+        "libnvme-dev"
+      ]
+    },
+    {
+      "source": "libogg",
+      "version": "1.3.5-3",
+      "dev_binary_candidates": [
+        "libogg-dev"
+      ]
+    },
+    {
+      "source": "libpaper",
+      "version": "2.2.5-0.3",
+      "dev_binary_candidates": [
+        "libpaper-dev"
+      ]
+    },
+    {
+      "source": "libpipeline",
+      "version": "1.5.8-1",
+      "dev_binary_candidates": [
+        "libpipeline-dev"
+      ]
+    },
+    {
+      "source": "libproxy",
+      "version": "0.5.9-1",
+      "dev_binary_candidates": [
+        "libproxy-dev"
+      ]
+    },
+    {
+      "source": "libraw",
+      "version": "0.21.4-2+deb13u1",
+      "dev_binary_candidates": [
+        "libraw-dev"
+      ]
+    },
+    {
+      "source": "libraw1394",
+      "version": "2.1.2-2",
+      "dev_binary_candidates": [
+        "libraw1394-dev"
+      ]
+    },
+    {
+      "source": "librsvg",
+      "version": "2.60.0+dfsg-1+deb13u1",
+      "dev_binary_candidates": [
+        "librsvg2-dev"
+      ]
+    },
+    {
+      "source": "libsamplerate",
+      "version": "0.2.2-4",
+      "dev_binary_candidates": [
+        "libsamplerate0-dev"
+      ]
+    },
+    {
+      "source": "libshout",
+      "version": "2.4.6-1",
+      "dev_binary_candidates": [
+        "libshout-dev",
+        "libshout3-dev"
+      ]
+    },
+    {
+      "source": "libsigc++-2.0",
+      "version": "2.12.1-3",
+      "dev_binary_candidates": [
+        "libsigc++-2.0-dev"
+      ]
+    },
+    {
+      "source": "libsoup3",
+      "version": "3.6.5-3",
+      "dev_binary_candidates": [
+        "libsoup-3.0-dev"
+      ]
+    },
+    {
+      "source": "libspectre",
+      "version": "0.2.12-1",
+      "dev_binary_candidates": [
+        "libspectre-dev"
+      ]
+    },
+    {
+      "source": "libtext-iconv-perl",
+      "version": "1.7-8",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "libthai",
+      "version": "0.1.29-2",
+      "dev_binary_candidates": [
+        "libthai-dev"
+      ]
+    },
+    {
+      "source": "libtheora",
+      "version": "1.2.0~alpha1+dfsg-6",
+      "dev_binary_candidates": [
+        "libtheora-dev"
+      ]
+    },
+    {
+      "source": "libunwind",
+      "version": "1.8.1-0.1",
+      "dev_binary_candidates": [
+        "libunwind-dev",
+        "libunwind-setjmp0-dev"
+      ]
+    },
+    {
+      "source": "libuv1",
+      "version": "1.50.0-2",
+      "dev_binary_candidates": [
+        "libuv1-dev"
+      ]
+    },
+    {
+      "source": "libvisual",
+      "version": "0.4.2-2",
+      "dev_binary_candidates": [
+        "libvisual-0.4-dev"
+      ]
+    },
+    {
+      "source": "libvorbis",
+      "version": "1.3.7-3",
+      "dev_binary_candidates": [
+        "libvorbis-dev"
+      ]
+    },
+    {
+      "source": "libvpx",
+      "version": "1.15.0-2.1+deb13u1",
+      "dev_binary_candidates": [
+        "libvpx-dev"
+      ]
+    },
+    {
+      "source": "libwacom",
+      "version": "2.14.0-1",
+      "dev_binary_candidates": [
+        "libwacom-dev"
+      ]
+    },
+    {
+      "source": "libxklavier",
+      "version": "5.4-5",
+      "dev_binary_candidates": [
+        "libxklavier-dev"
+      ]
+    },
+    {
+      "source": "libxml++2.6",
+      "version": "2.42.3-2",
+      "dev_binary_candidates": [
+        "libxml++2.6-dev"
+      ]
+    },
+    {
+      "source": "libxmlb",
+      "version": "0.3.22-1",
+      "dev_binary_candidates": [
+        "libxmlb-dev"
+      ]
+    },
+    {
+      "source": "libxvmc",
+      "version": "2:1.0.12-2",
+      "dev_binary_candidates": [
+        "libxvmc-dev"
+      ]
+    },
+    {
+      "source": "libxxf86dga",
+      "version": "2:1.1.5-1",
+      "dev_binary_candidates": [
+        "libxxf86dga-dev"
+      ]
+    },
+    {
+      "source": "libyaml",
+      "version": "0.2.5-2",
+      "dev_binary_candidates": [
+        "libyaml-dev"
+      ]
+    },
+    {
+      "source": "lilv",
+      "version": "0.24.26-1",
+      "dev_binary_candidates": [
+        "liblilv-dev"
+      ]
+    },
+    {
+      "source": "linux-base",
+      "version": "4.12.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "llvm-toolchain-19",
+      "version": "1:19.1.7-3",
+      "dev_binary_candidates": [
+        "libbolt-19-dev",
+        "libc++-19-dev",
+        "libc++abi-19-dev",
+        "libclang-19-dev",
+        "libclang-common-19-dev",
+        "libclang-cpp19-dev",
+        "libclang-rt-19-dev",
+        "libclc-19-dev",
+        "libflang-19-dev",
+        "libfuzzer-19-dev",
+        "liblld-19-dev",
+        "liblldb-19-dev",
+        "libllvm-19-ocaml-dev",
+        "libllvmlibc-19-dev",
+        "libmlir-19-dev",
+        "libomp-19-dev",
+        "libpolly-19-dev",
+        "libunwind-19-dev",
+        "llvm-19-dev"
+      ]
+    },
+    {
+      "source": "lsb",
+      "version": "11.6",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "lua5.4",
+      "version": "5.4.7-1",
+      "dev_binary_candidates": [
+        "liblua5.4-dev"
+      ]
+    },
+    {
+      "source": "luit",
+      "version": "2.0.20240910-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "man-db",
+      "version": "2.13.1-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "mpclib3",
+      "version": "1.3.1-1",
+      "dev_binary_candidates": [
+        "libmpc-dev"
+      ]
+    },
+    {
+      "source": "mpfr4",
+      "version": "4.2.2-1",
+      "dev_binary_candidates": [
+        "libmpfr-dev"
+      ]
+    },
+    {
+      "source": "mpg123",
+      "version": "1.32.10-1+deb13u1",
+      "dev_binary_candidates": [
+        "libmpg123-dev"
+      ]
+    },
+    {
+      "source": "ntfs-3g",
+      "version": "1:2022.10.3-5+deb13u3",
+      "dev_binary_candidates": [
+        "ntfs-3g-dev"
+      ]
+    },
+    {
+      "source": "opencore-amr",
+      "version": "0.1.6-1",
+      "dev_binary_candidates": [
+        "libopencore-amrnb-dev",
+        "libopencore-amrwb-dev"
+      ]
+    },
+    {
+      "source": "openfec",
+      "version": "1.4.2.11+dfsg-1",
+      "dev_binary_candidates": [
+        "libopenfec-dev"
+      ]
+    },
+    {
+      "source": "openjpeg2",
+      "version": "2.5.3-2.1~deb13u2",
+      "dev_binary_candidates": [
+        "libopenjp2-7-dev"
+      ]
+    },
+    {
+      "source": "opus",
+      "version": "1.5.2-2",
+      "dev_binary_candidates": [
+        "libopus-dev"
+      ]
+    },
+    {
+      "source": "orc",
+      "version": "1:0.4.41-1",
+      "dev_binary_candidates": [
+        "liborc-0.4-dev"
+      ]
+    },
+    {
+      "source": "packagekit",
+      "version": "1.3.1-1+deb13u1",
+      "dev_binary_candidates": [
+        "libpackagekit-glib2-dev"
+      ]
+    },
+    {
+      "source": "pango1.0",
+      "version": "1.56.3-1",
+      "dev_binary_candidates": [
+        "libpango1.0-dev"
+      ]
+    },
+    {
+      "source": "parted",
+      "version": "3.6-5",
+      "dev_binary_candidates": [
+        "libparted-dev"
+      ]
+    },
+    {
+      "source": "pci.ids",
+      "version": "0.0~2025.06.09-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "pinentry",
+      "version": "1.3.1-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "pipewire",
+      "version": "1.4.2-1",
+      "dev_binary_candidates": [
+        "libpipewire-0.3-dev",
+        "libspa-0.2-dev"
+      ]
+    },
+    {
+      "source": "plymouth",
+      "version": "24.004.60-5",
+      "dev_binary_candidates": [
+        "libplymouth-dev"
+      ]
+    },
+    {
+      "source": "poppler",
+      "version": "25.03.0-5+deb13u4",
+      "dev_binary_candidates": [
+        "libpoppler-cpp-dev",
+        "libpoppler-dev",
+        "libpoppler-glib-dev",
+        "libpoppler-private-dev",
+        "libpoppler-qt5-dev",
+        "libpoppler-qt6-dev"
+      ]
+    },
+    {
+      "source": "poppler-data",
+      "version": "0.4.12-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "pulseaudio",
+      "version": "17.0+dfsg1-2",
+      "dev_binary_candidates": [
+        "libpulse-dev"
+      ]
+    },
+    {
+      "source": "roc-toolkit",
+      "version": "0.4.0+dfsg-5",
+      "dev_binary_candidates": [
+        "libroc-dev"
+      ]
+    },
+    {
+      "source": "rtkit",
+      "version": "0.13-5.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "rust-sequoia-sqv",
+      "version": "1.3.0-3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "scim",
+      "version": "1.4.18+git20211204-0.2",
+      "dev_binary_candidates": [
+        "libscim-dev",
+        "scim-dev"
+      ]
+    },
+    {
+      "source": "serd",
+      "version": "0.32.4-1",
+      "dev_binary_candidates": [
+        "libserd-dev"
+      ]
+    },
+    {
+      "source": "sgml-base",
+      "version": "1.31+nmu1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "snowball",
+      "version": "2.2.0-4",
+      "dev_binary_candidates": [
+        "libstemmer-dev"
+      ]
+    },
+    {
+      "source": "sord",
+      "version": "0.16.18-1",
+      "dev_binary_candidates": [
+        "libsord-dev"
+      ]
+    },
+    {
+      "source": "speex",
+      "version": "1.2.1-3",
+      "dev_binary_candidates": [
+        "libspeex-dev"
+      ]
+    },
+    {
+      "source": "speexdsp",
+      "version": "1.2.1-3",
+      "dev_binary_candidates": [
+        "libspeexdsp-dev"
+      ]
+    },
+    {
+      "source": "sratom",
+      "version": "0.6.18-1",
+      "dev_binary_candidates": [
+        "libsratom-dev"
+      ]
+    },
+    {
+      "source": "taglib",
+      "version": "2.0.2-2",
+      "dev_binary_candidates": [
+        "libtag-c-dev",
+        "libtag-dev",
+        "libtag1-dev",
+        "libtagc0-dev"
+      ]
+    },
+    {
+      "source": "tiff",
+      "version": "4.7.0-3+deb13u3",
+      "dev_binary_candidates": [
+        "libtiff-dev",
+        "libtiff5-dev"
+      ]
+    },
+    {
+      "source": "twolame",
+      "version": "0.4.0-2",
+      "dev_binary_candidates": [
+        "libtwolame-dev"
+      ]
+    },
+    {
+      "source": "uchardet",
+      "version": "0.0.8-1",
+      "dev_binary_candidates": [
+        "libuchardet-dev"
+      ]
+    },
+    {
+      "source": "usb.ids",
+      "version": "2025.07.26-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "usbutils",
+      "version": "1:018-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "v4l-utils",
+      "version": "1.30.1-1",
+      "dev_binary_candidates": [
+        "libdvbv5-dev",
+        "libv4l-dev"
+      ]
+    },
+    {
+      "source": "volume-key",
+      "version": "0.3.12-9",
+      "dev_binary_candidates": [
+        "libvolume-key-dev"
+      ]
+    },
+    {
+      "source": "vulkan-loader",
+      "version": "1.4.309.0-1",
+      "dev_binary_candidates": [
+        "libvulkan-dev"
+      ]
+    },
+    {
+      "source": "wavpack",
+      "version": "5.8.1-1",
+      "dev_binary_candidates": [
+        "libwavpack-dev"
+      ]
+    },
+    {
+      "source": "webrtc-audio-processing",
+      "version": "1.3-3",
+      "dev_binary_candidates": [
+        "libwebrtc-audio-coding-dev",
+        "libwebrtc-audio-processing-dev"
+      ]
+    },
+    {
+      "source": "wireplumber",
+      "version": "0.5.8-2",
+      "dev_binary_candidates": [
+        "libwireplumber-0.5-dev"
+      ]
+    },
+    {
+      "source": "xdg-desktop-portal",
+      "version": "1.20.3+ds-1",
+      "dev_binary_candidates": [
+        "xdg-desktop-portal-dev"
+      ]
+    },
+    {
+      "source": "xdg-desktop-portal-gtk",
+      "version": "1.15.3-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xf86-input-wacom",
+      "version": "1.2.3-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-100dpi",
+      "version": "1:1.0.5",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-75dpi",
+      "version": "1:1.0.5",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xfonts-scalable",
+      "version": "1:1.0.3-1.3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xml-core",
+      "version": "0.19",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xorg-docs",
+      "version": "1:1.7.3-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-input-libinput",
+      "version": "1.5.0-1",
+      "dev_binary_candidates": [
+        "xserver-xorg-input-libinput-dev"
+      ]
+    },
+    {
+      "source": "xserver-xorg-video-amdgpu",
+      "version": "23.0.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-ati",
+      "version": "1:22.0.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-fbdev",
+      "version": "1:0.5.0-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-intel",
+      "version": "2:2.99.917+git20210115-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-nouveau",
+      "version": "1:1.0.18-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-qxl",
+      "version": "0.1.6-1.1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-vesa",
+      "version": "1:2.6.0-2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "xserver-xorg-video-vmware",
+      "version": "1:13.4.0-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "z3",
+      "version": "4.13.3-1",
+      "dev_binary_candidates": [
+        "libz3-dev"
+      ]
+    },
+    {
+      "source": "zix",
+      "version": "0.6.2-1",
+      "dev_binary_candidates": [
+        "libzix-dev"
+      ]
+    },
+    {
+      "source": "check",
+      "version": "0.15.2-3",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "cppunit",
+      "version": "1.15.1-4",
+      "dev_binary_candidates": [
+        "libcppunit-dev"
+      ]
+    },
+    {
+      "source": "cpputest",
+      "version": "4.0-3",
+      "dev_binary_candidates": [
+        "libcpputest-dev"
+      ]
+    },
+    {
+      "source": "diffstat",
+      "version": "1.67-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "evolution-data-server",
+      "version": "3.56.2-0+deb13u1",
+      "dev_binary_candidates": [
+        "evolution-data-server-dev",
+        "libcamel1.2-dev",
+        "libebackend1.2-dev",
+        "libebook-contacts1.2-dev",
+        "libebook1.2-dev",
+        "libecal2.0-dev",
+        "libedata-book1.2-dev",
+        "libedata-cal2.0-dev",
+        "libedataserver1.2-dev",
+        "libedataserverui1.2-dev",
+        "libedataserverui4-dev"
+      ]
+    },
+    {
+      "source": "fltk1.3",
+      "version": "1.3.11-2",
+      "dev_binary_candidates": [
+        "libfltk1.3-dev"
+      ]
+    },
+    {
+      "source": "freeglut",
+      "version": "3.4.0-4",
+      "dev_binary_candidates": [
+        "freeglut3-dev",
+        "libglut-dev"
+      ]
+    },
+    {
+      "source": "googletest",
+      "version": "1.16.0-1",
+      "dev_binary_candidates": [
+        "libgmock-dev",
+        "libgtest-dev"
+      ]
+    },
+    {
+      "source": "graphviz",
+      "version": "2.42.4-3",
+      "dev_binary_candidates": [
+        "libgraphviz-dev"
+      ]
+    },
+    {
+      "source": "heimdal",
+      "version": "7.8.git20221117.28daf24+dfsg-9+deb13u1",
+      "dev_binary_candidates": [
+        "heimdal-dev"
+      ]
+    },
+    {
+      "source": "i2c-tools",
+      "version": "4.4-2",
+      "dev_binary_candidates": [
+        "libi2c-dev"
+      ]
+    },
+    {
+      "source": "javatools",
+      "version": "0.80",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "lib2geom",
+      "version": "1.4-4",
+      "dev_binary_candidates": [
+        "lib2geom-dev"
+      ]
+    },
+    {
+      "source": "libiberty",
+      "version": "20250315-1",
+      "dev_binary_candidates": [
+        "libiberty-dev"
+      ]
+    },
+    {
+      "source": "libwebm",
+      "version": "1.0.0.31-1",
+      "dev_binary_candidates": [
+        "libwebm-dev"
+      ]
+    },
+    {
+      "source": "llvm-toolchain-22",
+      "version": "1:22.1.8-1~deb13u4",
+      "dev_binary_candidates": [
+        "libbolt-22-dev",
+        "libc++-22-dev",
+        "libc++abi-22-dev",
+        "libclang-22-dev",
+        "libclang-common-22-dev",
+        "libclang-cpp22-dev",
+        "libclang-rt-22-dev",
+        "libclc-22-dev",
+        "libflang-22-dev",
+        "libfuzzer-22-dev",
+        "liblld-22-dev",
+        "liblldb-22-dev",
+        "libllvm-22-ocaml-dev",
+        "libllvmlibc-22-dev",
+        "libmlir-22-dev",
+        "liboffload-22-dev",
+        "libomp-22-dev",
+        "libpolly-22-dev",
+        "libunwind-22-dev",
+        "llvm-22-dev"
+      ]
+    },
+    {
+      "source": "mako",
+      "version": "1.3.9-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "mpi-defaults",
+      "version": "1.18",
+      "dev_binary_candidates": [
+        "mpi-default-dev"
+      ]
+    },
+    {
+      "source": "mpich",
+      "version": "4.3.0+really4.2.1-1",
+      "dev_binary_candidates": [
+        "libmpich-dev"
+      ]
+    },
+    {
+      "source": "mysql-defaults",
+      "version": "1.1.1",
+      "dev_binary_candidates": [
+        "default-libmysqlclient-dev"
+      ]
+    },
+    {
+      "source": "nas",
+      "version": "1.9.4-9",
+      "dev_binary_candidates": [
+        "libaudio-dev"
+      ]
+    },
+    {
+      "source": "python3-stdlib-extensions",
+      "version": "3.13.5-1",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "qt6-base",
+      "version": "6.8.2+dfsg-9+deb13u2",
+      "dev_binary_candidates": [
+        "qt6-base-dev",
+        "qt6-base-doc-dev",
+        "qt6-base-private-dev"
+      ]
+    },
+    {
+      "source": "qtbase-opensource-src",
+      "version": "5.15.15+dfsg-6+deb13u1",
+      "dev_binary_candidates": [
+        "libqt5opengl5-dev",
+        "qtbase5-dev",
+        "qtbase5-doc-dev",
+        "qtbase5-private-dev"
+      ]
+    },
+    {
+      "source": "rustc",
+      "version": "1.85.1+dfsg1-1+deb13u1",
+      "dev_binary_candidates": [
+        "libstd-rust-dev"
+      ]
+    },
+    {
+      "source": "rustc-web",
+      "version": "1.96.0+dfsg1-1~deb13u1",
+      "dev_binary_candidates": [
+        "libstd-rust-web-dev"
+      ]
+    },
+    {
+      "source": "sdl12-compat",
+      "version": "1.2.68-3",
+      "dev_binary_candidates": [
+        "libsdl1.2-compat-dev",
+        "libsdl1.2-dev"
+      ]
+    },
+    {
+      "source": "subunit",
+      "version": "1.4.2-3",
+      "dev_binary_candidates": [
+        "libcppunit-subunit-dev",
+        "libsubunit-dev"
+      ]
+    },
+    {
+      "source": "vala",
+      "version": "0.56.18-2",
+      "dev_binary_candidates": [
+        "libvala-0.56-dev",
+        "libvaladoc-0.56-dev"
+      ]
+    },
+    {
+      "source": "sudo",
+      "version": "1.9.16p2-3+deb13u2",
+      "dev_binary_candidates": []
+    },
+    {
+      "source": "pciutils",
+      "version": "1:3.13.0-2",
+      "dev_binary_candidates": [
+        "libpci-dev"
+      ]
+    }
+  ]
+}

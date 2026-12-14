@@ -1,0 +1,10 @@
+{
+  "package": "lilv",
+  "source_patch": {
+    "path": "patches/lilv/0001-native-tools-and-test-profile.patch",
+    "sha256": "28bcf930fee7bbc5267ac0bceef61aa8866abe14306a30c295afc9f48cc990dc",
+    "version": "0.24.26-1",
+    "preserve_debian_version": true,
+    "changelog_entry": "Resolve Sphinx and sphinxygen as build-host documentation generators."
+  }
+}

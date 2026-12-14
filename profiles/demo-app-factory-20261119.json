@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "date": "2026-11-19",
+  "status": "active-mass-pass-with-overnight-follow-on",
+  "factory_run_id": "demo-preflight-complete-20261119-008",
+  "plan": {
+    "path": "exports/demo-app-factory-20261119/demo-preflight-complete-20261119.json",
+    "sha256": "72d3322777167dee4db7080fad9930d221bf5a198845cfb3ca2fc58c324491c8"
+  },
+  "policy": {
+    "max_workers": 8,
+    "jobs_per_source": 4,
+    "dependency_authority": "Debian dose/sbuild/apt",
+    "retry": "retry archive acquisition; hold unchanged source/build failures until inputs change; re-audit after accepted artifacts",
+    "publication": "none"
+  },
+  "slots": [
+    {
+      "request": "E and EFL rendering",
+      "source": "efl",
+      "version": "1.28.1-1+spe7 candidate",
+      "state": "submitted-to-factory"
+    },
+    {
+      "request": "Ephoto photo viewer",
+      "source": "ephoto",
+      "version": "1.6.0",
+      "state": "source-intake",
+      "recipe": "AlpinEifyd c620268cb74937de63631f9d5b42c5ce4670bc42 aports/ephoto/APKBUILD",
+      "recipe_sha256": "317711ab4069688b762267de8c29b81de4334725714d037c5d57d806d04005fb",
+      "source_url": "https://download.enlightenment.org/rel/apps/ephoto/ephoto-1.6.0.tar.xz",
+      "source_sha512": "9e74857edbeb7b6999077a8108c7aa368c0c0bc7411891541f818eb428336f75e79bfeb5f5828b889ab5298542227dcefbf57893eb00a6136a895cc1eee9efe9"
+    },
+    {
+      "request": "E-Jamz MOD/S3M/XM music player",
+      "source": "ejamz",
+      "version": "0.1.1",
+      "state": "debian-source-prepared-queued-dependency-review",
+      "recipe": "AlpinEifyd c620268cb74937de63631f9d5b42c5ce4670bc42 aports/ejamz/APKBUILD",
+      "recipe_sha256": "11708934b280da0cf98d540269cca1fc37a69a130f4f67327324016e60e4ce34",
+      "source_url": "https://codeload.github.com/auzieman/E-Jamz/tar.gz/1acd64a398972f51da3cf4333f6c934615e17988",
+      "source_sha512": "5efec66ee790d1e4a404809bd4d81553d5093700cfc0df668eb489ff2a4b27aafcd8c2d63d95ae5d48c3ef1d8d585c8a6b1c8f4cc147db86781b7bfb29b19537",
+      "source_lock": "profiles/ejamz-source-20261119.lock.json",
+      "debian_packaging": "packages/ejamz/debian",
+      "runtime": "GStreamer with PulseAudio sink and FFmpeg libopenmpt for tracker modules",
+      "alternative_source": "audacious",
+      "alternative_state": "submitted-to-factory"
+    },
+    {
+      "request": "Chromium browser",
+      "source": "chromium",
+      "state": "source-cached-not-queued",
+      "version": "150.0.7871.181-1~deb13u1",
+      "source_lock": "profiles/chromium-trixie-source-20261119.lock.json",
+      "requirements": "JavaScript, browser extensions, HTTPS and suitable performance on powerpcspe",
+      "previous_alternatives": "NetSurf and Luakit are not the requested browser"
+    },
+    {
+      "request": "Geany",
+      "source": "geany",
+      "version": "2.0-2",
+      "state": "submitted-to-factory"
+    },
+    {
+      "request": "Pluma or simple editor",
+      "source": "mousepad",
+      "version": "0.6.3-1",
+      "state": "submitted-to-factory",
+      "pluma_state": "no pinned source"
+    },
+    {
+      "request": "image editor",
+      "source": "gimp",
+      "version": "3.0.4-3+deb13u11",
+      "state": "submitted-to-factory"
+    },
+    {
+      "request": "office apps",
+      "source": "libreoffice",
+      "version": "4:25.2.3-2+deb13u8",
+      "state": "submitted-to-factory"
+    },
+    {
+      "request": "Ecrire text editor",
+      "source": "ecrire",
+      "version": "0.2.0",
+      "state": "source-intake",
+      "recipe": "AlpinEifyd c620268cb74937de63631f9d5b42c5ce4670bc42 aports/ecrire/APKBUILD",
+      "recipe_sha256": "99523dd6c699218fbae325a235a1899038531b3ad80b26a911a8e5ae438d67b7",
+      "source_url": "https://download.enlightenment.org/rel/apps/ecrire/ecrire-0.2.0.tar.xz",
+      "source_sha512": "6158ac063bdcecf13b2f45448aebcf624d9fe3029d8b2e4bbe40104fbfb5627b02f76112901dfe5617c27dce7ebbf95c277ec6def031efb8a8f1034c092836ef"
+    },
+    {
+      "request": "Evisum monitor",
+      "source": "evisum",
+      "version": "2.0.12",
+      "state": "source-intake",
+      "recipe": "AlpinEifyd c620268cb74937de63631f9d5b42c5ce4670bc42 aports/evisum/APKBUILD",
+      "recipe_sha256": "ae36cc71733b0ac800033c3a9e3b6503aa80d7bbe203c470d3ee5b37a00558da",
+      "source_url": "https://download.enlightenment.org/rel/apps/evisum/evisum-2.0.12.tar.xz",
+      "source_sha512": "48b78439b512c9d08e46cd84c4bee1321aad28c254256ccb86f6ff3c038028a04a75005da860920a52e0345edb3798cb2582fc3fcba1737d4339e03473c09795"
+    },
+    {
+      "request": "more E themes",
+      "source": "AlpinEifyd theme assets",
+      "state": "compatibility-gate",
+      "note": "E27 Edje assets need physical compatibility and license review before packaging"
+    }
+  ],
+  "followups": [
+    {
+      "run_id": "apps-factory-gst-20261119-001",
+      "after": "apps-factory-20261119-001",
+      "source": "gst-plugins-base1.0",
+      "plan_sha256": "9de9808f4e1ca4f374acfe02f8655c5aa1ea0bf82b939d6d74cdf63dd54249e4"
+    },
+    {
+      "run_id": "apps-factory-efl-recheck-20261119-001",
+      "after": "apps-factory-gst-20261119-001",
+      "source": "efl",
+      "plan_sha256": "7230e24daf5f3633339c25ce0cddc98d49e1d0ba3047e5da97ff25c7f8e0b342"
+    },
+    {
+      "run_id": "apps-factory-gstreamer-core-20261119-001",
+      "after": "apps-factory-efl-recheck-20261119-001",
+      "source": "gstreamer1.0",
+      "plan_sha256": "b38705965405420f33ec8fb18a67265937f9585142811f8f09ebe5d408ce1fcd"
+    },
+    {
+      "run_id": "apps-factory-mesa-demos-20261119-001",
+      "after": "apps-factory-gstreamer-core-20261119-001",
+      "source": "mesa-demos",
+      "plan_sha256": "d88c7c15abc55d472967156020e056e75c370e93d57934b9e3a703a358518600"
+    },
+    {
+      "run_id": "apps-factory-sudo-20261119-001",
+      "after": "apps-factory-mesa-demos-20261119-001",
+      "source": "sudo",
+      "plan_sha256": "27f3a9efd255fc77ffa27e710551a52e49e6170dc1445d2943076636c4742989",
+      "source_lock_sha256": "447eb78639a8cb40d7d1b59aaed4df48dc602b60da94fc3666cd6d0c244d5a62"
+    },
+    {
+      "run_id": "apps-factory-utilities-audio-20261119-001",
+      "after": "apps-factory-sudo-20261119-001",
+      "sources": [
+        "alsa-utils",
+        "usbutils",
+        "pulseaudio",
+        "pipewire",
+        "gdk-pixbuf",
+        "cairo",
+        "gtk+3.0",
+        "geany",
+        "netsurf",
+        "audacious",
+        "mousepad",
+        "gimp"
+      ],
+      "plan_sha256": "6b222a737831f4f42270180206d1d08f09725d2b7a329e7034bbfa2044d176a7"
+    },
+    {
+      "run_id": "apps-factory-pciutils-20261119-001",
+      "after": "apps-factory-utilities-audio-20261119-001",
+      "source": "pciutils",
+      "plan_sha256": "aa3835402818df442b438322a5f642f618511cf1608f16c2224f4bf457cc28dc",
+      "source_lock_sha256": "2e00124a8912d7bd3c756ddfc0f4f78235e96cb0260a01dff638445ff0aaebd5"
+    }
+  ],
+  "system_gaps": [
+    {
+      "request": "sudo for tabor",
+      "state": "installed-policy-verified",
+      "evidence": "sudo 1.9.16p2-3+deb13u2 APT installed; dpkg -C clean; sudo -l -U tabor permits (ALL : ALL) ALL",
+      "binary_sha256": "c0a7b9296cb224d08644b913ac04fcd16c68eff47923339d13369e56da188403"
+    },
+    {
+      "request": "accelerated E compositor",
+      "state": "diagnostic-only",
+      "evidence": "current Xorg disables glamor; Polaris cube requires AMD_DEBUG=vs,ps in separate staged stack; normal mode was grey"
+    },
+    {
+      "request": "lsusb and lspci",
+      "state": "lsusb-source-queued-pciutils-source-pinned",
+      "evidence": "usbutils in bounded utility batch; pciutils 1:3.13.0-2 cached through signed Debian metadata",
+      "pciutils_source_lock_sha256": "2e00124a8912d7bd3c756ddfc0f4f78235e96cb0260a01dff638445ff0aaebd5"
+    },
+    {
+      "request": "E mixer audio devices",
+      "state": "kernel-card-present-user-space-pending",
+      "evidence": "snd-soc-tabor with one playback and one capture PCM; alsa-utils, PulseAudio and PipeWire absent on installed board and selected in batch"
+    }
+  ],
+  "slot_note": "Per-app notes below are historical; consult latest retained server receipts for current build state",
+  "queued_run_id": "overnight-mass-20261119-004",
+  "queued_plan": {
+    "path": "exports/demo-app-factory-20261119/demo-preflight-complete-20261119.json",
+    "sha256": "72d3322777167dee4db7080fad9930d221bf5a198845cfb3ca2fc58c324491c8"
+  },
+  "plan_role": "Maintained overnight follow-on; active pass inputs remain in its immutable server submission"
+}

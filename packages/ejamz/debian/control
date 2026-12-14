@@ -1,0 +1,30 @@
+Source: ejamz
+Section: sound
+Priority: optional
+Maintainer: Tabor Linux Forge maintainers
+Build-Depends: debhelper-compat (= 13),
+               libefl-all-dev,
+               libgstreamer1.0-dev,
+               libedje-bin,
+               pkgconf,
+               python3:native,
+               python3-fonttools:native
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/auzieman/E-Jamz
+
+Package: ejamz
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends},
+         ffmpeg,
+         gstreamer1.0-plugins-base,
+         gstreamer1.0-plugins-good,
+         gstreamer1.0-plugins-bad,
+         gstreamer1.0-plugins-ugly,
+         gstreamer1.0-libav,
+         gstreamer1.0-pulseaudio
+Recommends: pulseaudio | pipewire-pulse
+Description: Enlightenment music player and equalizer
+ E-Jamz is an EFL music player with playlists and a ten-band equalizer.
+ It uses GStreamer for audio playback and FFmpeg's OpenMPT demuxer for
+ tracker modules.

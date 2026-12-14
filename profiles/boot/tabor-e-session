@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+/usr/bin/enlightenment_start -nopause &
+e_pid=$!
+sleep 6
+/usr/bin/xterm &
+wait "$e_pid"

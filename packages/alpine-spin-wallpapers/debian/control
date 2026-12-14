@@ -1,0 +1,16 @@
+Source: alpine-spin-wallpapers
+Section: x11
+Priority: optional
+Maintainer: Tabor Linux Forge <builds@auzietek.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/auzieman/AlpinEifyd
+
+Package: alpine-spin-wallpapers
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Description: AlpinE Midnight and Violet desktop wallpapers
+ Two CC0 SVG wallpapers from the AlpinEifyd desktop collection. Installing
+ this package adds choices without changing an existing user's background.

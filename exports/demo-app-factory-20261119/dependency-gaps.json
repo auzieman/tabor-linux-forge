@@ -1,0 +1,549 @@
+{
+  "scope": "Declared active full build dependencies including independent outputs and override dependencies for selected source queue; presence is NOT version/coinstallation readiness. Alternatives retained; Debian dose/APT remain authoritative.",
+  "catalog_sha256": "819bd88fc5c5e847ae8c00b6de6ed301519b39ad8c083cf525c0986af333450c",
+  "selected_sources": 63,
+  "audited_sources": 50,
+  "sources_without_current_request": [
+    "mbedtls",
+    "libgit2",
+    "usbutils",
+    "curl",
+    "glib2.0",
+    "gobject-introspection",
+    "libglu",
+    "libglvnd",
+    "libva",
+    "mesa",
+    "nss",
+    "python3-defaults",
+    "python3-stdlib-extensions"
+  ],
+  "declared_groups": 1272,
+  "missing_inventory_groups": 410,
+  "missing_producers_not_queued": {
+    "graphene": [
+      "gst-plugins-base1.0: libgraphene-1.0-dev"
+    ],
+    "libtheora": [
+      "gst-plugins-base1.0: libtheora-dev",
+      "ffmpeg: libtheora-dev"
+    ],
+    "libvisual": [
+      "gst-plugins-base1.0: libvisual-0.4-dev"
+    ],
+    "libcaca": [
+      "gst-plugins-good1.0: libcaca-dev",
+      "ffmpeg: libcaca-dev"
+    ],
+    "libshout": [
+      "gst-plugins-good1.0: libshout-dev"
+    ],
+    "jackd2": [
+      "gst-plugins-good1.0: libjack-jackd2-dev",
+      "ffmpeg: libjack-jackd2-dev",
+      "pipewire: libjack-jackd2-dev"
+    ],
+    "lame": [
+      "gst-plugins-good1.0: libmp3lame-dev",
+      "ffmpeg: libmp3lame-dev"
+    ],
+    "twolame": [
+      "gst-plugins-good1.0: libtwolame-dev",
+      "ffmpeg: libtwolame-dev"
+    ],
+    "v4l-utils": [
+      "gst-plugins-good1.0: libv4l-dev",
+      "pipewire: libv4l-dev",
+      "gegl: libv4l-dev"
+    ],
+    "ladspa-sdk": [
+      "gst-plugins-bad1.0: ladspa-sdk",
+      "ffmpeg: ladspa-sdk"
+    ],
+    "aom": [
+      "gst-plugins-bad1.0: libaom-dev",
+      "ffmpeg: libaom-dev"
+    ],
+    "libass": [
+      "gst-plugins-bad1.0: libass-dev",
+      "ffmpeg: libass-dev"
+    ],
+    "libavtp": [
+      "gst-plugins-bad1.0: libavtp-dev"
+    ],
+    "bluez": [
+      "gst-plugins-bad1.0: libbluetooth-dev",
+      "pulseaudio: libbluetooth-dev",
+      "pipewire: libbluetooth-dev"
+    ],
+    "libbs2b": [
+      "gst-plugins-bad1.0: libbs2b-dev",
+      "ffmpeg: libbs2b-dev"
+    ],
+    "chromaprint": [
+      "gst-plugins-bad1.0: libchromaprint-dev",
+      "ffmpeg: libchromaprint-dev"
+    ],
+    "libdc1394": [
+      "gst-plugins-bad1.0: libdc1394-dev",
+      "ffmpeg: libdc1394-dev"
+    ],
+    "libdca": [
+      "gst-plugins-bad1.0: libdca-dev"
+    ],
+    "libde265": [
+      "gst-plugins-bad1.0: libde265-dev"
+    ],
+    "libdvdnav": [
+      "gst-plugins-bad1.0: libdvdnav-dev",
+      "ffmpeg: libdvdnav-dev"
+    ],
+    "exempi": [
+      "gst-plugins-bad1.0: libexempi-dev"
+    ],
+    "faad2": [
+      "gst-plugins-bad1.0: libfaad-dev"
+    ],
+    "fluidsynth": [
+      "gst-plugins-bad1.0: libfluidsynth-dev"
+    ],
+    "libfreeaptx": [
+      "gst-plugins-bad1.0: libfreeaptx-dev",
+      "pipewire: libfreeaptx-dev"
+    ],
+    "game-music-emu": [
+      "gst-plugins-bad1.0: libgme-dev",
+      "ffmpeg: libgme-dev"
+    ],
+    "libgsm": [
+      "gst-plugins-bad1.0: libgsm1-dev",
+      "ffmpeg: libgsm1-dev"
+    ],
+    "libkate": [
+      "gst-plugins-bad1.0: libkate-dev"
+    ],
+    "liblc3": [
+      "gst-plugins-bad1.0: liblc3-dev",
+      "pipewire: liblc3-dev"
+    ],
+    "libldac": [
+      "gst-plugins-bad1.0: libldacbt-enc-dev",
+      "pipewire: libldacbt-abr-dev",
+      "pipewire: libldacbt-enc-dev"
+    ],
+    "lilv": [
+      "gst-plugins-bad1.0: liblilv-dev",
+      "ffmpeg: liblilv-dev",
+      "pipewire: liblilv-dev"
+    ],
+    "liblrdf": [
+      "gst-plugins-bad1.0: liblrdf0-dev"
+    ],
+    "libltc": [
+      "gst-plugins-bad1.0: libltc-dev"
+    ],
+    "mjpegtools": [
+      "gst-plugins-bad1.0: libmjpegtools-dev"
+    ],
+    "libmodplug": [
+      "gst-plugins-bad1.0: libmodplug-dev"
+    ],
+    "libmpc": [
+      "gst-plugins-bad1.0: libmpcdec-dev"
+    ],
+    "neon27": [
+      "gst-plugins-bad1.0: libneon27-dev"
+    ],
+    "libnice": [
+      "gst-plugins-bad1.0: libnice-dev"
+    ],
+    "openal-soft": [
+      "gst-plugins-bad1.0: libopenal-dev",
+      "ffmpeg: libopenal-dev",
+      "mpg123: libopenal-dev"
+    ],
+    "openexr": [
+      "gst-plugins-bad1.0: libopenexr-dev",
+      "gegl: libopenexr-dev",
+      "gimp: libopenexr-dev"
+    ],
+    "openh264": [
+      "gst-plugins-bad1.0: libopenh264-dev",
+      "chromium: libopenh264-dev"
+    ],
+    "openni2": [
+      "gst-plugins-bad1.0: libopenni2-dev"
+    ],
+    "qrencode": [
+      "gst-plugins-bad1.0: libqrencode-dev"
+    ],
+    "librsvg": [
+      "gst-plugins-bad1.0: librsvg2-dev",
+      "ffmpeg: librsvg2-dev",
+      "efl: librsvg2-dev",
+      "gegl: librsvg2-dev",
+      "gimp: librsvg2-dev"
+    ],
+    "sbc": [
+      "gst-plugins-bad1.0: libsbc-dev",
+      "pulseaudio: libsbc-dev",
+      "pipewire: libsbc-dev"
+    ],
+    "libsndfile": [
+      "gst-plugins-bad1.0: libsndfile1-dev",
+      "libopenmpt: libsndfile1-dev",
+      "pulseaudio: libsndfile1-dev",
+      "pipewire: libsndfile1-dev",
+      "efl: libsndfile-dev",
+      "jack-audio-connection-kit: libsndfile1-dev"
+    ],
+    "soundtouch": [
+      "gst-plugins-bad1.0: libsoundtouch-dev"
+    ],
+    "spandsp": [
+      "gst-plugins-bad1.0: libspandsp-dev"
+    ],
+    "srt": [
+      "gst-plugins-bad1.0: libsrt-gnutls-dev",
+      "ffmpeg: libsrt-gnutls-dev"
+    ],
+    "libsrtp2": [
+      "gst-plugins-bad1.0: libsrtp2-dev"
+    ],
+    "svt-av1": [
+      "gst-plugins-bad1.0: libsvtav1enc-dev",
+      "ffmpeg: libsvtav1enc-dev"
+    ],
+    "vo-aacenc": [
+      "gst-plugins-bad1.0: libvo-aacenc-dev"
+    ],
+    "vo-amrwbenc": [
+      "gst-plugins-bad1.0: libvo-amrwbenc-dev",
+      "ffmpeg: libvo-amrwbenc-dev"
+    ],
+    "libwebp": [
+      "gst-plugins-bad1.0: libwebp-dev",
+      "ffmpeg: libwebp-dev",
+      "efl: libwebp-dev",
+      "gegl: libwebp-dev",
+      "gimp: libwebp-dev"
+    ],
+    "wildmidi": [
+      "gst-plugins-bad1.0: libwildmidi-dev"
+    ],
+    "wpebackend-fdo": [
+      "gst-plugins-bad1.0: libwpebackend-fdo-1.0-dev"
+    ],
+    "x265": [
+      "gst-plugins-bad1.0: libx265-dev",
+      "ffmpeg: libx265-dev"
+    ],
+    "xvidcore": [
+      "gst-plugins-bad1.0: libxvidcore-dev",
+      "ffmpeg: libxvidcore-dev"
+    ],
+    "zbar": [
+      "gst-plugins-bad1.0: libzbar-dev"
+    ],
+    "zvbi": [
+      "gst-plugins-bad1.0: libzvbi-dev",
+      "ffmpeg: libzvbi-dev"
+    ],
+    "a52dec": [
+      "gst-plugins-ugly1.0: liba52-0.7.4-dev"
+    ],
+    "libcdio": [
+      "gst-plugins-ugly1.0: libcdio-dev"
+    ],
+    "libdvdread": [
+      "gst-plugins-ugly1.0: libdvdread-dev",
+      "ffmpeg: libdvdread-dev"
+    ],
+    "mpeg2dec": [
+      "gst-plugins-ugly1.0: libmpeg2-4-dev"
+    ],
+    "libsidplay": [
+      "gst-plugins-ugly1.0: libsidplay1-dev"
+    ],
+    "x264": [
+      "gst-plugins-ugly1.0: libx264-dev",
+      "ffmpeg: libx264-dev"
+    ],
+    "aribb24": [
+      "ffmpeg: libaribb24-dev"
+    ],
+    "libbluray": [
+      "ffmpeg: libbluray-dev"
+    ],
+    "libcdio-paranoia": [
+      "ffmpeg: libcdio-paranoia-dev"
+    ],
+    "codec2": [
+      "ffmpeg: libcodec2-dev"
+    ],
+    "jpeg-xl": [
+      "ffmpeg: libjxl-dev",
+      "efl: libjxl-dev",
+      "gimp: libjxl-dev"
+    ],
+    "libplacebo": [
+      "ffmpeg: libplacebo-dev"
+    ],
+    "pocketsphinx": [
+      "ffmpeg: libpocketsphinx-dev"
+    ],
+    "librabbitmq": [
+      "ffmpeg: librabbitmq-dev"
+    ],
+    "rust-rav1e": [
+      "ffmpeg: librav1e-dev"
+    ],
+    "librist": [
+      "ffmpeg: librist-dev"
+    ],
+    "rubberband": [
+      "ffmpeg: librubberband-dev"
+    ],
+    "shine": [
+      "ffmpeg: libshine-dev"
+    ],
+    "samba": [
+      "ffmpeg: libsmbclient-dev",
+      "pulseaudio: libtdb-dev"
+    ],
+    "snappy": [
+      "ffmpeg: libsnappy-dev"
+    ],
+    "libsoxr": [
+      "ffmpeg: libsoxr-dev",
+      "pulseaudio: libsoxr-dev"
+    ],
+    "tesseract": [
+      "ffmpeg: libtesseract-dev"
+    ],
+    "libvidstab": [
+      "ffmpeg: libvidstab-dev"
+    ],
+    "zimg": [
+      "ffmpeg: libzimg-dev"
+    ],
+    "zeromq3": [
+      "ffmpeg: libzmq3-dev"
+    ],
+    "ocl-icd": [
+      "ffmpeg: ocl-icd-opencl-dev | opencl-dev"
+    ],
+    "nasm": [
+      "ffmpeg: nasm"
+    ],
+    "tree": [
+      "ffmpeg: tree"
+    ],
+    "portaudio19": [
+      "libopenmpt: portaudio19-dev",
+      "mpg123: portaudio19-dev"
+    ],
+    "lirc": [
+      "pulseaudio: liblirc-dev"
+    ],
+    "libcamera": [
+      "pipewire: libcamera-dev"
+    ],
+    "libcanberra": [
+      "pipewire: libcanberra-dev"
+    ],
+    "libffado": [
+      "pipewire: libffado-dev",
+      "jack-audio-connection-kit: libffado-dev"
+    ],
+    "roc-toolkit": [
+      "pipewire: libroc-dev"
+    ],
+    "modemmanager": [
+      "pipewire: modemmanager-dev"
+    ],
+    "libheif": [
+      "efl: libheif-dev",
+      "gimp: libheif-dev"
+    ],
+    "libinput": [
+      "efl: libinput-dev"
+    ],
+    "poppler": [
+      "efl: libpoppler-cpp-dev",
+      "gegl: libpoppler-glib-dev",
+      "gimp: libpoppler-glib-dev"
+    ],
+    "libraw": [
+      "efl: libraw-dev",
+      "gegl: libraw-dev"
+    ],
+    "scim": [
+      "efl: libscim-dev"
+    ],
+    "libspectre": [
+      "efl: libspectre-dev"
+    ],
+    "tiff": [
+      "efl: libtiff-dev",
+      "gegl: libtiff-dev",
+      "gimp: libtiff-dev",
+      "gdk-pixbuf: libtiff-dev",
+      "lcms2: libtiff-dev",
+      "openjpeg2: libtiff-dev"
+    ],
+    "vlc": [
+      "efl: libvlc-dev"
+    ],
+    "z3": [
+      "llvm-toolchain-19: libz3-dev"
+    ],
+    "pthreadpool": [
+      "chromium: libpthreadpool-dev"
+    ],
+    "double-conversion": [
+      "chromium: libdouble-conversion-dev"
+    ],
+    "libxnvctrl": [
+      "chromium: libxnvctrl-dev"
+    ],
+    "libsecret": [
+      "chromium: libsecret-1-dev"
+    ],
+    "speech-dispatcher": [
+      "chromium: libspeechd-dev"
+    ],
+    "hunspell": [
+      "chromium: libhunspell-dev",
+      "enchant-2: libhunspell-dev"
+    ],
+    "vala": [
+      "gspell: valac",
+      "gegl: valac",
+      "gimp: valac",
+      "babl: valac",
+      "gtksourceview4: valac"
+    ],
+    "lapack": [
+      "gegl: libblas-dev"
+    ],
+    "gexiv2": [
+      "gegl: libgexiv2-dev",
+      "gimp: libgexiv2-dev"
+    ],
+    "lensfun": [
+      "gegl: liblensfun-dev"
+    ],
+    "maxflow": [
+      "gegl: libmaxflow-dev"
+    ],
+    "libspiro": [
+      "gegl: libspiro-dev"
+    ],
+    "suitesparse": [
+      "gegl: libsuitesparse-dev"
+    ],
+    "libcloudproviders": [
+      "gtk+3.0: libcloudproviders-dev"
+    ],
+    "colord": [
+      "gtk+3.0: libcolord-dev"
+    ],
+    "qt6-base": [
+      "audacious: qt6-base-dev"
+    ],
+    "qt6-svg": [
+      "audacious: qt6-svg-dev"
+    ],
+    "libxfce4ui": [
+      "mousepad: libxfce4ui-2-dev"
+    ],
+    "xfconf": [
+      "mousepad: libxfconf-0-dev"
+    ],
+    "xfce4-dev-tools": [
+      "mousepad: xfce4-dev-tools"
+    ],
+    "glib-networking": [
+      "gimp: glib-networking"
+    ],
+    "appstream-glib": [
+      "gimp: libappstream-glib-dev"
+    ],
+    "cfitsio": [
+      "gimp: libcfitsio-dev"
+    ],
+    "exiv2": [
+      "gimp: libexiv2-dev"
+    ],
+    "ghostscript": [
+      "gimp: libgs-dev"
+    ],
+    "libmypaint": [
+      "gimp: libmypaint-dev"
+    ],
+    "libwmf": [
+      "gimp: libwmf-dev"
+    ],
+    "libsamplerate": [
+      "alsa-utils: libsamplerate-dev",
+      "jack-audio-connection-kit: libsamplerate-dev"
+    ],
+    "gcc-defaults": [
+      "fftw3: gfortran"
+    ],
+    "mpi-defaults": [
+      "fftw3: mpi-default-dev"
+    ],
+    "chafa": [
+      "harfbuzz: libchafa-dev"
+    ],
+    "apache2": [
+      "openjpeg2: dh-apache2"
+    ],
+    "java-common": [
+      "openjpeg2: default-jdk"
+    ],
+    "libthai": [
+      "pango1.0: libthai-dev"
+    ],
+    "hspell": [
+      "enchant-2: hspell"
+    ],
+    "aspell": [
+      "enchant-2: libpspell-dev"
+    ],
+    "libvoikko": [
+      "enchant-2: libvoikko-dev"
+    ],
+    "spirv-tools": [
+      "glslang: spirv-tools"
+    ],
+    "glade": [
+      "gtksourceview4: libgladeui-dev",
+      "libpeas: libgladeui-dev"
+    ],
+    "zita-alsa-pcmi": [
+      "jack-audio-connection-kit: libzita-alsa-pcmi-dev"
+    ],
+    "zita-resampler": [
+      "jack-audio-connection-kit: libzita-resampler-dev"
+    ],
+    "libxslt": [
+      "lxml: libxslt1-dev"
+    ],
+    "cython": [
+      "lxml: cython3"
+    ]
+  },
+  "alternative_or_unmapped_groups": 58,
+  "input_sha256": {
+    "Sources": "025f572bfcae342917683a1a854dea9da0cdb8448c6cd3b041e37c2ed873319e",
+    "NativePackages": "88bb21aab3eb8656c2255bdcbe9bd767c1fe939015760969f0d0610cb2edc597",
+    "SpePackages": "7aa9b94ef4c0656568f7d8a41c72609f810697cf67e671593f1d6cc9ee9d25fc",
+    "demo-preflight-complete-20261119.json": "6e4ee56316f668f3e56127530d03867ff24fa8e363f04d1736a9bad08eecd5f2",
+    "port-package-overrides-demo-native-tools-20261119.json": "943d87160bad559cc94b8adaa5395c6335fa0a6c3d128bc8941aea1c7eff0a98",
+    "build-requests.json": "4fc14ba89af0cbe2ca9db9f8e4bcc0b9c66b5637ac9832056221b553b6ba7de5"
+  },
+  "status": "inventory-gaps-require-artifact-version-role-and-source-intake-reconciliation-not-build-order"
+}

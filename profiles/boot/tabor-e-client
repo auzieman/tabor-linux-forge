@@ -1,0 +1,11 @@
+#!/bin/sh
+# xinit client: keep the X server under systemd and run the desktop as tabor.
+set -eu
+install -d -m 0700 -o tabor -g tabor /run/user/1000
+exec runuser -u tabor -- env \
+    HOME=/home/tabor USER=tabor LOGNAME=tabor DISPLAY=:0 \
+    XDG_RUNTIME_DIR=/run/user/1000 \
+    ECORE_EVAS_ENGINE=software_x11 ELM_ENGINE=software_x11 \
+    E_CONF_PROFILE=standard \
+    LD_PRELOAD=/opt/tabor-e-derf-validation-20261119/ecore-x-format32-override.so \
+    /usr/bin/dbus-run-session -- /usr/local/libexec/tabor-e-session

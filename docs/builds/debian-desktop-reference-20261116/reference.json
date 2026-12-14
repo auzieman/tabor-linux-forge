@@ -1,0 +1,6114 @@
+{
+  "reference": "Debian Trixie builder APT metadata",
+  "seeds": [
+    "enlightenment",
+    "xorg",
+    "lightdm",
+    "lightdm-gtk-greeter",
+    "dbus-user-session",
+    "libpam-systemd",
+    "pipewire",
+    "pipewire-pulse",
+    "pipewire-alsa",
+    "wireplumber",
+    "alsa-utils",
+    "alsa-ucm-conf",
+    "alsa-topology-conf"
+  ],
+  "install_recommends": true,
+  "runs": {
+    "server-enlightenment": {
+      "command": [
+        "apt-get",
+        "-s",
+        "--install-recommends",
+        "install",
+        "enlightenment"
+      ],
+      "packages": [
+        {
+          "package": "acpid",
+          "version": "1:2.0.34-1+b1",
+          "architecture": "amd64",
+          "source": "acpid",
+          "source_version": "1:2.0.34-1"
+        },
+        {
+          "package": "poppler-data",
+          "version": "0.4.12-1",
+          "architecture": "all",
+          "source": "poppler-data",
+          "source_version": "0.4.12-1"
+        },
+        {
+          "package": "acpi-support-base",
+          "version": "0.143-5.2",
+          "architecture": "all",
+          "source": "acpi-support",
+          "source_version": "0.143-5.2"
+        },
+        {
+          "package": "libgdk-pixbuf2.0-common",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "all",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "shared-mime-info",
+          "version": "2.4-5+b2",
+          "architecture": "amd64",
+          "source": "shared-mime-info",
+          "source_version": "2.4-5"
+        },
+        {
+          "package": "libdeflate0",
+          "version": "1.23-2",
+          "architecture": "amd64",
+          "source": "libdeflate",
+          "source_version": "1.23-2"
+        },
+        {
+          "package": "libjbig0",
+          "version": "2.1-6.1+b2",
+          "architecture": "amd64",
+          "source": "jbigkit",
+          "source_version": "2.1-6.1"
+        },
+        {
+          "package": "liblerc4",
+          "version": "4.0.0+ds-5",
+          "architecture": "amd64",
+          "source": "lerc",
+          "source_version": "4.0.0+ds-5"
+        },
+        {
+          "package": "libsharpyuv0",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libwebp7",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libtiff6",
+          "version": "4.7.0-3+deb13u3",
+          "architecture": "amd64",
+          "source": "tiff",
+          "source_version": "4.7.0-3+deb13u3"
+        },
+        {
+          "package": "libgdk-pixbuf-2.0-0",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "amd64",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "gtk-update-icon-cache",
+          "version": "4.18.6+ds-2",
+          "architecture": "amd64",
+          "source": "gtk4",
+          "source_version": "4.18.6+ds-2"
+        },
+        {
+          "package": "hicolor-icon-theme",
+          "version": "0.18-2",
+          "architecture": "all",
+          "source": "hicolor-icon-theme",
+          "source_version": "0.18-2"
+        },
+        {
+          "package": "adwaita-icon-theme",
+          "version": "48.1-1",
+          "architecture": "all",
+          "source": "adwaita-icon-theme",
+          "source_version": "48.1-1"
+        },
+        {
+          "package": "libstemmer0d",
+          "version": "2.2.0-4+b2",
+          "architecture": "amd64",
+          "source": "snowball",
+          "source_version": "2.2.0-4"
+        },
+        {
+          "package": "libxmlb2",
+          "version": "0.3.22-1",
+          "architecture": "amd64",
+          "source": "libxmlb",
+          "source_version": "0.3.22-1"
+        },
+        {
+          "package": "libappstream5",
+          "version": "1.0.5-1",
+          "architecture": "amd64",
+          "source": "appstream",
+          "source_version": "1.0.5-1"
+        },
+        {
+          "package": "appstream",
+          "version": "1.0.5-1",
+          "architecture": "amd64",
+          "source": "appstream",
+          "source_version": "1.0.5-1"
+        },
+        {
+          "package": "at-spi2-common",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "all",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libxi6",
+          "version": "2:1.8.2-1",
+          "architecture": "amd64",
+          "source": "libxi",
+          "source_version": "2:1.8.2-1"
+        },
+        {
+          "package": "libatspi2.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "x11-common",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "all",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "libxtst6",
+          "version": "2:1.2.5-1",
+          "architecture": "amd64",
+          "source": "libxtst",
+          "source_version": "2:1.2.5-1"
+        },
+        {
+          "package": "at-spi2-core",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libdw1t64",
+          "version": "0.192-4",
+          "architecture": "amd64",
+          "source": "elfutils",
+          "source_version": "0.192-4"
+        },
+        {
+          "package": "bluez",
+          "version": "5.82-1.1",
+          "architecture": "amd64",
+          "source": "bluez",
+          "source_version": "5.82-1.1"
+        },
+        {
+          "package": "bubblewrap",
+          "version": "0.12.0-1~deb13u1",
+          "architecture": "amd64",
+          "source": "bubblewrap",
+          "source_version": "0.12.0-1~deb13u1"
+        },
+        {
+          "package": "enlightenment-data",
+          "version": "0.27.1-1",
+          "architecture": "all",
+          "source": "e17",
+          "source_version": "0.27.1-1"
+        },
+        {
+          "package": "libunwind8",
+          "version": "1.8.1-0.1",
+          "architecture": "amd64",
+          "source": "libunwind",
+          "source_version": "1.8.1-0.1"
+        },
+        {
+          "package": "libeina1t64",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libembryo-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libemile1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeet1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-con1t64",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-file1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeeze1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libx11-xcb1",
+          "version": "2:1.8.12-1",
+          "architecture": "amd64",
+          "source": "libx11",
+          "source_version": "2:1.8.12-1"
+        },
+        {
+          "package": "libxcomposite1",
+          "version": "1:0.4.6-1",
+          "architecture": "amd64",
+          "source": "libxcomposite",
+          "source_version": "1:0.4.6-1"
+        },
+        {
+          "package": "libxfixes3",
+          "version": "1:6.0.0-2+b4",
+          "architecture": "amd64",
+          "source": "libxfixes",
+          "source_version": "1:6.0.0-2"
+        },
+        {
+          "package": "libxcursor1",
+          "version": "1:1.2.3-1",
+          "architecture": "amd64",
+          "source": "libxcursor",
+          "source_version": "1:1.2.3-1"
+        },
+        {
+          "package": "libxdamage1",
+          "version": "1:1.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "libxdamage",
+          "source_version": "1:1.1.6-1"
+        },
+        {
+          "package": "libxinerama1",
+          "version": "2:1.1.4-3+b4",
+          "architecture": "amd64",
+          "source": "libxinerama",
+          "source_version": "2:1.1.4-3"
+        },
+        {
+          "package": "libxrandr2",
+          "version": "2:1.5.4-1+b3",
+          "architecture": "amd64",
+          "source": "libxrandr",
+          "source_version": "2:1.5.4-1"
+        },
+        {
+          "package": "libxss1",
+          "version": "1:1.2.3-1+b3",
+          "architecture": "amd64",
+          "source": "libxss",
+          "source_version": "1:1.2.3-1"
+        },
+        {
+          "package": "libecore-x1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libector1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libglvnd0",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libdrm-common",
+          "version": "2.4.124-2",
+          "architecture": "all",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libdrm2",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libwayland-server0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libdrm-amdgpu1",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libdrm-intel1",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libz3-4",
+          "version": "4.13.3-1",
+          "architecture": "amd64",
+          "source": "z3",
+          "source_version": "4.13.3-1"
+        },
+        {
+          "package": "libllvm19",
+          "version": "1:19.1.7-3+b1",
+          "architecture": "amd64",
+          "source": "llvm-toolchain-19",
+          "source_version": "1:19.1.7-3"
+        },
+        {
+          "package": "libsensors-config",
+          "version": "1:3.6.2-2",
+          "architecture": "all",
+          "source": "lm-sensors",
+          "source_version": "1:3.6.2-2"
+        },
+        {
+          "package": "libsensors5",
+          "version": "1:3.6.2-2",
+          "architecture": "amd64",
+          "source": "lm-sensors",
+          "source_version": "1:3.6.2-2"
+        },
+        {
+          "package": "libxcb-dri3-0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-present0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-randr0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-sync1",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-xfixes0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxshmfence1",
+          "version": "1.3.3-1",
+          "architecture": "amd64",
+          "source": "libxshmfence",
+          "source_version": "1.3.3-1"
+        },
+        {
+          "package": "mesa-libgallium",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libgbm1",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libwayland-client0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libegl-mesa0",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libegl1",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libgles2",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libevas1-engines-x",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libxkbcommon0",
+          "version": "1.7.0-2",
+          "architecture": "amd64",
+          "source": "libxkbcommon",
+          "source_version": "1.7.0-2"
+        },
+        {
+          "package": "libecore-wl2-1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libwayland-egl1",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libxcb-xkb1",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxkbcommon-x11-0",
+          "version": "1.7.0-2",
+          "architecture": "amd64",
+          "source": "libxkbcommon",
+          "source_version": "1.7.0-2"
+        },
+        {
+          "package": "libevas1-engines-wayland",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevas1-engines-fb",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevas1-engines-drm",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libfribidi0",
+          "version": "1.0.16-1",
+          "architecture": "amd64",
+          "source": "fribidi",
+          "source_version": "1.0.16-1"
+        },
+        {
+          "package": "libgif7",
+          "version": "5.2.2-1+deb13u1",
+          "architecture": "amd64",
+          "source": "giflib",
+          "source_version": "5.2.2-1+deb13u1"
+        },
+        {
+          "package": "libgraphite2-3",
+          "version": "1.3.14-2+deb13u1",
+          "architecture": "amd64",
+          "source": "graphite2",
+          "source_version": "1.3.14-2+deb13u1"
+        },
+        {
+          "package": "libharfbuzz0b",
+          "version": "10.2.0-1+deb13u1",
+          "architecture": "amd64",
+          "source": "harfbuzz",
+          "source_version": "10.2.0-1+deb13u1"
+        },
+        {
+          "package": "libhwy1t64",
+          "version": "1.2.0-2+b2",
+          "architecture": "amd64",
+          "source": "highway",
+          "source_version": "1.2.0-2"
+        },
+        {
+          "package": "liblcms2-2",
+          "version": "2.16-2+deb13u2",
+          "architecture": "amd64",
+          "source": "lcms2",
+          "source_version": "2.16-2+deb13u2"
+        },
+        {
+          "package": "libjxl0.11",
+          "version": "0.11.2-0.1~deb13u3",
+          "architecture": "amd64",
+          "source": "jpeg-xl",
+          "source_version": "0.11.2-0.1~deb13u3"
+        },
+        {
+          "package": "liblua5.1-0",
+          "version": "5.1.5-11",
+          "architecture": "amd64",
+          "source": "lua5.1",
+          "source_version": "5.1.5-11"
+        },
+        {
+          "package": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2",
+          "architecture": "amd64",
+          "source": "openjpeg2",
+          "source_version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "package": "libunibreak6",
+          "version": "6.1-3",
+          "architecture": "amd64",
+          "source": "libunibreak",
+          "source_version": "6.1-3"
+        },
+        {
+          "package": "libwebpdemux2",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libevas1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-input1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevdev2",
+          "version": "1.13.4+dfsg-1",
+          "architecture": "amd64",
+          "source": "libevdev",
+          "source_version": "1.13.4+dfsg-1"
+        },
+        {
+          "package": "libmtdev1t64",
+          "version": "1.1.7-1",
+          "architecture": "amd64",
+          "source": "mtdev",
+          "source_version": "1.1.7-1"
+        },
+        {
+          "package": "libgudev-1.0-0",
+          "version": "238-6",
+          "architecture": "amd64",
+          "source": "libgudev",
+          "source_version": "238-6"
+        },
+        {
+          "package": "libwacom-common",
+          "version": "2.14.0-1",
+          "architecture": "all",
+          "source": "libwacom",
+          "source_version": "2.14.0-1"
+        },
+        {
+          "package": "libwacom9",
+          "version": "2.14.0-1",
+          "architecture": "amd64",
+          "source": "libwacom",
+          "source_version": "2.14.0-1"
+        },
+        {
+          "package": "libinput-bin",
+          "version": "1.28.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libinput",
+          "source_version": "1.28.1-1+deb13u1"
+        },
+        {
+          "package": "libinput10",
+          "version": "1.28.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libinput",
+          "source_version": "1.28.1-1+deb13u1"
+        },
+        {
+          "package": "libelput1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-drm2-1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-fb1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-ipc1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libefreet1a",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeio1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libefreet-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-evas1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-audio1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libatk1.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libatk-bridge2.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libcloudproviders0",
+          "version": "0.3.6-2",
+          "architecture": "amd64",
+          "source": "libcloudproviders",
+          "source_version": "0.3.6-2"
+        },
+        {
+          "package": "libcolord2",
+          "version": "1.4.7-3",
+          "architecture": "amd64",
+          "source": "colord",
+          "source_version": "1.4.7-3"
+        },
+        {
+          "package": "libavahi-common-data",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libavahi-common3",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libavahi-client3",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libcups2t64",
+          "version": "2.4.10-3+deb13u2",
+          "architecture": "amd64",
+          "source": "cups",
+          "source_version": "2.4.10-3+deb13u2"
+        },
+        {
+          "package": "libepoxy0",
+          "version": "1.5.10-2",
+          "architecture": "amd64",
+          "source": "libepoxy",
+          "source_version": "1.5.10-2"
+        },
+        {
+          "package": "fontconfig",
+          "version": "2.15.0-2.3",
+          "architecture": "amd64",
+          "source": "fontconfig",
+          "source_version": "2.15.0-2.3"
+        },
+        {
+          "package": "libthai-data",
+          "version": "0.1.29-2",
+          "architecture": "all",
+          "source": "libthai",
+          "source_version": "0.1.29-2"
+        },
+        {
+          "package": "libdatrie1",
+          "version": "0.2.13-3+b1",
+          "architecture": "amd64",
+          "source": "libdatrie",
+          "source_version": "0.2.13-3"
+        },
+        {
+          "package": "libthai0",
+          "version": "0.1.29-2+b1",
+          "architecture": "amd64",
+          "source": "libthai",
+          "source_version": "0.1.29-2"
+        },
+        {
+          "package": "libpango-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "libpangoft2-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "libpangocairo-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "libwayland-cursor0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libgtk-3-common",
+          "version": "3.24.49-3",
+          "architecture": "all",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libgtk-3-0t64",
+          "version": "3.24.49-3",
+          "architecture": "amd64",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libltdl7",
+          "version": "2.5.4-4",
+          "architecture": "amd64",
+          "source": "libtool",
+          "source_version": "2.5.4-4"
+        },
+        {
+          "package": "libscim8v5",
+          "version": "1.4.18+git20211204-0.2+b4",
+          "architecture": "amd64",
+          "source": "scim",
+          "source_version": "1.4.18+git20211204-0.2"
+        },
+        {
+          "package": "libecore-imf1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libembryo1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libedje1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libedje-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libbluetooth3",
+          "version": "5.82-1.1",
+          "architecture": "amd64",
+          "source": "bluez",
+          "source_version": "5.82-1.1"
+        },
+        {
+          "package": "libelementary-data",
+          "version": "1.28.1-1",
+          "architecture": "all",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libgstreamer1.0-0",
+          "version": "1.26.2-2",
+          "architecture": "amd64",
+          "source": "gstreamer1.0",
+          "source_version": "1.26.2-2"
+        },
+        {
+          "package": "liborc-0.4-0t64",
+          "version": "1:0.4.41-1",
+          "architecture": "amd64",
+          "source": "orc",
+          "source_version": "1:0.4.41-1"
+        },
+        {
+          "package": "libgstreamer-plugins-base1.0-0",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libemotion1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb-client1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb-client-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libelementary1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libexif12",
+          "version": "0.6.25-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libexif",
+          "source_version": "0.6.25-1+deb13u1"
+        },
+        {
+          "package": "libasyncns0",
+          "version": "0.8-6+b5",
+          "architecture": "amd64",
+          "source": "libasyncns",
+          "source_version": "0.8-6"
+        },
+        {
+          "package": "libogg0",
+          "version": "1.3.5-3+b2",
+          "architecture": "amd64",
+          "source": "libogg",
+          "source_version": "1.3.5-3"
+        },
+        {
+          "package": "libflac14",
+          "version": "1.5.0+ds-2",
+          "architecture": "amd64",
+          "source": "flac",
+          "source_version": "1.5.0+ds-2"
+        },
+        {
+          "package": "libmp3lame0",
+          "version": "3.100-6+b3",
+          "architecture": "amd64",
+          "source": "lame",
+          "source_version": "3.100-6"
+        },
+        {
+          "package": "libmpg123-0t64",
+          "version": "1.32.10-1+deb13u1",
+          "architecture": "amd64",
+          "source": "mpg123",
+          "source_version": "1.32.10-1+deb13u1"
+        },
+        {
+          "package": "libopus0",
+          "version": "1.5.2-2",
+          "architecture": "amd64",
+          "source": "opus",
+          "source_version": "1.5.2-2"
+        },
+        {
+          "package": "libvorbis0a",
+          "version": "1.3.7-3",
+          "architecture": "amd64",
+          "source": "libvorbis",
+          "source_version": "1.3.7-3"
+        },
+        {
+          "package": "libvorbisenc2",
+          "version": "1.3.7-3",
+          "architecture": "amd64",
+          "source": "libvorbis",
+          "source_version": "1.3.7-3"
+        },
+        {
+          "package": "libsndfile1",
+          "version": "1.2.2-2+deb13u1",
+          "architecture": "amd64",
+          "source": "libsndfile",
+          "source_version": "1.2.2-2+deb13u1"
+        },
+        {
+          "package": "libpulse0",
+          "version": "17.0+dfsg1-2+b1",
+          "architecture": "amd64",
+          "source": "pulseaudio",
+          "source_version": "17.0+dfsg1-2"
+        },
+        {
+          "package": "enlightenment",
+          "version": "0.27.1-1",
+          "architecture": "amd64",
+          "source": "e17",
+          "source_version": "0.27.1-1"
+        },
+        {
+          "package": "exfatprogs",
+          "version": "1.2.9-1+deb13u1",
+          "architecture": "amd64",
+          "source": "exfatprogs",
+          "source_version": "1.2.9-1+deb13u1"
+        },
+        {
+          "package": "fonts-droid-fallback",
+          "version": "1:8.1.0r7-1~1.gbp36536b",
+          "architecture": "all",
+          "source": "fonts-android",
+          "source_version": "1:8.1.0r7-1~1.gbp36536b"
+        },
+        {
+          "package": "fonts-noto-mono",
+          "version": "20201225-2",
+          "architecture": "all",
+          "source": "fonts-noto",
+          "source_version": "20201225-2"
+        },
+        {
+          "package": "libfontenc1",
+          "version": "1:1.1.8-1+b2",
+          "architecture": "amd64",
+          "source": "libfontenc",
+          "source_version": "1:1.1.8-1"
+        },
+        {
+          "package": "xfonts-encodings",
+          "version": "1:1.0.4-2.2",
+          "architecture": "all",
+          "source": "xfonts-encodings",
+          "source_version": "1:1.0.4-2.2"
+        },
+        {
+          "package": "xfonts-utils",
+          "version": "1:7.7+7",
+          "architecture": "amd64",
+          "source": "xfonts-utils",
+          "source_version": "1:7.7+7"
+        },
+        {
+          "package": "fonts-urw-base35",
+          "version": "20200910-8",
+          "architecture": "all",
+          "source": "fonts-urw-base35",
+          "source_version": "20200910-8"
+        },
+        {
+          "package": "libjson-glib-1.0-common",
+          "version": "1.10.6+ds-2",
+          "architecture": "all",
+          "source": "json-glib",
+          "source_version": "1.10.6+ds-2"
+        },
+        {
+          "package": "libjson-glib-1.0-0",
+          "version": "1.10.6+ds-2",
+          "architecture": "amd64",
+          "source": "json-glib",
+          "source_version": "1.10.6+ds-2"
+        },
+        {
+          "package": "libgusb2",
+          "version": "0.4.9-1+b1",
+          "architecture": "amd64",
+          "source": "libgusb",
+          "source_version": "0.4.9-1"
+        },
+        {
+          "package": "libfprint-2-2",
+          "version": "1:1.94.9-1",
+          "architecture": "amd64",
+          "source": "libfprint",
+          "source_version": "1:1.94.9-1"
+        },
+        {
+          "package": "fprintd",
+          "version": "1.94.5-2",
+          "architecture": "amd64",
+          "source": "fprintd",
+          "source_version": "1.94.5-2"
+        },
+        {
+          "package": "fuse3",
+          "version": "3.17.2-3",
+          "architecture": "amd64",
+          "source": "fuse3",
+          "source_version": "3.17.2-3"
+        },
+        {
+          "package": "gpg-wks-client",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "libcdparanoia0",
+          "version": "3.10.2+debian-14+b1",
+          "architecture": "amd64",
+          "source": "cdparanoia",
+          "source_version": "3.10.2+debian-14"
+        },
+        {
+          "package": "libtheoradec1",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libtheoraenc1",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libvisual-0.4-0",
+          "version": "0.4.2-2+b2",
+          "architecture": "amd64",
+          "source": "libvisual",
+          "source_version": "0.4.2-2"
+        },
+        {
+          "package": "gstreamer1.0-plugins-base",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libgpm2",
+          "version": "1.20.7-11+b2",
+          "architecture": "amd64",
+          "source": "gpm",
+          "source_version": "1.20.7-11"
+        },
+        {
+          "package": "libaa1",
+          "version": "1.4p5-51.1+b1",
+          "architecture": "amd64",
+          "source": "aalib",
+          "source_version": "1.4p5-51.1"
+        },
+        {
+          "package": "libraw1394-11",
+          "version": "2.1.2-2+b2",
+          "architecture": "amd64",
+          "source": "libraw1394",
+          "source_version": "2.1.2-2"
+        },
+        {
+          "package": "libavc1394-0",
+          "version": "0.5.4-5+b2",
+          "architecture": "amd64",
+          "source": "libavc1394",
+          "source_version": "0.5.4-5"
+        },
+        {
+          "package": "libcaca0",
+          "version": "0.99.beta20-5+deb13u1",
+          "architecture": "amd64",
+          "source": "libcaca",
+          "source_version": "0.99.beta20-5+deb13u1"
+        },
+        {
+          "package": "libdv4t64",
+          "version": "1.0.0-17.1+b1",
+          "architecture": "amd64",
+          "source": "libdv",
+          "source_version": "1.0.0-17.1"
+        },
+        {
+          "package": "libiec61883-0",
+          "version": "1.2.0-7",
+          "architecture": "amd64",
+          "source": "libiec61883",
+          "source_version": "1.2.0-7"
+        },
+        {
+          "package": "libopencore-amrnb0",
+          "version": "0.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "opencore-amr",
+          "source_version": "0.1.6-1"
+        },
+        {
+          "package": "libopencore-amrwb0",
+          "version": "0.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "opencore-amr",
+          "source_version": "0.1.6-1"
+        },
+        {
+          "package": "libspeex1",
+          "version": "1.2.1-3",
+          "architecture": "amd64",
+          "source": "speex",
+          "source_version": "1.2.1-3"
+        },
+        {
+          "package": "libtheora0",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libshout3",
+          "version": "2.4.6-1+b3",
+          "architecture": "amd64",
+          "source": "libshout",
+          "source_version": "2.4.6-1"
+        },
+        {
+          "package": "libtag2",
+          "version": "2.0.2-2",
+          "architecture": "amd64",
+          "source": "taglib",
+          "source_version": "2.0.2-2"
+        },
+        {
+          "package": "libtwolame0",
+          "version": "0.4.0-2+b2",
+          "architecture": "amd64",
+          "source": "twolame",
+          "source_version": "0.4.0-2"
+        },
+        {
+          "package": "libv4lconvert0t64",
+          "version": "1.30.1-1",
+          "architecture": "amd64",
+          "source": "v4l-utils",
+          "source_version": "1.30.1-1"
+        },
+        {
+          "package": "libv4l-0t64",
+          "version": "1.30.1-1",
+          "architecture": "amd64",
+          "source": "v4l-utils",
+          "source_version": "1.30.1-1"
+        },
+        {
+          "package": "libvpx9",
+          "version": "1.15.0-2.1+deb13u1",
+          "architecture": "amd64",
+          "source": "libvpx",
+          "source_version": "1.15.0-2.1+deb13u1"
+        },
+        {
+          "package": "libwavpack1",
+          "version": "5.8.1-1",
+          "architecture": "amd64",
+          "source": "wavpack",
+          "source_version": "5.8.1-1"
+        },
+        {
+          "package": "gstreamer1.0-plugins-good",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-good1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libxv1",
+          "version": "2:1.0.11-1.1+b3",
+          "architecture": "amd64",
+          "source": "libxv",
+          "source_version": "2:1.0.11-1.1"
+        },
+        {
+          "package": "gstreamer1.0-x",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libabsl20240722",
+          "version": "20240722.0-4",
+          "architecture": "amd64",
+          "source": "abseil",
+          "source_version": "20240722.0-4"
+        },
+        {
+          "package": "libatasmart4",
+          "version": "0.19-5+b2",
+          "architecture": "amd64",
+          "source": "libatasmart",
+          "source_version": "0.19-5"
+        },
+        {
+          "package": "libblockdev-utils3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libcryptsetup12",
+          "version": "2:2.7.5-2",
+          "architecture": "amd64",
+          "source": "cryptsetup",
+          "source_version": "2:2.7.5-2"
+        },
+        {
+          "package": "libgpgme11t64",
+          "version": "1.24.2-3",
+          "architecture": "amd64",
+          "source": "gpgme1.0",
+          "source_version": "1.24.2-3"
+        },
+        {
+          "package": "libvolume-key1",
+          "version": "0.3.12-9",
+          "architecture": "amd64",
+          "source": "volume-key",
+          "source_version": "0.3.12-9"
+        },
+        {
+          "package": "libblockdev-crypto3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-fs3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-loop3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libbytesize-common",
+          "version": "2.11-2",
+          "architecture": "all",
+          "source": "libbytesize",
+          "source_version": "2.11-2"
+        },
+        {
+          "package": "libbytesize1",
+          "version": "2.11-2",
+          "architecture": "amd64",
+          "source": "libbytesize",
+          "source_version": "2.11-2"
+        },
+        {
+          "package": "libblockdev-mdraid3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libnvme1t64",
+          "version": "1.13-2",
+          "architecture": "amd64",
+          "source": "libnvme",
+          "source_version": "1.13-2"
+        },
+        {
+          "package": "libblockdev-nvme3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-part3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-swap3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libdav1d7",
+          "version": "1.5.1-1",
+          "architecture": "amd64",
+          "source": "dav1d",
+          "source_version": "1.5.1-1"
+        },
+        {
+          "package": "libddcutil5",
+          "version": "2.2.0-2",
+          "architecture": "amd64",
+          "source": "ddcutil",
+          "source_version": "2.2.0-2"
+        },
+        {
+          "package": "libebur128-1",
+          "version": "1.2.6-1+b2",
+          "architecture": "amd64",
+          "source": "libebur128",
+          "source_version": "1.2.6-1"
+        },
+        {
+          "package": "libelementary-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libgpgmepp6t64",
+          "version": "1.24.2-3",
+          "architecture": "amd64",
+          "source": "gpgme1.0",
+          "source_version": "1.24.2-3"
+        },
+        {
+          "package": "libpoppler147",
+          "version": "25.03.0-5+deb13u4",
+          "architecture": "amd64",
+          "source": "poppler",
+          "source_version": "25.03.0-5+deb13u4"
+        },
+        {
+          "package": "libpoppler-cpp2",
+          "version": "25.03.0-5+deb13u4",
+          "architecture": "amd64",
+          "source": "poppler",
+          "source_version": "25.03.0-5+deb13u4"
+        },
+        {
+          "package": "libraw23t64",
+          "version": "0.21.4-2+deb13u1",
+          "architecture": "amd64",
+          "source": "libraw",
+          "source_version": "0.21.4-2+deb13u1"
+        },
+        {
+          "package": "librsvg2-2",
+          "version": "2.60.0+dfsg-1+deb13u1",
+          "architecture": "amd64",
+          "source": "librsvg",
+          "source_version": "2.60.0+dfsg-1+deb13u1"
+        },
+        {
+          "package": "libgs-common",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "all",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libgs10-common",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "all",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libidn12",
+          "version": "1.43-1",
+          "architecture": "amd64",
+          "source": "libidn",
+          "source_version": "1.43-1"
+        },
+        {
+          "package": "libijs-0.35",
+          "version": "0.35-15.2",
+          "architecture": "amd64",
+          "source": "ijs",
+          "source_version": "0.35-15.2"
+        },
+        {
+          "package": "libjbig2dec0",
+          "version": "0.20-1+deb13u1",
+          "architecture": "amd64",
+          "source": "jbig2dec",
+          "source_version": "0.20-1+deb13u1"
+        },
+        {
+          "package": "libpaper2",
+          "version": "2.2.5-0.3+b2",
+          "architecture": "amd64",
+          "source": "libpaper",
+          "source_version": "2.2.5-0.3"
+        },
+        {
+          "package": "libice6",
+          "version": "2:1.1.1-1",
+          "architecture": "amd64",
+          "source": "libice",
+          "source_version": "2:1.1.1-1"
+        },
+        {
+          "package": "libsm6",
+          "version": "2:1.2.6-1",
+          "architecture": "amd64",
+          "source": "libsm",
+          "source_version": "2:1.2.6-1"
+        },
+        {
+          "package": "libxt6t64",
+          "version": "1:1.2.1-1.2+b2",
+          "architecture": "amd64",
+          "source": "libxt",
+          "source_version": "1:1.2.1-1.2"
+        },
+        {
+          "package": "libgs10",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "amd64",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libspectre1",
+          "version": "0.2.12-1+b2",
+          "architecture": "amd64",
+          "source": "libspectre",
+          "source_version": "0.2.12-1"
+        },
+        {
+          "package": "libevas-loaders",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libfftw3-single3",
+          "version": "3.3.10-2+b1",
+          "architecture": "amd64",
+          "source": "fftw3",
+          "source_version": "3.3.10-2"
+        },
+        {
+          "package": "libgdk-pixbuf2.0-bin",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "amd64",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "libgtk-3-bin",
+          "version": "3.24.49-3",
+          "architecture": "amd64",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libserd-0-0",
+          "version": "0.32.4-1",
+          "architecture": "amd64",
+          "source": "serd",
+          "source_version": "0.32.4-1"
+        },
+        {
+          "package": "libzix-0-0",
+          "version": "0.6.2-1",
+          "architecture": "amd64",
+          "source": "zix",
+          "source_version": "0.6.2-1"
+        },
+        {
+          "package": "libsord-0-0",
+          "version": "0.16.18-1",
+          "architecture": "amd64",
+          "source": "sord",
+          "source_version": "0.16.18-1"
+        },
+        {
+          "package": "libsratom-0-0",
+          "version": "0.6.18-1",
+          "architecture": "amd64",
+          "source": "sratom",
+          "source_version": "0.6.18-1"
+        },
+        {
+          "package": "liblilv-0-0",
+          "version": "0.24.26-1",
+          "architecture": "amd64",
+          "source": "lilv",
+          "source_version": "0.24.26-1"
+        },
+        {
+          "package": "libmysofa1",
+          "version": "1.3.3+dfsg-1",
+          "architecture": "amd64",
+          "source": "libmysofa",
+          "source_version": "1.3.3+dfsg-1"
+        },
+        {
+          "package": "libntfs-3g89t64",
+          "version": "1:2022.10.3-5+deb13u3",
+          "architecture": "amd64",
+          "source": "ntfs-3g",
+          "source_version": "1:2022.10.3-5+deb13u3"
+        },
+        {
+          "package": "libpackagekit-glib2-18",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "libpam-fprintd",
+          "version": "1.94.5-2",
+          "architecture": "amd64",
+          "source": "fprintd",
+          "source_version": "1.94.5-2"
+        },
+        {
+          "package": "libpaper-utils",
+          "version": "2.2.5-0.3+b2",
+          "architecture": "amd64",
+          "source": "libpaper",
+          "source_version": "2.2.5-0.3"
+        },
+        {
+          "package": "libwebrtc-audio-processing-1-3",
+          "version": "1.3-3+b1",
+          "architecture": "amd64",
+          "source": "webrtc-audio-processing",
+          "source_version": "1.3-3"
+        },
+        {
+          "package": "libspa-0.2-modules",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libpipewire-0.3-0t64",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libpipewire-0.3-common",
+          "version": "1.4.2-1",
+          "architecture": "all",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "librsvg2-common",
+          "version": "2.60.0+dfsg-1+deb13u1",
+          "architecture": "amd64",
+          "source": "librsvg",
+          "source_version": "2.60.0+dfsg-1+deb13u1"
+        },
+        {
+          "package": "libudisks2-0",
+          "version": "2.10.1-12.1+deb13u2",
+          "architecture": "amd64",
+          "source": "udisks2",
+          "source_version": "2.10.1-12.1+deb13u2"
+        },
+        {
+          "package": "ntfs-3g",
+          "version": "1:2022.10.3-5+deb13u3",
+          "architecture": "amd64",
+          "source": "ntfs-3g",
+          "source_version": "1:2022.10.3-5+deb13u3"
+        },
+        {
+          "package": "packagekit",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "packagekit-tools",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "parted",
+          "version": "3.6-5",
+          "architecture": "amd64",
+          "source": "parted",
+          "source_version": "3.6-5"
+        },
+        {
+          "package": "terminology-data",
+          "version": "1.14.0-1",
+          "architecture": "all",
+          "source": "terminology",
+          "source_version": "1.14.0-1"
+        },
+        {
+          "package": "terminology",
+          "version": "1.14.0-1",
+          "architecture": "amd64",
+          "source": "terminology",
+          "source_version": "1.14.0-1"
+        },
+        {
+          "package": "udisks2",
+          "version": "2.10.1-12.1+deb13u2",
+          "architecture": "amd64",
+          "source": "udisks2",
+          "source_version": "2.10.1-12.1+deb13u2"
+        },
+        {
+          "package": "xdg-desktop-portal",
+          "version": "1.20.3+ds-1",
+          "architecture": "amd64",
+          "source": "xdg-desktop-portal",
+          "source_version": "1.20.3+ds-1"
+        },
+        {
+          "package": "xdg-desktop-portal-gtk",
+          "version": "1.15.3-1",
+          "architecture": "amd64",
+          "source": "xdg-desktop-portal-gtk",
+          "source_version": "1.15.3-1"
+        }
+      ],
+      "count": 262
+    },
+    "complete-desktop": {
+      "command": [
+        "apt-get",
+        "-s",
+        "--install-recommends",
+        "-o",
+        "Dir::State::status=/dev/null",
+        "install",
+        "enlightenment",
+        "xorg",
+        "lightdm",
+        "lightdm-gtk-greeter",
+        "dbus-user-session",
+        "libpam-systemd",
+        "pipewire",
+        "pipewire-pulse",
+        "pipewire-alsa",
+        "wireplumber",
+        "alsa-utils",
+        "alsa-ucm-conf",
+        "alsa-topology-conf"
+      ],
+      "packages": [
+        {
+          "package": "gcc-14-base",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "libc6",
+          "version": "2.41-12+deb13u4",
+          "architecture": "amd64",
+          "source": "glibc",
+          "source_version": "2.41-12+deb13u4"
+        },
+        {
+          "package": "libgcc-s1",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "mawk",
+          "version": "1.3.4.20250131-1",
+          "architecture": "amd64",
+          "source": "mawk",
+          "source_version": "1.3.4.20250131-1"
+        },
+        {
+          "package": "base-files",
+          "version": "13.8+deb13u7",
+          "architecture": "amd64",
+          "source": "base-files",
+          "source_version": "13.8+deb13u7"
+        },
+        {
+          "package": "libacl1",
+          "version": "2.3.2-2+b1",
+          "architecture": "amd64",
+          "source": "acl",
+          "source_version": "2.3.2-2"
+        },
+        {
+          "package": "libattr1",
+          "version": "1:2.5.2-3",
+          "architecture": "amd64",
+          "source": "attr",
+          "source_version": "1:2.5.2-3"
+        },
+        {
+          "package": "libcap2",
+          "version": "1:2.75-10+deb13u1+b3",
+          "architecture": "amd64",
+          "source": "libcap2",
+          "source_version": "1:2.75-10+deb13u1"
+        },
+        {
+          "package": "libgmp10",
+          "version": "2:6.3.0+dfsg-3",
+          "architecture": "amd64",
+          "source": "gmp",
+          "source_version": "2:6.3.0+dfsg-3"
+        },
+        {
+          "package": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3",
+          "architecture": "amd64",
+          "source": "pcre2",
+          "source_version": "10.46-1~deb13u3"
+        },
+        {
+          "package": "libselinux1",
+          "version": "3.8.1-1",
+          "architecture": "amd64",
+          "source": "libselinux",
+          "source_version": "3.8.1-1"
+        },
+        {
+          "package": "libzstd1",
+          "version": "1.5.7+dfsg-1",
+          "architecture": "amd64",
+          "source": "libzstd",
+          "source_version": "1.5.7+dfsg-1"
+        },
+        {
+          "package": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+b1",
+          "architecture": "amd64",
+          "source": "zlib",
+          "source_version": "1:1.3.dfsg+really1.3.1-1"
+        },
+        {
+          "package": "libssl3t64",
+          "version": "3.5.7-1~deb13u3",
+          "architecture": "amd64",
+          "source": "openssl",
+          "source_version": "3.5.7-1~deb13u3"
+        },
+        {
+          "package": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3",
+          "architecture": "amd64",
+          "source": "openssl",
+          "source_version": "3.5.7-1~deb13u3"
+        },
+        {
+          "package": "libsystemd0",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "coreutils",
+          "version": "9.7-3",
+          "architecture": "amd64",
+          "source": "coreutils",
+          "source_version": "9.7-3"
+        },
+        {
+          "package": "libbz2-1.0",
+          "version": "1.0.8-6",
+          "architecture": "amd64",
+          "source": "bzip2",
+          "source_version": "1.0.8-6"
+        },
+        {
+          "package": "liblzma5",
+          "version": "5.8.1-1+deb13u2",
+          "architecture": "amd64",
+          "source": "xz-utils",
+          "source_version": "5.8.1-1+deb13u2"
+        },
+        {
+          "package": "libmd0",
+          "version": "1.1.0-2+b1",
+          "architecture": "amd64",
+          "source": "libmd",
+          "source_version": "1.1.0-2"
+        },
+        {
+          "package": "tar",
+          "version": "1.35+dfsg-3.1",
+          "architecture": "amd64",
+          "source": "tar",
+          "source_version": "1.35+dfsg-3.1"
+        },
+        {
+          "package": "dpkg",
+          "version": "1.22.22",
+          "architecture": "amd64",
+          "source": "dpkg",
+          "source_version": "1.22.22"
+        },
+        {
+          "package": "libcrypt1",
+          "version": "1:4.4.38-1",
+          "architecture": "amd64",
+          "source": "libxcrypt",
+          "source_version": "1:4.4.38-1"
+        },
+        {
+          "package": "perl-base",
+          "version": "5.40.1-6+deb13u1",
+          "architecture": "amd64",
+          "source": "perl",
+          "source_version": "5.40.1-6+deb13u1"
+        },
+        {
+          "package": "sed",
+          "version": "4.9-2+deb13u1",
+          "architecture": "amd64",
+          "source": "sed",
+          "source_version": "4.9-2+deb13u1"
+        },
+        {
+          "package": "libdebconfclient0",
+          "version": "0.280",
+          "architecture": "amd64",
+          "source": "cdebconf",
+          "source_version": "0.280"
+        },
+        {
+          "package": "base-passwd",
+          "version": "3.6.7",
+          "architecture": "amd64",
+          "source": "base-passwd",
+          "source_version": "3.6.7"
+        },
+        {
+          "package": "libaudit-common",
+          "version": "1:4.0.2-2+deb13u1",
+          "architecture": "all",
+          "source": "audit",
+          "source_version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "package": "libcap-ng0",
+          "version": "0.8.5-4+b1",
+          "architecture": "amd64",
+          "source": "libcap-ng",
+          "source_version": "0.8.5-4"
+        },
+        {
+          "package": "libaudit1",
+          "version": "1:4.0.2-2+deb13u1",
+          "architecture": "amd64",
+          "source": "audit",
+          "source_version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "package": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9",
+          "architecture": "amd64",
+          "source": "db5.3",
+          "source_version": "5.3.28+dfsg2-9"
+        },
+        {
+          "package": "debconf",
+          "version": "1.5.91",
+          "architecture": "all",
+          "source": "debconf",
+          "source_version": "1.5.91"
+        },
+        {
+          "package": "libpam0g",
+          "version": "1.7.0-5",
+          "architecture": "amd64",
+          "source": "pam",
+          "source_version": "1.7.0-5"
+        },
+        {
+          "package": "libpam-modules-bin",
+          "version": "1.7.0-5",
+          "architecture": "amd64",
+          "source": "pam",
+          "source_version": "1.7.0-5"
+        },
+        {
+          "package": "libpam-modules",
+          "version": "1.7.0-5",
+          "architecture": "amd64",
+          "source": "pam",
+          "source_version": "1.7.0-5"
+        },
+        {
+          "package": "login.defs",
+          "version": "1:4.17.4-2",
+          "architecture": "all",
+          "source": "shadow",
+          "source_version": "1:4.17.4-2"
+        },
+        {
+          "package": "libbsd0",
+          "version": "0.12.2-2",
+          "architecture": "amd64",
+          "source": "libbsd",
+          "source_version": "0.12.2-2"
+        },
+        {
+          "package": "libsemanage-common",
+          "version": "3.8.1-1",
+          "architecture": "all",
+          "source": "libsemanage",
+          "source_version": "3.8.1-1"
+        },
+        {
+          "package": "libsepol2",
+          "version": "3.8.1-1",
+          "architecture": "amd64",
+          "source": "libsepol",
+          "source_version": "3.8.1-1"
+        },
+        {
+          "package": "libsemanage2",
+          "version": "3.8.1-1",
+          "architecture": "amd64",
+          "source": "libsemanage",
+          "source_version": "3.8.1-1"
+        },
+        {
+          "package": "passwd",
+          "version": "1:4.17.4-2",
+          "architecture": "amd64",
+          "source": "shadow",
+          "source_version": "1:4.17.4-2"
+        },
+        {
+          "package": "adduser",
+          "version": "3.152",
+          "architecture": "all",
+          "source": "adduser",
+          "source_version": "3.152"
+        },
+        {
+          "package": "libnettle8t64",
+          "version": "3.10.1-1",
+          "architecture": "amd64",
+          "source": "nettle",
+          "source_version": "3.10.1-1"
+        },
+        {
+          "package": "libhogweed6t64",
+          "version": "3.10.1-1",
+          "architecture": "amd64",
+          "source": "nettle",
+          "source_version": "3.10.1-1"
+        },
+        {
+          "package": "sqv",
+          "version": "1.3.0-3+b2",
+          "architecture": "amd64",
+          "source": "rust-sequoia-sqv",
+          "source_version": "1.3.0-3"
+        },
+        {
+          "package": "libxxhash0",
+          "version": "0.8.3-2",
+          "architecture": "amd64",
+          "source": "xxhash",
+          "source_version": "0.8.3-2"
+        },
+        {
+          "package": "liblz4-1",
+          "version": "1.10.0-4",
+          "architecture": "amd64",
+          "source": "lz4",
+          "source_version": "1.10.0-4"
+        },
+        {
+          "package": "libstdc++6",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "libudev1",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "libapt-pkg7.0",
+          "version": "3.0.3",
+          "architecture": "amd64",
+          "source": "apt",
+          "source_version": "3.0.3"
+        },
+        {
+          "package": "debian-archive-keyring",
+          "version": "2025.1",
+          "architecture": "all",
+          "source": "debian-archive-keyring",
+          "source_version": "2025.1"
+        },
+        {
+          "package": "libseccomp2",
+          "version": "2.6.0-2",
+          "architecture": "amd64",
+          "source": "libseccomp",
+          "source_version": "2.6.0-2"
+        },
+        {
+          "package": "apt",
+          "version": "3.0.3",
+          "architecture": "amd64",
+          "source": "apt",
+          "source_version": "3.0.3"
+        },
+        {
+          "package": "init-system-helpers",
+          "version": "1.69~deb13u1",
+          "architecture": "all",
+          "source": "init-system-helpers",
+          "source_version": "1.69~deb13u1"
+        },
+        {
+          "package": "sysvinit-utils",
+          "version": "3.14-4",
+          "architecture": "amd64",
+          "source": "sysvinit",
+          "source_version": "3.14-4"
+        },
+        {
+          "package": "libblkid1",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "libmount1",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "libsmartcols1",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "mount",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "libcom-err2",
+          "version": "1.47.2-3+b12",
+          "architecture": "amd64",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "libext2fs2t64",
+          "version": "1.47.2-3+b12",
+          "architecture": "amd64",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "libss2",
+          "version": "1.47.2-3+b12",
+          "architecture": "amd64",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "libuuid1",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "logsave",
+          "version": "1.47.2-3+b12",
+          "architecture": "amd64",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "e2fsprogs",
+          "version": "1.47.2-3+b12",
+          "architecture": "amd64",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "libsystemd-shared",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "libapparmor1",
+          "version": "4.1.0-1",
+          "architecture": "amd64",
+          "source": "apparmor",
+          "source_version": "4.1.0-1"
+        },
+        {
+          "package": "systemd",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "systemd-sysv",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "libdbus-1-3",
+          "version": "1.16.2-2",
+          "architecture": "amd64",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "dbus-bin",
+          "version": "1.16.2-2",
+          "architecture": "amd64",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "dbus-session-bus-common",
+          "version": "1.16.2-2",
+          "architecture": "all",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "libexpat1",
+          "version": "2.9.0-1~deb13u1",
+          "architecture": "amd64",
+          "source": "expat",
+          "source_version": "2.9.0-1~deb13u1"
+        },
+        {
+          "package": "dbus-daemon",
+          "version": "1.16.2-2",
+          "architecture": "amd64",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "dbus-system-bus-common",
+          "version": "1.16.2-2",
+          "architecture": "all",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "dbus",
+          "version": "1.16.2-2",
+          "architecture": "amd64",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "runit-helper",
+          "version": "2.16.4",
+          "architecture": "all",
+          "source": "dh-runit",
+          "source_version": "2.16.4"
+        },
+        {
+          "package": "libkmod2",
+          "version": "34.2-2",
+          "architecture": "amd64",
+          "source": "kmod",
+          "source_version": "34.2-2"
+        },
+        {
+          "package": "kmod",
+          "version": "34.2-2",
+          "architecture": "amd64",
+          "source": "kmod",
+          "source_version": "34.2-2"
+        },
+        {
+          "package": "acpid",
+          "version": "1:2.0.34-1+b1",
+          "architecture": "amd64",
+          "source": "acpid",
+          "source_version": "1:2.0.34-1"
+        },
+        {
+          "package": "liblocale-gettext-perl",
+          "version": "1.07-7+b1",
+          "architecture": "amd64",
+          "source": "liblocale-gettext-perl",
+          "source_version": "1.07-7"
+        },
+        {
+          "package": "xkb-data",
+          "version": "2.42-1",
+          "architecture": "all",
+          "source": "xkeyboard-config",
+          "source_version": "2.42-1"
+        },
+        {
+          "package": "keyboard-configuration",
+          "version": "1.242~deb13u1",
+          "architecture": "all",
+          "source": "console-setup",
+          "source_version": "1.242~deb13u1"
+        },
+        {
+          "package": "poppler-data",
+          "version": "0.4.12-1",
+          "architecture": "all",
+          "source": "poppler-data",
+          "source_version": "0.4.12-1"
+        },
+        {
+          "package": "libpam-runtime",
+          "version": "1.7.0-5",
+          "architecture": "all",
+          "source": "pam",
+          "source_version": "1.7.0-5"
+        },
+        {
+          "package": "cpio",
+          "version": "2.15+dfsg-2",
+          "architecture": "amd64",
+          "source": "cpio",
+          "source_version": "2.15+dfsg-2"
+        },
+        {
+          "package": "libtext-charwidth-perl",
+          "version": "0.04-11+b4",
+          "architecture": "amd64",
+          "source": "libtext-charwidth-perl",
+          "source_version": "0.04-11"
+        },
+        {
+          "package": "libtext-iconv-perl",
+          "version": "1.7-8+b4",
+          "architecture": "amd64",
+          "source": "libtext-iconv-perl",
+          "source_version": "1.7-8"
+        },
+        {
+          "package": "libtext-wrapi18n-perl",
+          "version": "0.06-10",
+          "architecture": "all",
+          "source": "libtext-wrapi18n-perl",
+          "source_version": "0.06-10"
+        },
+        {
+          "package": "debconf-i18n",
+          "version": "1.5.91",
+          "architecture": "all",
+          "source": "debconf",
+          "source_version": "1.5.91"
+        },
+        {
+          "package": "dmidecode",
+          "version": "3.6-2",
+          "architecture": "amd64",
+          "source": "dmidecode",
+          "source_version": "3.6-2"
+        },
+        {
+          "package": "linux-sysctl-defaults",
+          "version": "4.12.1",
+          "architecture": "all",
+          "source": "linux-base",
+          "source_version": "4.12.1"
+        },
+        {
+          "package": "libtinfo6",
+          "version": "6.5+20250216-2",
+          "architecture": "amd64",
+          "source": "ncurses",
+          "source_version": "6.5+20250216-2"
+        },
+        {
+          "package": "libncursesw6",
+          "version": "6.5+20250216-2",
+          "architecture": "amd64",
+          "source": "ncurses",
+          "source_version": "6.5+20250216-2"
+        },
+        {
+          "package": "libproc2-0",
+          "version": "2:4.0.4-9",
+          "architecture": "amd64",
+          "source": "procps",
+          "source_version": "2:4.0.4-9"
+        },
+        {
+          "package": "procps",
+          "version": "2:4.0.4-9",
+          "architecture": "amd64",
+          "source": "procps",
+          "source_version": "2:4.0.4-9"
+        },
+        {
+          "package": "readline-common",
+          "version": "8.2-6",
+          "architecture": "all",
+          "source": "readline",
+          "source_version": "8.2-6"
+        },
+        {
+          "package": "sensible-utils",
+          "version": "0.0.25",
+          "architecture": "all",
+          "source": "sensible-utils",
+          "source_version": "0.0.25"
+        },
+        {
+          "package": "udev",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "openssl",
+          "version": "3.5.7-1~deb13u3",
+          "architecture": "amd64",
+          "source": "openssl",
+          "source_version": "3.5.7-1~deb13u3"
+        },
+        {
+          "package": "ca-certificates",
+          "version": "20250419+deb13u1",
+          "architecture": "all",
+          "source": "ca-certificates",
+          "source_version": "20250419+deb13u1"
+        },
+        {
+          "package": "libuchardet0",
+          "version": "0.0.8-1+b2",
+          "architecture": "amd64",
+          "source": "uchardet",
+          "source_version": "0.0.8-1"
+        },
+        {
+          "package": "groff-base",
+          "version": "1.23.0-9",
+          "architecture": "amd64",
+          "source": "groff",
+          "source_version": "1.23.0-9"
+        },
+        {
+          "package": "krb5-locales",
+          "version": "1.21.3-5+deb13u1",
+          "architecture": "all",
+          "source": "krb5",
+          "source_version": "1.21.3-5+deb13u1"
+        },
+        {
+          "package": "libnss-systemd",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "libpam-systemd",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "bsdextrautils",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "libgdbm6t64",
+          "version": "1.24-2",
+          "architecture": "amd64",
+          "source": "gdbm",
+          "source_version": "1.24-2"
+        },
+        {
+          "package": "libpipeline1",
+          "version": "1.5.8-1",
+          "architecture": "amd64",
+          "source": "libpipeline",
+          "source_version": "1.5.8-1"
+        },
+        {
+          "package": "man-db",
+          "version": "2.13.1-1",
+          "architecture": "amd64",
+          "source": "man-db",
+          "source_version": "2.13.1-1"
+        },
+        {
+          "package": "systemd-timesyncd",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "acpi-support-base",
+          "version": "0.143-5.2",
+          "architecture": "all",
+          "source": "acpi-support",
+          "source_version": "0.143-5.2"
+        },
+        {
+          "package": "libgdk-pixbuf2.0-common",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "all",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "libatomic1",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "libffi8",
+          "version": "3.4.8-2",
+          "architecture": "amd64",
+          "source": "libffi",
+          "source_version": "3.4.8-2"
+        },
+        {
+          "package": "libglib2.0-0t64",
+          "version": "2.84.4-3~deb13u5",
+          "architecture": "amd64",
+          "source": "glib2.0",
+          "source_version": "2.84.4-3~deb13u5"
+        },
+        {
+          "package": "libxml2",
+          "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+          "architecture": "amd64",
+          "source": "libxml2",
+          "source_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3"
+        },
+        {
+          "package": "shared-mime-info",
+          "version": "2.4-5+b2",
+          "architecture": "amd64",
+          "source": "shared-mime-info",
+          "source_version": "2.4-5"
+        },
+        {
+          "package": "libjpeg62-turbo",
+          "version": "1:2.1.5-4",
+          "architecture": "amd64",
+          "source": "libjpeg-turbo",
+          "source_version": "1:2.1.5-4"
+        },
+        {
+          "package": "libpng16-16t64",
+          "version": "1.6.48-1+deb13u6",
+          "architecture": "amd64",
+          "source": "libpng1.6",
+          "source_version": "1.6.48-1+deb13u6"
+        },
+        {
+          "package": "libdeflate0",
+          "version": "1.23-2",
+          "architecture": "amd64",
+          "source": "libdeflate",
+          "source_version": "1.23-2"
+        },
+        {
+          "package": "libjbig0",
+          "version": "2.1-6.1+b2",
+          "architecture": "amd64",
+          "source": "jbigkit",
+          "source_version": "2.1-6.1"
+        },
+        {
+          "package": "liblerc4",
+          "version": "4.0.0+ds-5",
+          "architecture": "amd64",
+          "source": "lerc",
+          "source_version": "4.0.0+ds-5"
+        },
+        {
+          "package": "libsharpyuv0",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libwebp7",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libtiff6",
+          "version": "4.7.0-3+deb13u3",
+          "architecture": "amd64",
+          "source": "tiff",
+          "source_version": "4.7.0-3+deb13u3"
+        },
+        {
+          "package": "libgdk-pixbuf-2.0-0",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "amd64",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "gtk-update-icon-cache",
+          "version": "4.18.6+ds-2",
+          "architecture": "amd64",
+          "source": "gtk4",
+          "source_version": "4.18.6+ds-2"
+        },
+        {
+          "package": "hicolor-icon-theme",
+          "version": "0.18-2",
+          "architecture": "all",
+          "source": "hicolor-icon-theme",
+          "source_version": "0.18-2"
+        },
+        {
+          "package": "adwaita-icon-theme",
+          "version": "48.1-1",
+          "architecture": "all",
+          "source": "adwaita-icon-theme",
+          "source_version": "48.1-1"
+        },
+        {
+          "package": "alsa-topology-conf",
+          "version": "1.2.5.1-3",
+          "architecture": "all",
+          "source": "alsa-topology-conf",
+          "source_version": "1.2.5.1-3"
+        },
+        {
+          "package": "libasound2-data",
+          "version": "1.2.14-1+deb13u1",
+          "architecture": "all",
+          "source": "alsa-lib",
+          "source_version": "1.2.14-1+deb13u1"
+        },
+        {
+          "package": "libasound2t64",
+          "version": "1.2.14-1+deb13u1",
+          "architecture": "amd64",
+          "source": "alsa-lib",
+          "source_version": "1.2.14-1+deb13u1"
+        },
+        {
+          "package": "alsa-ucm-conf",
+          "version": "1.2.14-1",
+          "architecture": "all",
+          "source": "alsa-ucm-conf",
+          "source_version": "1.2.14-1"
+        },
+        {
+          "package": "libatopology2t64",
+          "version": "1.2.14-1+deb13u1",
+          "architecture": "amd64",
+          "source": "alsa-lib",
+          "source_version": "1.2.14-1+deb13u1"
+        },
+        {
+          "package": "libgomp1",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "libfftw3-single3",
+          "version": "3.3.10-2+b1",
+          "architecture": "amd64",
+          "source": "fftw3",
+          "source_version": "3.3.10-2"
+        },
+        {
+          "package": "libsamplerate0",
+          "version": "0.2.2-4+b2",
+          "architecture": "amd64",
+          "source": "libsamplerate",
+          "source_version": "0.2.2-4"
+        },
+        {
+          "package": "alsa-utils",
+          "version": "1.2.14-1",
+          "architecture": "amd64",
+          "source": "alsa-utils",
+          "source_version": "1.2.14-1"
+        },
+        {
+          "package": "libbrotli1",
+          "version": "1.1.0-2+deb13u1",
+          "architecture": "amd64",
+          "source": "brotli",
+          "source_version": "1.1.0-2+deb13u1"
+        },
+        {
+          "package": "libunistring5",
+          "version": "1.3-2",
+          "architecture": "amd64",
+          "source": "libunistring",
+          "source_version": "1.3-2"
+        },
+        {
+          "package": "libidn2-0",
+          "version": "2.3.8-2",
+          "architecture": "amd64",
+          "source": "libidn2",
+          "source_version": "2.3.8-2"
+        },
+        {
+          "package": "libp11-kit0",
+          "version": "0.25.5-3",
+          "architecture": "amd64",
+          "source": "p11-kit",
+          "source_version": "0.25.5-3"
+        },
+        {
+          "package": "libtasn1-6",
+          "version": "4.20.0-2+deb13u1",
+          "architecture": "amd64",
+          "source": "libtasn1-6",
+          "source_version": "4.20.0-2+deb13u1"
+        },
+        {
+          "package": "libgnutls30t64",
+          "version": "3.8.9-3+deb13u4",
+          "architecture": "amd64",
+          "source": "gnutls28",
+          "source_version": "3.8.9-3+deb13u4"
+        },
+        {
+          "package": "libkrb5support0",
+          "version": "1.21.3-5+deb13u1",
+          "architecture": "amd64",
+          "source": "krb5",
+          "source_version": "1.21.3-5+deb13u1"
+        },
+        {
+          "package": "libk5crypto3",
+          "version": "1.21.3-5+deb13u1",
+          "architecture": "amd64",
+          "source": "krb5",
+          "source_version": "1.21.3-5+deb13u1"
+        },
+        {
+          "package": "libkeyutils1",
+          "version": "1.6.3-6",
+          "architecture": "amd64",
+          "source": "keyutils",
+          "source_version": "1.6.3-6"
+        },
+        {
+          "package": "libkrb5-3",
+          "version": "1.21.3-5+deb13u1",
+          "architecture": "amd64",
+          "source": "krb5",
+          "source_version": "1.21.3-5+deb13u1"
+        },
+        {
+          "package": "libgssapi-krb5-2",
+          "version": "1.21.3-5+deb13u1",
+          "architecture": "amd64",
+          "source": "krb5",
+          "source_version": "1.21.3-5+deb13u1"
+        },
+        {
+          "package": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9",
+          "architecture": "amd64",
+          "source": "cyrus-sasl2",
+          "source_version": "2.1.28+dfsg1-9"
+        },
+        {
+          "package": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9",
+          "architecture": "amd64",
+          "source": "cyrus-sasl2",
+          "source_version": "2.1.28+dfsg1-9"
+        },
+        {
+          "package": "libldap2",
+          "version": "2.6.10+dfsg-1",
+          "architecture": "amd64",
+          "source": "openldap",
+          "source_version": "2.6.10+dfsg-1"
+        },
+        {
+          "package": "libnghttp2-14",
+          "version": "1.64.0-1.1+deb13u1",
+          "architecture": "amd64",
+          "source": "nghttp2",
+          "source_version": "1.64.0-1.1+deb13u1"
+        },
+        {
+          "package": "libnghttp3-9",
+          "version": "1.8.0-1",
+          "architecture": "amd64",
+          "source": "nghttp3",
+          "source_version": "1.8.0-1"
+        },
+        {
+          "package": "libngtcp2-16",
+          "version": "1.11.0-1+deb13u1",
+          "architecture": "amd64",
+          "source": "ngtcp2",
+          "source_version": "1.11.0-1+deb13u1"
+        },
+        {
+          "package": "libngtcp2-crypto-gnutls8",
+          "version": "1.11.0-1+deb13u1",
+          "architecture": "amd64",
+          "source": "ngtcp2",
+          "source_version": "1.11.0-1+deb13u1"
+        },
+        {
+          "package": "libpsl5t64",
+          "version": "0.21.2-1.1+b1",
+          "architecture": "amd64",
+          "source": "libpsl",
+          "source_version": "0.21.2-1.1"
+        },
+        {
+          "package": "librtmp1",
+          "version": "2.4+20151223.gitfa8646d.1-2+b5",
+          "architecture": "amd64",
+          "source": "rtmpdump",
+          "source_version": "2.4+20151223.gitfa8646d.1-2"
+        },
+        {
+          "package": "libssh2-1t64",
+          "version": "1.11.1-1+deb13u2",
+          "architecture": "amd64",
+          "source": "libssh2",
+          "source_version": "1.11.1-1+deb13u2"
+        },
+        {
+          "package": "libcurl3t64-gnutls",
+          "version": "8.14.1-2+deb13u7",
+          "architecture": "amd64",
+          "source": "curl",
+          "source_version": "8.14.1-2+deb13u7"
+        },
+        {
+          "package": "libstemmer0d",
+          "version": "2.2.0-4+b2",
+          "architecture": "amd64",
+          "source": "snowball",
+          "source_version": "2.2.0-4"
+        },
+        {
+          "package": "libxmlb2",
+          "version": "0.3.22-1",
+          "architecture": "amd64",
+          "source": "libxmlb",
+          "source_version": "0.3.22-1"
+        },
+        {
+          "package": "libyaml-0-2",
+          "version": "0.2.5-2",
+          "architecture": "amd64",
+          "source": "libyaml",
+          "source_version": "0.2.5-2"
+        },
+        {
+          "package": "libappstream5",
+          "version": "1.0.5-1",
+          "architecture": "amd64",
+          "source": "appstream",
+          "source_version": "1.0.5-1"
+        },
+        {
+          "package": "appstream",
+          "version": "1.0.5-1",
+          "architecture": "amd64",
+          "source": "appstream",
+          "source_version": "1.0.5-1"
+        },
+        {
+          "package": "at-spi2-common",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "all",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libxau6",
+          "version": "1:1.0.11-1",
+          "architecture": "amd64",
+          "source": "libxau",
+          "source_version": "1:1.0.11-1"
+        },
+        {
+          "package": "libxdmcp6",
+          "version": "1:1.1.5-1",
+          "architecture": "amd64",
+          "source": "libxdmcp",
+          "source_version": "1:1.1.5-1"
+        },
+        {
+          "package": "libxcb1",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libx11-data",
+          "version": "2:1.8.12-1",
+          "architecture": "all",
+          "source": "libx11",
+          "source_version": "2:1.8.12-1"
+        },
+        {
+          "package": "libx11-6",
+          "version": "2:1.8.12-1",
+          "architecture": "amd64",
+          "source": "libx11",
+          "source_version": "2:1.8.12-1"
+        },
+        {
+          "package": "libxext6",
+          "version": "2:1.3.4-1+b3",
+          "architecture": "amd64",
+          "source": "libxext",
+          "source_version": "2:1.3.4-1"
+        },
+        {
+          "package": "libxi6",
+          "version": "2:1.8.2-1",
+          "architecture": "amd64",
+          "source": "libxi",
+          "source_version": "2:1.8.2-1"
+        },
+        {
+          "package": "libatspi2.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "lsb-base",
+          "version": "11.6",
+          "architecture": "all",
+          "source": "lsb",
+          "source_version": "11.6"
+        },
+        {
+          "package": "x11-common",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "all",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "libxtst6",
+          "version": "2:1.2.5-1",
+          "architecture": "amd64",
+          "source": "libxtst",
+          "source_version": "2:1.2.5-1"
+        },
+        {
+          "package": "dbus-user-session",
+          "version": "1.16.2-2",
+          "architecture": "amd64",
+          "source": "dbus",
+          "source_version": "1.16.2-2"
+        },
+        {
+          "package": "libdconf1",
+          "version": "0.40.0-5",
+          "architecture": "amd64",
+          "source": "dconf",
+          "source_version": "0.40.0-5"
+        },
+        {
+          "package": "dconf-service",
+          "version": "0.40.0-5",
+          "architecture": "amd64",
+          "source": "dconf",
+          "source_version": "0.40.0-5"
+        },
+        {
+          "package": "dconf-gsettings-backend",
+          "version": "0.40.0-5",
+          "architecture": "amd64",
+          "source": "dconf",
+          "source_version": "0.40.0-5"
+        },
+        {
+          "package": "gsettings-desktop-schemas",
+          "version": "48.0-1",
+          "architecture": "all",
+          "source": "gsettings-desktop-schemas",
+          "source_version": "48.0-1"
+        },
+        {
+          "package": "at-spi2-core",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libreadline8t64",
+          "version": "8.2-6",
+          "architecture": "amd64",
+          "source": "readline",
+          "source_version": "8.2-6"
+        },
+        {
+          "package": "bc",
+          "version": "1.07.1-4",
+          "architecture": "amd64",
+          "source": "bc",
+          "source_version": "1.07.1-4"
+        },
+        {
+          "package": "libelf1t64",
+          "version": "0.192-4",
+          "architecture": "amd64",
+          "source": "elfutils",
+          "source_version": "0.192-4"
+        },
+        {
+          "package": "libdw1t64",
+          "version": "0.192-4",
+          "architecture": "amd64",
+          "source": "elfutils",
+          "source_version": "0.192-4"
+        },
+        {
+          "package": "bluez",
+          "version": "5.82-1.1",
+          "architecture": "amd64",
+          "source": "bluez",
+          "source_version": "5.82-1.1"
+        },
+        {
+          "package": "bubblewrap",
+          "version": "0.12.0-1~deb13u1",
+          "architecture": "amd64",
+          "source": "bubblewrap",
+          "source_version": "0.12.0-1~deb13u1"
+        },
+        {
+          "package": "busybox",
+          "version": "1:1.37.0-6+b9",
+          "architecture": "amd64",
+          "source": "busybox",
+          "source_version": "1:1.37.0-6"
+        },
+        {
+          "package": "libisl23",
+          "version": "0.27-1",
+          "architecture": "amd64",
+          "source": "isl",
+          "source_version": "0.27-1"
+        },
+        {
+          "package": "libmpfr6",
+          "version": "4.2.2-1",
+          "architecture": "amd64",
+          "source": "mpfr4",
+          "source_version": "4.2.2-1"
+        },
+        {
+          "package": "libmpc3",
+          "version": "1.3.1-1+b3",
+          "architecture": "amd64",
+          "source": "mpclib3",
+          "source_version": "1.3.1-1"
+        },
+        {
+          "package": "cpp-14-x86-64-linux-gnu",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "cpp-14",
+          "version": "14.2.0-19",
+          "architecture": "amd64",
+          "source": "gcc-14",
+          "source_version": "14.2.0-19"
+        },
+        {
+          "package": "cpp-x86-64-linux-gnu",
+          "version": "4:14.2.0-1",
+          "architecture": "amd64",
+          "source": "gcc-defaults",
+          "source_version": "1.220"
+        },
+        {
+          "package": "cpp",
+          "version": "4:14.2.0-1",
+          "architecture": "amd64",
+          "source": "gcc-defaults",
+          "source_version": "1.220"
+        },
+        {
+          "package": "libfreetype6",
+          "version": "2.13.3+dfsg-1+deb13u1",
+          "architecture": "amd64",
+          "source": "freetype",
+          "source_version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "package": "fonts-dejavu-mono",
+          "version": "2.37-8",
+          "architecture": "all",
+          "source": "fonts-dejavu",
+          "source_version": "2.37-8"
+        },
+        {
+          "package": "fonts-dejavu-core",
+          "version": "2.37-8",
+          "architecture": "all",
+          "source": "fonts-dejavu",
+          "source_version": "2.37-8"
+        },
+        {
+          "package": "libfontenc1",
+          "version": "1:1.1.8-1+b2",
+          "architecture": "amd64",
+          "source": "libfontenc",
+          "source_version": "1:1.1.8-1"
+        },
+        {
+          "package": "xfonts-encodings",
+          "version": "1:1.0.4-2.2",
+          "architecture": "all",
+          "source": "xfonts-encodings",
+          "source_version": "1:1.0.4-2.2"
+        },
+        {
+          "package": "xfonts-utils",
+          "version": "1:7.7+7",
+          "architecture": "amd64",
+          "source": "xfonts-utils",
+          "source_version": "1:7.7+7"
+        },
+        {
+          "package": "fonts-urw-base35",
+          "version": "20200910-8",
+          "architecture": "all",
+          "source": "fonts-urw-base35",
+          "source_version": "20200910-8"
+        },
+        {
+          "package": "fontconfig-config",
+          "version": "2.15.0-2.3",
+          "architecture": "amd64",
+          "source": "fontconfig",
+          "source_version": "2.15.0-2.3"
+        },
+        {
+          "package": "libfontconfig1",
+          "version": "2.15.0-2.3",
+          "architecture": "amd64",
+          "source": "fontconfig",
+          "source_version": "2.15.0-2.3"
+        },
+        {
+          "package": "libpixman-1-0",
+          "version": "0.44.0-3",
+          "architecture": "amd64",
+          "source": "pixman",
+          "source_version": "0.44.0-3"
+        },
+        {
+          "package": "libxcb-render0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-shm0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxrender1",
+          "version": "1:0.9.12-1",
+          "architecture": "amd64",
+          "source": "libxrender",
+          "source_version": "1:0.9.12-1"
+        },
+        {
+          "package": "libcairo2",
+          "version": "1.18.4-1+b1",
+          "architecture": "amd64",
+          "source": "cairo",
+          "source_version": "1.18.4-1"
+        },
+        {
+          "package": "libcairo-gobject2",
+          "version": "1.18.4-1+b1",
+          "architecture": "amd64",
+          "source": "cairo",
+          "source_version": "1.18.4-1"
+        },
+        {
+          "package": "libdav1d7",
+          "version": "1.5.1-1",
+          "architecture": "amd64",
+          "source": "dav1d",
+          "source_version": "1.5.1-1"
+        },
+        {
+          "package": "fontconfig",
+          "version": "2.15.0-2.3",
+          "architecture": "amd64",
+          "source": "fontconfig",
+          "source_version": "2.15.0-2.3"
+        },
+        {
+          "package": "libfribidi0",
+          "version": "1.0.16-1",
+          "architecture": "amd64",
+          "source": "fribidi",
+          "source_version": "1.0.16-1"
+        },
+        {
+          "package": "libgraphite2-3",
+          "version": "1.3.14-2+deb13u1",
+          "architecture": "amd64",
+          "source": "graphite2",
+          "source_version": "1.3.14-2+deb13u1"
+        },
+        {
+          "package": "libharfbuzz0b",
+          "version": "10.2.0-1+deb13u1",
+          "architecture": "amd64",
+          "source": "harfbuzz",
+          "source_version": "10.2.0-1+deb13u1"
+        },
+        {
+          "package": "libthai-data",
+          "version": "0.1.29-2",
+          "architecture": "all",
+          "source": "libthai",
+          "source_version": "0.1.29-2"
+        },
+        {
+          "package": "libdatrie1",
+          "version": "0.2.13-3+b1",
+          "architecture": "amd64",
+          "source": "libdatrie",
+          "source_version": "0.2.13-3"
+        },
+        {
+          "package": "libthai0",
+          "version": "0.1.29-2+b1",
+          "architecture": "amd64",
+          "source": "libthai",
+          "source_version": "0.1.29-2"
+        },
+        {
+          "package": "libpango-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "libpangoft2-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "libpangocairo-1.0-0",
+          "version": "1.56.3-1",
+          "architecture": "amd64",
+          "source": "pango1.0",
+          "source_version": "1.56.3-1"
+        },
+        {
+          "package": "librsvg2-2",
+          "version": "2.60.0+dfsg-1+deb13u1",
+          "architecture": "amd64",
+          "source": "librsvg",
+          "source_version": "2.60.0+dfsg-1+deb13u1"
+        },
+        {
+          "package": "librsvg2-common",
+          "version": "2.60.0+dfsg-1+deb13u1",
+          "architecture": "amd64",
+          "source": "librsvg",
+          "source_version": "2.60.0+dfsg-1+deb13u1"
+        },
+        {
+          "package": "fonts-quicksand",
+          "version": "0.2016-2.1",
+          "architecture": "all",
+          "source": "fonts-quicksand",
+          "source_version": "0.2016-2.1"
+        },
+        {
+          "package": "desktop-base",
+          "version": "13.0.4",
+          "architecture": "all",
+          "source": "desktop-base",
+          "source_version": "13.0.4"
+        },
+        {
+          "package": "libgpg-error0",
+          "version": "1.51-4",
+          "architecture": "amd64",
+          "source": "libgpg-error",
+          "source_version": "1.51-4"
+        },
+        {
+          "package": "libassuan9",
+          "version": "3.0.2-2",
+          "architecture": "amd64",
+          "source": "libassuan",
+          "source_version": "3.0.2-2"
+        },
+        {
+          "package": "libgcrypt20",
+          "version": "1.11.0-7+deb13u1",
+          "architecture": "amd64",
+          "source": "libgcrypt20",
+          "source_version": "1.11.0-7+deb13u1"
+        },
+        {
+          "package": "gpgconf",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "libksba8",
+          "version": "1.6.7-2+b1",
+          "architecture": "amd64",
+          "source": "libksba",
+          "source_version": "1.6.7-2"
+        },
+        {
+          "package": "libnpth0t64",
+          "version": "1.8-3",
+          "architecture": "amd64",
+          "source": "npth",
+          "source_version": "1.8-3"
+        },
+        {
+          "package": "dirmngr",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "libdevmapper1.02.1",
+          "version": "2:1.02.205-2",
+          "architecture": "amd64",
+          "source": "lvm2",
+          "source_version": "2.03.31-2"
+        },
+        {
+          "package": "dmsetup",
+          "version": "2:1.02.205-2",
+          "architecture": "amd64",
+          "source": "lvm2",
+          "source_version": "2.03.31-2"
+        },
+        {
+          "package": "dosfstools",
+          "version": "4.2-1.2",
+          "architecture": "amd64",
+          "source": "dosfstools",
+          "source_version": "4.2-1.2"
+        },
+        {
+          "package": "dracut-install",
+          "version": "106-6",
+          "architecture": "amd64",
+          "source": "dracut",
+          "source_version": "106-6"
+        },
+        {
+          "package": "e2fsprogs-l10n",
+          "version": "1.47.2-3",
+          "architecture": "all",
+          "source": "e2fsprogs",
+          "source_version": "1.47.2-3"
+        },
+        {
+          "package": "eject",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "enlightenment-data",
+          "version": "0.27.1-1",
+          "architecture": "all",
+          "source": "e17",
+          "source_version": "0.27.1-1"
+        },
+        {
+          "package": "libunwind8",
+          "version": "1.8.1-0.1",
+          "architecture": "amd64",
+          "source": "libunwind",
+          "source_version": "1.8.1-0.1"
+        },
+        {
+          "package": "libeina1t64",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libembryo-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libemile1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeet1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-con1t64",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-file1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeeze1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libx11-xcb1",
+          "version": "2:1.8.12-1",
+          "architecture": "amd64",
+          "source": "libx11",
+          "source_version": "2:1.8.12-1"
+        },
+        {
+          "package": "libxcomposite1",
+          "version": "1:0.4.6-1",
+          "architecture": "amd64",
+          "source": "libxcomposite",
+          "source_version": "1:0.4.6-1"
+        },
+        {
+          "package": "libxfixes3",
+          "version": "1:6.0.0-2+b4",
+          "architecture": "amd64",
+          "source": "libxfixes",
+          "source_version": "1:6.0.0-2"
+        },
+        {
+          "package": "libxcursor1",
+          "version": "1:1.2.3-1",
+          "architecture": "amd64",
+          "source": "libxcursor",
+          "source_version": "1:1.2.3-1"
+        },
+        {
+          "package": "libxdamage1",
+          "version": "1:1.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "libxdamage",
+          "source_version": "1:1.1.6-1"
+        },
+        {
+          "package": "libxinerama1",
+          "version": "2:1.1.4-3+b4",
+          "architecture": "amd64",
+          "source": "libxinerama",
+          "source_version": "2:1.1.4-3"
+        },
+        {
+          "package": "libxrandr2",
+          "version": "2:1.5.4-1+b3",
+          "architecture": "amd64",
+          "source": "libxrandr",
+          "source_version": "2:1.5.4-1"
+        },
+        {
+          "package": "libxss1",
+          "version": "1:1.2.3-1+b3",
+          "architecture": "amd64",
+          "source": "libxss",
+          "source_version": "1:1.2.3-1"
+        },
+        {
+          "package": "libecore-x1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libector1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libglvnd0",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libdrm-common",
+          "version": "2.4.124-2",
+          "architecture": "all",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libdrm2",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libwayland-server0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libdrm-amdgpu1",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libpciaccess0",
+          "version": "0.17-3+b3",
+          "architecture": "amd64",
+          "source": "libpciaccess",
+          "source_version": "0.17-3"
+        },
+        {
+          "package": "libdrm-intel1",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libedit2",
+          "version": "3.1-20250104-1",
+          "architecture": "amd64",
+          "source": "libedit",
+          "source_version": "3.1-20250104-1"
+        },
+        {
+          "package": "libz3-4",
+          "version": "4.13.3-1",
+          "architecture": "amd64",
+          "source": "z3",
+          "source_version": "4.13.3-1"
+        },
+        {
+          "package": "libllvm19",
+          "version": "1:19.1.7-3+b1",
+          "architecture": "amd64",
+          "source": "llvm-toolchain-19",
+          "source_version": "1:19.1.7-3"
+        },
+        {
+          "package": "libsensors-config",
+          "version": "1:3.6.2-2",
+          "architecture": "all",
+          "source": "lm-sensors",
+          "source_version": "1:3.6.2-2"
+        },
+        {
+          "package": "libsensors5",
+          "version": "1:3.6.2-2",
+          "architecture": "amd64",
+          "source": "lm-sensors",
+          "source_version": "1:3.6.2-2"
+        },
+        {
+          "package": "libxcb-dri3-0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-present0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-randr0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-sync1",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-xfixes0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxshmfence1",
+          "version": "1.3.3-1",
+          "architecture": "amd64",
+          "source": "libxshmfence",
+          "source_version": "1.3.3-1"
+        },
+        {
+          "package": "mesa-libgallium",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libgbm1",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libwayland-client0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libegl-mesa0",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libegl1",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libgles2",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libevas1-engines-x",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libxkbcommon0",
+          "version": "1.7.0-2",
+          "architecture": "amd64",
+          "source": "libxkbcommon",
+          "source_version": "1.7.0-2"
+        },
+        {
+          "package": "libecore-wl2-1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libwayland-egl1",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libxcb-xkb1",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxkbcommon-x11-0",
+          "version": "1.7.0-2",
+          "architecture": "amd64",
+          "source": "libxkbcommon",
+          "source_version": "1.7.0-2"
+        },
+        {
+          "package": "libevas1-engines-wayland",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevas1-engines-fb",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevas1-engines-drm",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libgif7",
+          "version": "5.2.2-1+deb13u1",
+          "architecture": "amd64",
+          "source": "giflib",
+          "source_version": "5.2.2-1+deb13u1"
+        },
+        {
+          "package": "libhwy1t64",
+          "version": "1.2.0-2+b2",
+          "architecture": "amd64",
+          "source": "highway",
+          "source_version": "1.2.0-2"
+        },
+        {
+          "package": "liblcms2-2",
+          "version": "2.16-2+deb13u2",
+          "architecture": "amd64",
+          "source": "lcms2",
+          "source_version": "2.16-2+deb13u2"
+        },
+        {
+          "package": "libjxl0.11",
+          "version": "0.11.2-0.1~deb13u3",
+          "architecture": "amd64",
+          "source": "jpeg-xl",
+          "source_version": "0.11.2-0.1~deb13u3"
+        },
+        {
+          "package": "liblua5.1-0",
+          "version": "5.1.5-11",
+          "architecture": "amd64",
+          "source": "lua5.1",
+          "source_version": "5.1.5-11"
+        },
+        {
+          "package": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2",
+          "architecture": "amd64",
+          "source": "openjpeg2",
+          "source_version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "package": "libunibreak6",
+          "version": "6.1-3",
+          "architecture": "amd64",
+          "source": "libunibreak",
+          "source_version": "6.1-3"
+        },
+        {
+          "package": "libwebpdemux2",
+          "version": "1.5.0-0.1",
+          "architecture": "amd64",
+          "source": "libwebp",
+          "source_version": "1.5.0-0.1"
+        },
+        {
+          "package": "libevas1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-input1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libevdev2",
+          "version": "1.13.4+dfsg-1",
+          "architecture": "amd64",
+          "source": "libevdev",
+          "source_version": "1.13.4+dfsg-1"
+        },
+        {
+          "package": "libmtdev1t64",
+          "version": "1.1.7-1",
+          "architecture": "amd64",
+          "source": "mtdev",
+          "source_version": "1.1.7-1"
+        },
+        {
+          "package": "libgudev-1.0-0",
+          "version": "238-6",
+          "architecture": "amd64",
+          "source": "libgudev",
+          "source_version": "238-6"
+        },
+        {
+          "package": "libwacom-common",
+          "version": "2.14.0-1",
+          "architecture": "all",
+          "source": "libwacom",
+          "source_version": "2.14.0-1"
+        },
+        {
+          "package": "libwacom9",
+          "version": "2.14.0-1",
+          "architecture": "amd64",
+          "source": "libwacom",
+          "source_version": "2.14.0-1"
+        },
+        {
+          "package": "libinput-bin",
+          "version": "1.28.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libinput",
+          "source_version": "1.28.1-1+deb13u1"
+        },
+        {
+          "package": "libinput10",
+          "version": "1.28.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libinput",
+          "source_version": "1.28.1-1+deb13u1"
+        },
+        {
+          "package": "libelput1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-drm2-1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-fb1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-ipc1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libefreet1a",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libeio1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libefreet-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-evas1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libecore-audio1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libatk1.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libatk-bridge2.0-0t64",
+          "version": "2.56.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "at-spi2-core",
+          "source_version": "2.56.2-1+deb13u2"
+        },
+        {
+          "package": "libcloudproviders0",
+          "version": "0.3.6-2",
+          "architecture": "amd64",
+          "source": "libcloudproviders",
+          "source_version": "0.3.6-2"
+        },
+        {
+          "package": "libcolord2",
+          "version": "1.4.7-3",
+          "architecture": "amd64",
+          "source": "colord",
+          "source_version": "1.4.7-3"
+        },
+        {
+          "package": "libavahi-common-data",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libavahi-common3",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libavahi-client3",
+          "version": "0.8-16",
+          "architecture": "amd64",
+          "source": "avahi",
+          "source_version": "0.8-16"
+        },
+        {
+          "package": "libcups2t64",
+          "version": "2.4.10-3+deb13u2",
+          "architecture": "amd64",
+          "source": "cups",
+          "source_version": "2.4.10-3+deb13u2"
+        },
+        {
+          "package": "libepoxy0",
+          "version": "1.5.10-2",
+          "architecture": "amd64",
+          "source": "libepoxy",
+          "source_version": "1.5.10-2"
+        },
+        {
+          "package": "libwayland-cursor0",
+          "version": "1.23.1-3",
+          "architecture": "amd64",
+          "source": "wayland",
+          "source_version": "1.23.1-3"
+        },
+        {
+          "package": "libgtk-3-common",
+          "version": "3.24.49-3",
+          "architecture": "all",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libgtk-3-0t64",
+          "version": "3.24.49-3",
+          "architecture": "amd64",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libltdl7",
+          "version": "2.5.4-4",
+          "architecture": "amd64",
+          "source": "libtool",
+          "source_version": "2.5.4-4"
+        },
+        {
+          "package": "libscim8v5",
+          "version": "1.4.18+git20211204-0.2+b4",
+          "architecture": "amd64",
+          "source": "scim",
+          "source_version": "1.4.18+git20211204-0.2"
+        },
+        {
+          "package": "libecore-imf1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libembryo1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libedje1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libedje-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libbluetooth3",
+          "version": "5.82-1.1",
+          "architecture": "amd64",
+          "source": "bluez",
+          "source_version": "5.82-1.1"
+        },
+        {
+          "package": "libelementary-data",
+          "version": "1.28.1-1",
+          "architecture": "all",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libcap2-bin",
+          "version": "1:2.75-10+deb13u1+b3",
+          "architecture": "amd64",
+          "source": "libcap2",
+          "source_version": "1:2.75-10+deb13u1"
+        },
+        {
+          "package": "libgstreamer1.0-0",
+          "version": "1.26.2-2",
+          "architecture": "amd64",
+          "source": "gstreamer1.0",
+          "source_version": "1.26.2-2"
+        },
+        {
+          "package": "liborc-0.4-0t64",
+          "version": "1:0.4.41-1",
+          "architecture": "amd64",
+          "source": "orc",
+          "source_version": "1:0.4.41-1"
+        },
+        {
+          "package": "iso-codes",
+          "version": "4.18.0-1",
+          "architecture": "all",
+          "source": "iso-codes",
+          "source_version": "4.18.0-1"
+        },
+        {
+          "package": "libgstreamer-plugins-base1.0-0",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libemotion1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb-client1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libethumb-client-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libelementary1",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libexif12",
+          "version": "0.6.25-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libexif",
+          "source_version": "0.6.25-1+deb13u1"
+        },
+        {
+          "package": "libasyncns0",
+          "version": "0.8-6+b5",
+          "architecture": "amd64",
+          "source": "libasyncns",
+          "source_version": "0.8-6"
+        },
+        {
+          "package": "libogg0",
+          "version": "1.3.5-3+b2",
+          "architecture": "amd64",
+          "source": "libogg",
+          "source_version": "1.3.5-3"
+        },
+        {
+          "package": "libflac14",
+          "version": "1.5.0+ds-2",
+          "architecture": "amd64",
+          "source": "flac",
+          "source_version": "1.5.0+ds-2"
+        },
+        {
+          "package": "libmp3lame0",
+          "version": "3.100-6+b3",
+          "architecture": "amd64",
+          "source": "lame",
+          "source_version": "3.100-6"
+        },
+        {
+          "package": "libmpg123-0t64",
+          "version": "1.32.10-1+deb13u1",
+          "architecture": "amd64",
+          "source": "mpg123",
+          "source_version": "1.32.10-1+deb13u1"
+        },
+        {
+          "package": "libopus0",
+          "version": "1.5.2-2",
+          "architecture": "amd64",
+          "source": "opus",
+          "source_version": "1.5.2-2"
+        },
+        {
+          "package": "libvorbis0a",
+          "version": "1.3.7-3",
+          "architecture": "amd64",
+          "source": "libvorbis",
+          "source_version": "1.3.7-3"
+        },
+        {
+          "package": "libvorbisenc2",
+          "version": "1.3.7-3",
+          "architecture": "amd64",
+          "source": "libvorbis",
+          "source_version": "1.3.7-3"
+        },
+        {
+          "package": "libsndfile1",
+          "version": "1.2.2-2+deb13u1",
+          "architecture": "amd64",
+          "source": "libsndfile",
+          "source_version": "1.2.2-2+deb13u1"
+        },
+        {
+          "package": "libpulse0",
+          "version": "17.0+dfsg1-2+b1",
+          "architecture": "amd64",
+          "source": "pulseaudio",
+          "source_version": "17.0+dfsg1-2"
+        },
+        {
+          "package": "enlightenment",
+          "version": "0.27.1-1",
+          "architecture": "amd64",
+          "source": "e17",
+          "source_version": "0.27.1-1"
+        },
+        {
+          "package": "exfatprogs",
+          "version": "1.2.9-1+deb13u1",
+          "architecture": "amd64",
+          "source": "exfatprogs",
+          "source_version": "1.2.9-1+deb13u1"
+        },
+        {
+          "package": "fonts-droid-fallback",
+          "version": "1:8.1.0r7-1~1.gbp36536b",
+          "architecture": "all",
+          "source": "fonts-android",
+          "source_version": "1:8.1.0r7-1~1.gbp36536b"
+        },
+        {
+          "package": "fonts-noto-mono",
+          "version": "20201225-2",
+          "architecture": "all",
+          "source": "fonts-noto",
+          "source_version": "20201225-2"
+        },
+        {
+          "package": "sgml-base",
+          "version": "1.31+nmu1",
+          "architecture": "all",
+          "source": "sgml-base",
+          "source_version": "1.31+nmu1"
+        },
+        {
+          "package": "xml-core",
+          "version": "0.19",
+          "architecture": "all",
+          "source": "xml-core",
+          "source_version": "0.19"
+        },
+        {
+          "package": "libduktape207",
+          "version": "2.7.0-2+b2",
+          "architecture": "amd64",
+          "source": "duktape",
+          "source_version": "2.7.0-2"
+        },
+        {
+          "package": "libpolkit-gobject-1-0",
+          "version": "126-2",
+          "architecture": "amd64",
+          "source": "policykit-1",
+          "source_version": "126-2"
+        },
+        {
+          "package": "libpolkit-agent-1-0",
+          "version": "126-2",
+          "architecture": "amd64",
+          "source": "policykit-1",
+          "source_version": "126-2"
+        },
+        {
+          "package": "polkitd",
+          "version": "126-2",
+          "architecture": "amd64",
+          "source": "policykit-1",
+          "source_version": "126-2"
+        },
+        {
+          "package": "libjson-glib-1.0-common",
+          "version": "1.10.6+ds-2",
+          "architecture": "all",
+          "source": "json-glib",
+          "source_version": "1.10.6+ds-2"
+        },
+        {
+          "package": "libjson-glib-1.0-0",
+          "version": "1.10.6+ds-2",
+          "architecture": "amd64",
+          "source": "json-glib",
+          "source_version": "1.10.6+ds-2"
+        },
+        {
+          "package": "libusb-1.0-0",
+          "version": "2:1.0.28-1",
+          "architecture": "amd64",
+          "source": "libusb-1.0",
+          "source_version": "2:1.0.28-1"
+        },
+        {
+          "package": "libgusb2",
+          "version": "0.4.9-1+b1",
+          "architecture": "amd64",
+          "source": "libgusb",
+          "source_version": "0.4.9-1"
+        },
+        {
+          "package": "libfprint-2-2",
+          "version": "1:1.94.9-1",
+          "architecture": "amd64",
+          "source": "libfprint",
+          "source_version": "1:1.94.9-1"
+        },
+        {
+          "package": "fprintd",
+          "version": "1.94.5-2",
+          "architecture": "amd64",
+          "source": "fprintd",
+          "source_version": "1.94.5-2"
+        },
+        {
+          "package": "libfuse3-4",
+          "version": "3.17.2-3",
+          "architecture": "amd64",
+          "source": "fuse3",
+          "source_version": "3.17.2-3"
+        },
+        {
+          "package": "fuse3",
+          "version": "3.17.2-3",
+          "architecture": "amd64",
+          "source": "fuse3",
+          "source_version": "3.17.2-3"
+        },
+        {
+          "package": "libproxy1v5",
+          "version": "0.5.9-1",
+          "architecture": "amd64",
+          "source": "libproxy",
+          "source_version": "0.5.9-1"
+        },
+        {
+          "package": "glib-networking-common",
+          "version": "2.80.1-1",
+          "architecture": "all",
+          "source": "glib-networking",
+          "source_version": "2.80.1-1"
+        },
+        {
+          "package": "glib-networking-services",
+          "version": "2.80.1-1",
+          "architecture": "amd64",
+          "source": "glib-networking",
+          "source_version": "2.80.1-1"
+        },
+        {
+          "package": "glib-networking",
+          "version": "2.80.1-1",
+          "architecture": "amd64",
+          "source": "glib-networking",
+          "source_version": "2.80.1-1"
+        },
+        {
+          "package": "gnome-accessibility-themes",
+          "version": "3.28-4",
+          "architecture": "all",
+          "source": "gnome-themes-extra",
+          "source_version": "3.28-4"
+        },
+        {
+          "package": "gnome-themes-extra-data",
+          "version": "3.28-4",
+          "architecture": "all",
+          "source": "gnome-themes-extra",
+          "source_version": "3.28-4"
+        },
+        {
+          "package": "gtk2-engines-pixbuf",
+          "version": "2.24.33-7",
+          "architecture": "amd64",
+          "source": "gtk+2.0",
+          "source_version": "2.24.33-7"
+        },
+        {
+          "package": "gnome-themes-extra",
+          "version": "3.28-4",
+          "architecture": "amd64",
+          "source": "gnome-themes-extra",
+          "source_version": "3.28-4"
+        },
+        {
+          "package": "gnupg-l10n",
+          "version": "2.4.7-21+deb13u1",
+          "architecture": "all",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "libsqlite3-0",
+          "version": "3.46.1-7+deb13u2",
+          "architecture": "amd64",
+          "source": "sqlite3",
+          "source_version": "3.46.1-7+deb13u2"
+        },
+        {
+          "package": "gpg",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "pinentry-curses",
+          "version": "1.3.1-2",
+          "architecture": "amd64",
+          "source": "pinentry",
+          "source_version": "1.3.1-2"
+        },
+        {
+          "package": "gpg-agent",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "gpgsm",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "gnupg",
+          "version": "2.4.7-21+deb13u1",
+          "architecture": "all",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "gpg-wks-client",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "gpgv",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        },
+        {
+          "package": "libcdparanoia0",
+          "version": "3.10.2+debian-14+b1",
+          "architecture": "amd64",
+          "source": "cdparanoia",
+          "source_version": "3.10.2+debian-14"
+        },
+        {
+          "package": "libtheoradec1",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libtheoraenc1",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libvisual-0.4-0",
+          "version": "0.4.2-2+b2",
+          "architecture": "amd64",
+          "source": "libvisual",
+          "source_version": "0.4.2-2"
+        },
+        {
+          "package": "gstreamer1.0-plugins-base",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libgpm2",
+          "version": "1.20.7-11+b2",
+          "architecture": "amd64",
+          "source": "gpm",
+          "source_version": "1.20.7-11"
+        },
+        {
+          "package": "libncurses6",
+          "version": "6.5+20250216-2",
+          "architecture": "amd64",
+          "source": "ncurses",
+          "source_version": "6.5+20250216-2"
+        },
+        {
+          "package": "libslang2",
+          "version": "2.3.3-5+b2",
+          "architecture": "amd64",
+          "source": "slang2",
+          "source_version": "2.3.3-5"
+        },
+        {
+          "package": "libaa1",
+          "version": "1.4p5-51.1+b1",
+          "architecture": "amd64",
+          "source": "aalib",
+          "source_version": "1.4p5-51.1"
+        },
+        {
+          "package": "libraw1394-11",
+          "version": "2.1.2-2+b2",
+          "architecture": "amd64",
+          "source": "libraw1394",
+          "source_version": "2.1.2-2"
+        },
+        {
+          "package": "libavc1394-0",
+          "version": "0.5.4-5+b2",
+          "architecture": "amd64",
+          "source": "libavc1394",
+          "source_version": "0.5.4-5"
+        },
+        {
+          "package": "libcaca0",
+          "version": "0.99.beta20-5+deb13u1",
+          "architecture": "amd64",
+          "source": "libcaca",
+          "source_version": "0.99.beta20-5+deb13u1"
+        },
+        {
+          "package": "libdv4t64",
+          "version": "1.0.0-17.1+b1",
+          "architecture": "amd64",
+          "source": "libdv",
+          "source_version": "1.0.0-17.1"
+        },
+        {
+          "package": "libiec61883-0",
+          "version": "1.2.0-7",
+          "architecture": "amd64",
+          "source": "libiec61883",
+          "source_version": "1.2.0-7"
+        },
+        {
+          "package": "libopencore-amrnb0",
+          "version": "0.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "opencore-amr",
+          "source_version": "0.1.6-1"
+        },
+        {
+          "package": "libopencore-amrwb0",
+          "version": "0.1.6-1+b2",
+          "architecture": "amd64",
+          "source": "opencore-amr",
+          "source_version": "0.1.6-1"
+        },
+        {
+          "package": "libspeex1",
+          "version": "1.2.1-3",
+          "architecture": "amd64",
+          "source": "speex",
+          "source_version": "1.2.1-3"
+        },
+        {
+          "package": "libtheora0",
+          "version": "1.2.0~alpha1+dfsg-6",
+          "architecture": "amd64",
+          "source": "libtheora",
+          "source_version": "1.2.0~alpha1+dfsg-6"
+        },
+        {
+          "package": "libshout3",
+          "version": "2.4.6-1+b3",
+          "architecture": "amd64",
+          "source": "libshout",
+          "source_version": "2.4.6-1"
+        },
+        {
+          "package": "libtag2",
+          "version": "2.0.2-2",
+          "architecture": "amd64",
+          "source": "taglib",
+          "source_version": "2.0.2-2"
+        },
+        {
+          "package": "libtwolame0",
+          "version": "0.4.0-2+b2",
+          "architecture": "amd64",
+          "source": "twolame",
+          "source_version": "0.4.0-2"
+        },
+        {
+          "package": "libv4lconvert0t64",
+          "version": "1.30.1-1",
+          "architecture": "amd64",
+          "source": "v4l-utils",
+          "source_version": "1.30.1-1"
+        },
+        {
+          "package": "libv4l-0t64",
+          "version": "1.30.1-1",
+          "architecture": "amd64",
+          "source": "v4l-utils",
+          "source_version": "1.30.1-1"
+        },
+        {
+          "package": "libvpx9",
+          "version": "1.15.0-2.1+deb13u1",
+          "architecture": "amd64",
+          "source": "libvpx",
+          "source_version": "1.15.0-2.1+deb13u1"
+        },
+        {
+          "package": "libwavpack1",
+          "version": "5.8.1-1",
+          "architecture": "amd64",
+          "source": "wavpack",
+          "source_version": "5.8.1-1"
+        },
+        {
+          "package": "libsoup-3.0-common",
+          "version": "3.6.5-3",
+          "architecture": "all",
+          "source": "libsoup3",
+          "source_version": "3.6.5-3"
+        },
+        {
+          "package": "libsoup-3.0-0",
+          "version": "3.6.5-3",
+          "architecture": "amd64",
+          "source": "libsoup3",
+          "source_version": "3.6.5-3"
+        },
+        {
+          "package": "gstreamer1.0-plugins-good",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-good1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "libxv1",
+          "version": "2:1.0.11-1.1+b3",
+          "architecture": "amd64",
+          "source": "libxv",
+          "source_version": "2:1.0.11-1.1"
+        },
+        {
+          "package": "gstreamer1.0-x",
+          "version": "1.26.2-1+deb13u2",
+          "architecture": "amd64",
+          "source": "gst-plugins-base1.0",
+          "source_version": "1.26.2-1+deb13u2"
+        },
+        {
+          "package": "initramfs-tools-bin",
+          "version": "0.148.4",
+          "architecture": "amd64",
+          "source": "initramfs-tools",
+          "source_version": "0.148.4"
+        },
+        {
+          "package": "libklibc",
+          "version": "2.0.14-1",
+          "architecture": "amd64",
+          "source": "klibc",
+          "source_version": "2.0.14-1"
+        },
+        {
+          "package": "klibc-utils",
+          "version": "2.0.14-1",
+          "architecture": "amd64",
+          "source": "klibc",
+          "source_version": "2.0.14-1"
+        },
+        {
+          "package": "initramfs-tools-core",
+          "version": "0.148.4",
+          "architecture": "all",
+          "source": "initramfs-tools",
+          "source_version": "0.148.4"
+        },
+        {
+          "package": "linux-base",
+          "version": "4.12.1",
+          "architecture": "all",
+          "source": "linux-base",
+          "source_version": "4.12.1"
+        },
+        {
+          "package": "initramfs-tools",
+          "version": "0.148.4",
+          "architecture": "all",
+          "source": "initramfs-tools",
+          "source_version": "0.148.4"
+        },
+        {
+          "package": "libabsl20240722",
+          "version": "20240722.0-4",
+          "architecture": "amd64",
+          "source": "abseil",
+          "source_version": "20240722.0-4"
+        },
+        {
+          "package": "libatasmart4",
+          "version": "0.19-5+b2",
+          "architecture": "amd64",
+          "source": "libatasmart",
+          "source_version": "0.19-5"
+        },
+        {
+          "package": "libayatana-ido3-0.4-0",
+          "version": "0.10.4-1",
+          "architecture": "amd64",
+          "source": "ayatana-ido",
+          "source_version": "0.10.4-1"
+        },
+        {
+          "package": "libayatana-indicator3-7",
+          "version": "0.9.4-1+b1",
+          "architecture": "amd64",
+          "source": "libayatana-indicator",
+          "source_version": "0.9.4-1"
+        },
+        {
+          "package": "libblockdev-utils3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libjson-c5",
+          "version": "0.18+ds-1",
+          "architecture": "amd64",
+          "source": "json-c",
+          "source_version": "0.18+ds-1"
+        },
+        {
+          "package": "libcryptsetup12",
+          "version": "2:2.7.5-2",
+          "architecture": "amd64",
+          "source": "cryptsetup",
+          "source_version": "2:2.7.5-2"
+        },
+        {
+          "package": "libnspr4",
+          "version": "2:4.36-1",
+          "architecture": "amd64",
+          "source": "nspr",
+          "source_version": "2:4.36-1"
+        },
+        {
+          "package": "libnss3",
+          "version": "2:3.110-1+deb13u5",
+          "architecture": "amd64",
+          "source": "nss",
+          "source_version": "2:3.110-1+deb13u5"
+        },
+        {
+          "package": "libgpgme11t64",
+          "version": "1.24.2-3",
+          "architecture": "amd64",
+          "source": "gpgme1.0",
+          "source_version": "1.24.2-3"
+        },
+        {
+          "package": "libvolume-key1",
+          "version": "0.3.12-9",
+          "architecture": "amd64",
+          "source": "volume-key",
+          "source_version": "0.3.12-9"
+        },
+        {
+          "package": "libblockdev-crypto3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-fs3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-loop3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libbytesize-common",
+          "version": "2.11-2",
+          "architecture": "all",
+          "source": "libbytesize",
+          "source_version": "2.11-2"
+        },
+        {
+          "package": "libbytesize1",
+          "version": "2.11-2",
+          "architecture": "amd64",
+          "source": "libbytesize",
+          "source_version": "2.11-2"
+        },
+        {
+          "package": "libblockdev-mdraid3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libnvme1t64",
+          "version": "1.13-2",
+          "architecture": "amd64",
+          "source": "libnvme",
+          "source_version": "1.13-2"
+        },
+        {
+          "package": "libblockdev-nvme3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libfdisk1",
+          "version": "2.41.5-0+deb13u1",
+          "architecture": "amd64",
+          "source": "util-linux",
+          "source_version": "2.41.5-0+deb13u1"
+        },
+        {
+          "package": "libblockdev-part3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev-swap3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libblockdev3",
+          "version": "3.3.0-2.1",
+          "architecture": "amd64",
+          "source": "libblockdev",
+          "source_version": "3.3.0-2.1"
+        },
+        {
+          "package": "libconfig++11",
+          "version": "1.7.3-2",
+          "architecture": "amd64",
+          "source": "libconfig",
+          "source_version": "1.7.3-2"
+        },
+        {
+          "package": "libjansson4",
+          "version": "2.14-2+b3",
+          "architecture": "amd64",
+          "source": "jansson",
+          "source_version": "2.14-2"
+        },
+        {
+          "package": "pci.ids",
+          "version": "0.0~2025.06.09-1",
+          "architecture": "all",
+          "source": "pci.ids",
+          "source_version": "0.0~2025.06.09-1"
+        },
+        {
+          "package": "usb.ids",
+          "version": "2025.07.26-1",
+          "architecture": "all",
+          "source": "usb.ids",
+          "source_version": "2025.07.26-1"
+        },
+        {
+          "package": "usbutils",
+          "version": "1:018-2",
+          "architecture": "amd64",
+          "source": "usbutils",
+          "source_version": "1:018-2"
+        },
+        {
+          "package": "libddcutil5",
+          "version": "2.2.0-2",
+          "architecture": "amd64",
+          "source": "ddcutil",
+          "source_version": "2.2.0-2"
+        },
+        {
+          "package": "libdrm-nouveau2",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libdrm-radeon1",
+          "version": "2.4.124-2",
+          "architecture": "amd64",
+          "source": "libdrm",
+          "source_version": "2.4.124-2"
+        },
+        {
+          "package": "libebur128-1",
+          "version": "1.2.6-1+b2",
+          "architecture": "amd64",
+          "source": "libebur128",
+          "source_version": "1.2.6-1"
+        },
+        {
+          "package": "libelementary-bin",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libgpgmepp6t64",
+          "version": "1.24.2-3",
+          "architecture": "amd64",
+          "source": "gpgme1.0",
+          "source_version": "1.24.2-3"
+        },
+        {
+          "package": "libpoppler147",
+          "version": "25.03.0-5+deb13u4",
+          "architecture": "amd64",
+          "source": "poppler",
+          "source_version": "25.03.0-5+deb13u4"
+        },
+        {
+          "package": "libpoppler-cpp2",
+          "version": "25.03.0-5+deb13u4",
+          "architecture": "amd64",
+          "source": "poppler",
+          "source_version": "25.03.0-5+deb13u4"
+        },
+        {
+          "package": "libraw23t64",
+          "version": "0.21.4-2+deb13u1",
+          "architecture": "amd64",
+          "source": "libraw",
+          "source_version": "0.21.4-2+deb13u1"
+        },
+        {
+          "package": "libgs-common",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "all",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libgs10-common",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "all",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libidn12",
+          "version": "1.43-1",
+          "architecture": "amd64",
+          "source": "libidn",
+          "source_version": "1.43-1"
+        },
+        {
+          "package": "libijs-0.35",
+          "version": "0.35-15.2",
+          "architecture": "amd64",
+          "source": "ijs",
+          "source_version": "0.35-15.2"
+        },
+        {
+          "package": "libjbig2dec0",
+          "version": "0.20-1+deb13u1",
+          "architecture": "amd64",
+          "source": "jbig2dec",
+          "source_version": "0.20-1+deb13u1"
+        },
+        {
+          "package": "libpaper2",
+          "version": "2.2.5-0.3+b2",
+          "architecture": "amd64",
+          "source": "libpaper",
+          "source_version": "2.2.5-0.3"
+        },
+        {
+          "package": "libice6",
+          "version": "2:1.1.1-1",
+          "architecture": "amd64",
+          "source": "libice",
+          "source_version": "2:1.1.1-1"
+        },
+        {
+          "package": "libsm6",
+          "version": "2:1.2.6-1",
+          "architecture": "amd64",
+          "source": "libsm",
+          "source_version": "2:1.2.6-1"
+        },
+        {
+          "package": "libxt6t64",
+          "version": "1:1.2.1-1.2+b2",
+          "architecture": "amd64",
+          "source": "libxt",
+          "source_version": "1:1.2.1-1.2"
+        },
+        {
+          "package": "libgs10",
+          "version": "10.05.1~dfsg-1+deb13u3",
+          "architecture": "amd64",
+          "source": "ghostscript",
+          "source_version": "10.05.1~dfsg-1+deb13u3"
+        },
+        {
+          "package": "libspectre1",
+          "version": "0.2.12-1+b2",
+          "architecture": "amd64",
+          "source": "libspectre",
+          "source_version": "0.2.12-1"
+        },
+        {
+          "package": "libevas-loaders",
+          "version": "1.28.1-1",
+          "architecture": "amd64",
+          "source": "efl",
+          "source_version": "1.28.1-1"
+        },
+        {
+          "package": "libsigc++-2.0-0v5",
+          "version": "2.12.1-3",
+          "architecture": "amd64",
+          "source": "libsigc++-2.0",
+          "source_version": "2.12.1-3"
+        },
+        {
+          "package": "libglibmm-2.4-1t64",
+          "version": "2.66.8-1",
+          "architecture": "amd64",
+          "source": "glibmm2.4",
+          "source_version": "2.66.8-1"
+        },
+        {
+          "package": "libxml++2.6-2v5",
+          "version": "2.42.3-2",
+          "architecture": "amd64",
+          "source": "libxml++2.6",
+          "source_version": "2.42.3-2"
+        },
+        {
+          "package": "libffado2",
+          "version": "2.4.9-2",
+          "architecture": "amd64",
+          "source": "libffado",
+          "source_version": "2.4.9-2"
+        },
+        {
+          "package": "libgdk-pixbuf2.0-bin",
+          "version": "2.42.12+dfsg-4+deb13u1",
+          "architecture": "amd64",
+          "source": "gdk-pixbuf",
+          "source_version": "2.42.12+dfsg-4+deb13u1"
+        },
+        {
+          "package": "libxcb-glx0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxxf86vm1",
+          "version": "1:1.1.4-1+b4",
+          "architecture": "amd64",
+          "source": "libxxf86vm",
+          "source_version": "1:1.1.4-1"
+        },
+        {
+          "package": "libvulkan1",
+          "version": "1.4.309.0-1",
+          "architecture": "amd64",
+          "source": "vulkan-loader",
+          "source_version": "1.4.309.0-1"
+        },
+        {
+          "package": "libgl1-mesa-dri",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libglx-mesa0",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libglx0",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libgl1",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libglib2.0-data",
+          "version": "2.84.4-3~deb13u5",
+          "architecture": "all",
+          "source": "glib2.0",
+          "source_version": "2.84.4-3~deb13u5"
+        },
+        {
+          "package": "libglib2.0-bin",
+          "version": "2.84.4-3~deb13u5",
+          "architecture": "amd64",
+          "source": "glib2.0",
+          "source_version": "2.84.4-3~deb13u5"
+        },
+        {
+          "package": "libopengl0",
+          "version": "1.7.0-1+b2",
+          "architecture": "amd64",
+          "source": "libglvnd",
+          "source_version": "1.7.0-1"
+        },
+        {
+          "package": "libglu1-mesa",
+          "version": "9.0.2-1.1+b3",
+          "architecture": "amd64",
+          "source": "libglu",
+          "source_version": "9.0.2-1.1"
+        },
+        {
+          "package": "libgpg-error-l10n",
+          "version": "1.51-4",
+          "architecture": "all",
+          "source": "libgpg-error",
+          "source_version": "1.51-4"
+        },
+        {
+          "package": "libgtk-3-bin",
+          "version": "3.24.49-3",
+          "architecture": "amd64",
+          "source": "gtk+3.0",
+          "source_version": "3.24.49-3"
+        },
+        {
+          "package": "libldap-common",
+          "version": "2.6.10+dfsg-1",
+          "architecture": "all",
+          "source": "openldap",
+          "source_version": "2.6.10+dfsg-1"
+        },
+        {
+          "package": "libxkbfile1",
+          "version": "1:1.1.0-1+b4",
+          "architecture": "amd64",
+          "source": "libxkbfile",
+          "source_version": "1:1.1.0-1"
+        },
+        {
+          "package": "libxmu6",
+          "version": "2:1.1.3-3+b4",
+          "architecture": "amd64",
+          "source": "libxmu",
+          "source_version": "2:1.1.3-3"
+        },
+        {
+          "package": "libxpm4",
+          "version": "1:3.5.17-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libxpm",
+          "source_version": "1:3.5.17-1+deb13u1"
+        },
+        {
+          "package": "libxaw7",
+          "version": "2:1.0.16-1",
+          "architecture": "amd64",
+          "source": "libxaw",
+          "source_version": "2:1.0.16-1"
+        },
+        {
+          "package": "x11-xkb-utils",
+          "version": "7.7+9",
+          "architecture": "amd64",
+          "source": "x11-xkb-utils",
+          "source_version": "7.7+9"
+        },
+        {
+          "package": "libxklavier16",
+          "version": "5.4-5+b2",
+          "architecture": "amd64",
+          "source": "libxklavier",
+          "source_version": "5.4-5"
+        },
+        {
+          "package": "liblightdm-gobject-1-0",
+          "version": "1.32.0-6+b2",
+          "architecture": "amd64",
+          "source": "lightdm",
+          "source_version": "1.32.0-6"
+        },
+        {
+          "package": "libserd-0-0",
+          "version": "0.32.4-1",
+          "architecture": "amd64",
+          "source": "serd",
+          "source_version": "0.32.4-1"
+        },
+        {
+          "package": "libzix-0-0",
+          "version": "0.6.2-1",
+          "architecture": "amd64",
+          "source": "zix",
+          "source_version": "0.6.2-1"
+        },
+        {
+          "package": "libsord-0-0",
+          "version": "0.16.18-1",
+          "architecture": "amd64",
+          "source": "sord",
+          "source_version": "0.16.18-1"
+        },
+        {
+          "package": "libsratom-0-0",
+          "version": "0.6.18-1",
+          "architecture": "amd64",
+          "source": "sratom",
+          "source_version": "0.6.18-1"
+        },
+        {
+          "package": "liblilv-0-0",
+          "version": "0.24.26-1",
+          "architecture": "amd64",
+          "source": "lilv",
+          "source_version": "0.24.26-1"
+        },
+        {
+          "package": "liblua5.4-0",
+          "version": "5.4.7-1+b2",
+          "architecture": "amd64",
+          "source": "lua5.4",
+          "source_version": "5.4.7-1"
+        },
+        {
+          "package": "libmysofa1",
+          "version": "1.3.3+dfsg-1",
+          "architecture": "amd64",
+          "source": "libmysofa",
+          "source_version": "1.3.3+dfsg-1"
+        },
+        {
+          "package": "libntfs-3g89t64",
+          "version": "1:2022.10.3-5+deb13u3",
+          "architecture": "amd64",
+          "source": "ntfs-3g",
+          "source_version": "1:2022.10.3-5+deb13u3"
+        },
+        {
+          "package": "libopenfec1",
+          "version": "1.4.2.11+dfsg-1",
+          "architecture": "amd64",
+          "source": "openfec",
+          "source_version": "1.4.2.11+dfsg-1"
+        },
+        {
+          "package": "libpackagekit-glib2-18",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "libpam-cap",
+          "version": "1:2.75-10+deb13u1+b3",
+          "architecture": "amd64",
+          "source": "libcap2",
+          "source_version": "1:2.75-10+deb13u1"
+        },
+        {
+          "package": "libpam-fprintd",
+          "version": "1.94.5-2",
+          "architecture": "amd64",
+          "source": "fprintd",
+          "source_version": "1.94.5-2"
+        },
+        {
+          "package": "libpaper-utils",
+          "version": "2.2.5-0.3+b2",
+          "architecture": "amd64",
+          "source": "libpaper",
+          "source_version": "2.2.5-0.3"
+        },
+        {
+          "package": "libparted2t64",
+          "version": "3.6-5",
+          "architecture": "amd64",
+          "source": "parted",
+          "source_version": "3.6-5"
+        },
+        {
+          "package": "libwebrtc-audio-processing-1-3",
+          "version": "1.3-3+b1",
+          "architecture": "amd64",
+          "source": "webrtc-audio-processing",
+          "source_version": "1.3-3"
+        },
+        {
+          "package": "libspa-0.2-modules",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libpipewire-0.3-0t64",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libpipewire-0.3-common",
+          "version": "1.4.2-1",
+          "architecture": "all",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libspeexdsp1",
+          "version": "1.2.1-3",
+          "architecture": "amd64",
+          "source": "speexdsp",
+          "source_version": "1.2.1-3"
+        },
+        {
+          "package": "libuv1t64",
+          "version": "1.50.0-2",
+          "architecture": "amd64",
+          "source": "libuv1",
+          "source_version": "1.50.0-2"
+        },
+        {
+          "package": "libroc0.4",
+          "version": "0.4.0+dfsg-5",
+          "architecture": "amd64",
+          "source": "roc-toolkit",
+          "source_version": "0.4.0+dfsg-5"
+        },
+        {
+          "package": "libpipewire-0.3-modules",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "libplymouth5",
+          "version": "24.004.60-5",
+          "architecture": "amd64",
+          "source": "plymouth",
+          "source_version": "24.004.60-5"
+        },
+        {
+          "package": "libsasl2-modules",
+          "version": "2.1.28+dfsg1-9",
+          "architecture": "amd64",
+          "source": "cyrus-sasl2",
+          "source_version": "2.1.28+dfsg1-9"
+        },
+        {
+          "package": "libudisks2-0",
+          "version": "2.10.1-12.1+deb13u2",
+          "architecture": "amd64",
+          "source": "udisks2",
+          "source_version": "2.10.1-12.1+deb13u2"
+        },
+        {
+          "package": "libwireplumber-0.5-0",
+          "version": "0.5.8-2",
+          "architecture": "amd64",
+          "source": "wireplumber",
+          "source_version": "0.5.8-2"
+        },
+        {
+          "package": "libxatracker2",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "libxcb-damage0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-dri2-0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-shape0",
+          "version": "1.17.0-2+b1",
+          "architecture": "amd64",
+          "source": "libxcb",
+          "source_version": "1.17.0-2"
+        },
+        {
+          "package": "libxcb-util1",
+          "version": "0.4.1-1",
+          "architecture": "amd64",
+          "source": "xcb-util",
+          "source_version": "0.4.1-1"
+        },
+        {
+          "package": "libxcvt0",
+          "version": "0.1.3-1",
+          "architecture": "amd64",
+          "source": "libxcvt",
+          "source_version": "0.1.3-1"
+        },
+        {
+          "package": "libxfont2",
+          "version": "1:2.0.6-1+deb13u1",
+          "architecture": "amd64",
+          "source": "libxfont",
+          "source_version": "1:2.0.6-1+deb13u1"
+        },
+        {
+          "package": "libxft2",
+          "version": "2.3.6-1+b4",
+          "architecture": "amd64",
+          "source": "xft",
+          "source_version": "2.3.6-1"
+        },
+        {
+          "package": "libxmuu1",
+          "version": "2:1.1.3-3+b4",
+          "architecture": "amd64",
+          "source": "libxmu",
+          "source_version": "2:1.1.3-3"
+        },
+        {
+          "package": "libxvmc1",
+          "version": "2:1.0.12-2+b3",
+          "architecture": "amd64",
+          "source": "libxvmc",
+          "source_version": "2:1.0.12-2"
+        },
+        {
+          "package": "libxxf86dga1",
+          "version": "2:1.1.5-1+b3",
+          "architecture": "amd64",
+          "source": "libxxf86dga",
+          "source_version": "2:1.1.5-1"
+        },
+        {
+          "package": "lightdm-gtk-greeter",
+          "version": "2.0.9-1",
+          "architecture": "amd64",
+          "source": "lightdm-gtk-greeter",
+          "source_version": "2.0.9-1"
+        },
+        {
+          "package": "lightdm",
+          "version": "1.32.0-6+b2",
+          "architecture": "amd64",
+          "source": "lightdm",
+          "source_version": "1.32.0-6"
+        },
+        {
+          "package": "luit",
+          "version": "2.0.20240910-1",
+          "architecture": "amd64",
+          "source": "luit",
+          "source_version": "2.0.20240910-1"
+        },
+        {
+          "package": "mesa-vulkan-drivers",
+          "version": "25.0.7-2+deb13u1",
+          "architecture": "amd64",
+          "source": "mesa",
+          "source_version": "25.0.7-2+deb13u1"
+        },
+        {
+          "package": "ntfs-3g",
+          "version": "1:2022.10.3-5+deb13u3",
+          "architecture": "amd64",
+          "source": "ntfs-3g",
+          "source_version": "1:2022.10.3-5+deb13u3"
+        },
+        {
+          "package": "packagekit",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "packagekit-tools",
+          "version": "1.3.1-1+deb13u1",
+          "architecture": "amd64",
+          "source": "packagekit",
+          "source_version": "1.3.1-1+deb13u1"
+        },
+        {
+          "package": "parted",
+          "version": "3.6-5",
+          "architecture": "amd64",
+          "source": "parted",
+          "source_version": "3.6-5"
+        },
+        {
+          "package": "pipewire-bin",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "pipewire",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "pipewire-alsa",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "pipewire-pulse",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "pipewire",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "plymouth",
+          "version": "24.004.60-5",
+          "architecture": "amd64",
+          "source": "plymouth",
+          "source_version": "24.004.60-5"
+        },
+        {
+          "package": "plymouth-label",
+          "version": "24.004.60-5",
+          "architecture": "amd64",
+          "source": "plymouth",
+          "source_version": "24.004.60-5"
+        },
+        {
+          "package": "psmisc",
+          "version": "23.7-2",
+          "architecture": "amd64",
+          "source": "psmisc",
+          "source_version": "23.7-2"
+        },
+        {
+          "package": "publicsuffix",
+          "version": "20250328.1952-0.1",
+          "architecture": "all",
+          "source": "publicsuffix",
+          "source_version": "20250328.1952-0.1"
+        },
+        {
+          "package": "rtkit",
+          "version": "0.13-5.1",
+          "architecture": "amd64",
+          "source": "rtkit",
+          "source_version": "0.13-5.1"
+        },
+        {
+          "package": "systemd-cryptsetup",
+          "version": "257.13-1~deb13u1",
+          "architecture": "amd64",
+          "source": "systemd",
+          "source_version": "257.13-1~deb13u1"
+        },
+        {
+          "package": "terminology-data",
+          "version": "1.14.0-1",
+          "architecture": "all",
+          "source": "terminology",
+          "source_version": "1.14.0-1"
+        },
+        {
+          "package": "terminology",
+          "version": "1.14.0-1",
+          "architecture": "amd64",
+          "source": "terminology",
+          "source_version": "1.14.0-1"
+        },
+        {
+          "package": "udisks2",
+          "version": "2.10.1-12.1+deb13u2",
+          "architecture": "amd64",
+          "source": "udisks2",
+          "source_version": "2.10.1-12.1+deb13u2"
+        },
+        {
+          "package": "wireplumber",
+          "version": "0.5.8-2",
+          "architecture": "amd64",
+          "source": "wireplumber",
+          "source_version": "0.5.8-2"
+        },
+        {
+          "package": "x11-apps",
+          "version": "7.7+11+b1",
+          "architecture": "amd64",
+          "source": "x11-apps",
+          "source_version": "7.7+11"
+        },
+        {
+          "package": "x11-session-utils",
+          "version": "7.7+6+b1",
+          "architecture": "amd64",
+          "source": "x11-session-utils",
+          "source_version": "7.7+6"
+        },
+        {
+          "package": "x11-utils",
+          "version": "7.7+7",
+          "architecture": "amd64",
+          "source": "x11-utils",
+          "source_version": "7.7+7"
+        },
+        {
+          "package": "x11-xserver-utils",
+          "version": "7.7+11",
+          "architecture": "amd64",
+          "source": "x11-xserver-utils",
+          "source_version": "7.7+11"
+        },
+        {
+          "package": "xauth",
+          "version": "1:1.1.2-1.1",
+          "architecture": "amd64",
+          "source": "xauth",
+          "source_version": "1:1.1.2-1.1"
+        },
+        {
+          "package": "xbitmaps",
+          "version": "1.1.1-2.2",
+          "architecture": "all",
+          "source": "xbitmaps",
+          "source_version": "1.1.1-2.2"
+        },
+        {
+          "package": "xcvt",
+          "version": "0.1.3-1",
+          "architecture": "amd64",
+          "source": "libxcvt",
+          "source_version": "0.1.3-1"
+        },
+        {
+          "package": "xdg-desktop-portal",
+          "version": "1.20.3+ds-1",
+          "architecture": "amd64",
+          "source": "xdg-desktop-portal",
+          "source_version": "1.20.3+ds-1"
+        },
+        {
+          "package": "xdg-desktop-portal-gtk",
+          "version": "1.15.3-1",
+          "architecture": "amd64",
+          "source": "xdg-desktop-portal-gtk",
+          "source_version": "1.15.3-1"
+        },
+        {
+          "package": "xdg-user-dirs",
+          "version": "0.18-2",
+          "architecture": "amd64",
+          "source": "xdg-user-dirs",
+          "source_version": "0.18-2"
+        },
+        {
+          "package": "xfonts-100dpi",
+          "version": "1:1.0.5",
+          "architecture": "all",
+          "source": "xfonts-100dpi",
+          "source_version": "1:1.0.5"
+        },
+        {
+          "package": "xfonts-75dpi",
+          "version": "1:1.0.5",
+          "architecture": "all",
+          "source": "xfonts-75dpi",
+          "source_version": "1:1.0.5"
+        },
+        {
+          "package": "xfonts-base",
+          "version": "1:1.0.5+nmu1",
+          "architecture": "all",
+          "source": "xfonts-base",
+          "source_version": "1:1.0.5+nmu1"
+        },
+        {
+          "package": "xfonts-scalable",
+          "version": "1:1.0.3-1.3",
+          "architecture": "all",
+          "source": "xfonts-scalable",
+          "source_version": "1:1.0.3-1.3"
+        },
+        {
+          "package": "xinit",
+          "version": "1.4.2-1",
+          "architecture": "amd64",
+          "source": "xinit",
+          "source_version": "1.4.2-1"
+        },
+        {
+          "package": "xserver-common",
+          "version": "2:21.1.16-1.3+deb13u4",
+          "architecture": "all",
+          "source": "xorg-server",
+          "source_version": "2:21.1.16-1.3+deb13u4"
+        },
+        {
+          "package": "xserver-xorg-core",
+          "version": "2:21.1.16-1.3+deb13u4",
+          "architecture": "amd64",
+          "source": "xorg-server",
+          "source_version": "2:21.1.16-1.3+deb13u4"
+        },
+        {
+          "package": "xserver-xorg-video-amdgpu",
+          "version": "23.0.0-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-amdgpu",
+          "source_version": "23.0.0-1"
+        },
+        {
+          "package": "xserver-xorg-video-radeon",
+          "version": "1:22.0.0-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-ati",
+          "source_version": "1:22.0.0-1"
+        },
+        {
+          "package": "xserver-xorg-video-ati",
+          "version": "1:22.0.0-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-ati",
+          "source_version": "1:22.0.0-1"
+        },
+        {
+          "package": "xserver-xorg-video-fbdev",
+          "version": "1:0.5.0-2",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-fbdev",
+          "source_version": "1:0.5.0-2"
+        },
+        {
+          "package": "xserver-xorg-video-nouveau",
+          "version": "1:1.0.18-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-nouveau",
+          "source_version": "1:1.0.18-1"
+        },
+        {
+          "package": "xserver-xorg-video-vesa",
+          "version": "1:2.6.0-2",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-vesa",
+          "source_version": "1:2.6.0-2"
+        },
+        {
+          "package": "xserver-xorg-video-vmware",
+          "version": "1:13.4.0-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-vmware",
+          "source_version": "1:13.4.0-1"
+        },
+        {
+          "package": "xserver-xorg-video-all",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "amd64",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "xserver-xorg-video-qxl",
+          "version": "0.1.6-1.1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-qxl",
+          "source_version": "0.1.6-1.1"
+        },
+        {
+          "package": "xserver-xorg-video-intel",
+          "version": "2:2.99.917+git20210115-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-video-intel",
+          "source_version": "2:2.99.917+git20210115-1"
+        },
+        {
+          "package": "xserver-xorg-input-libinput",
+          "version": "1.5.0-1",
+          "architecture": "amd64",
+          "source": "xserver-xorg-input-libinput",
+          "source_version": "1.5.0-1"
+        },
+        {
+          "package": "xserver-xorg-input-all",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "amd64",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "xserver-xorg-input-wacom",
+          "version": "1.2.3-1",
+          "architecture": "amd64",
+          "source": "xf86-input-wacom",
+          "source_version": "1.2.3-1"
+        },
+        {
+          "package": "xserver-xorg",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "amd64",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "xorg-docs-core",
+          "version": "1:1.7.3-1",
+          "architecture": "all",
+          "source": "xorg-docs",
+          "source_version": "1:1.7.3-1"
+        },
+        {
+          "package": "xorg",
+          "version": "1:7.7+24+deb13u1",
+          "architecture": "amd64",
+          "source": "xorg",
+          "source_version": "1:7.7+24+deb13u1"
+        },
+        {
+          "package": "xserver-xorg-legacy",
+          "version": "2:21.1.16-1.3+deb13u4",
+          "architecture": "amd64",
+          "source": "xorg-server",
+          "source_version": "2:21.1.16-1.3+deb13u4"
+        },
+        {
+          "package": "zstd",
+          "version": "1.5.7+dfsg-1",
+          "architecture": "amd64",
+          "source": "libzstd",
+          "source_version": "1.5.7+dfsg-1"
+        },
+        {
+          "package": "gnupg-utils",
+          "version": "2.4.7-21+deb13u1+b5",
+          "architecture": "amd64",
+          "source": "gnupg2",
+          "source_version": "2.4.7-21+deb13u1"
+        }
+      ],
+      "count": 603
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: AlpinEifyd alpine-spin-wallpapers
+Source: https://github.com/auzieman/AlpinEifyd/tree/c620268cb74937de63631f9d5b42c5ce4670bc42/aports/alpine-spin-wallpapers
+
+Files: alpine-midnight.svg alpine-violet.svg
+Copyright: 2026 AlpinE contributors
+License: CC0-1.0
+ The upstream LICENSE dedicates these wallpapers to the public domain under
+ CC0 1.0. See /usr/share/common-licenses/CC0-1.0 when available, or
+ https://creativecommons.org/publicdomain/zero/1.0/.
+
+Files: debian/*
+Copyright: 2026 Tabor Linux Forge contributors
+License: CC0-1.0
+ The packaging is dedicated to the public domain under CC0 1.0.

@@ -1,0 +1,17 @@
+# WebKit on A1222: performance goal (2026-11-28)
+
+The user's goal is a responsive modern browser that takes advantage of the A1222 P1022/e500v2 SPE CPU and its Polaris 11 RX 550, including GPU rendering/compositing and video acceleration where supported. Debian 8 WebKit packaging and X5000 sources are known-working references for build choices and dependency analysis, not the final performance target. Do not treat interpreter-only operation or software rendering as the finished browser.
+
+The current prepared WebKitGTK 2.54 SPE recipe has a C-loop/no-JIT baseline and explicitly disables JPEG XL, AVIF, speech synthesis and gamepad on powerpcspe. Record these as feature and performance debt, not proven hardware limitations. Its WebGL and GPU options require checking against the resolved CMake output and actual board behavior; defaults alone are not runtime evidence. The SPE JavaScript execution/JIT path, JavaScriptCore bytecode behavior, big-endian Skia pixel formats, GPU command/buffer endianness, GPU compositing and video decode all require separate measured verification.
+
+Use the archived Debian 8 source package and existing factory artifacts first, avoid unnecessary dependency builds, and preserve the existing graphics work. Browser acceptance should include real pages, JavaScript-heavy workloads, WebGL/compositing, video plus audio and observable frame rate/CPU use, on the actual board; use QEMU for compatible preliminary checks, not as evidence of RX 550 acceleration.
+
+## User-directed build discipline
+
+Before choosing a build or adding dependencies, inspect the applicable `dpkg` package records, Debian source metadata and `apt` dependency resolution; compare versions, architecture restrictions, configure choices and dependency ranges with Uncle Bob's Debian 8 source packaging and the retained X5000 recipes. Inventory already-built artifacts and installed packages before queuing a producer. Trace each additional dependency to the requested feature or build tool and use host/target architecture roles explicitly. Do not run autoconf. Do not run `make all` without first defining and reviewing its scope. Run focused preflights or specific build targets, then retain the exact logs and distinguish QEMU checks from board and GPU acceptance.
+
+## JavaScriptCore boundary check
+
+The retained 2.54 `OptionsJSCOnly.cmake` explicitly disables WebCore, WebKit, WebGL and WebGPU and requires ICU >= 70.1; its generic event loop avoids the optional GLib API path. In the retained WebKit factory audit indexes, target `libicu-dev`/`libicu76` 76.1-4 and host CMake, Ninja, Ruby, Perl, Python, gperf, bison, unifdef and ICU tools are indexed. Common WebKit CMake only requires gperf when WebCore is enabled. These index entries do not alone prove that a specific cross environment can install or coinstall them.
+
+The retained shared GCC 14.2 SPE compiler runs and reports `powerpc-linux-gnuspe`; with `-mcpu=8548` its preprocessor reports 32-bit pointers, big-endian, `__SPE__` and `__NO_FPRS__`. Its compiler search paths resolve libatomic and libstdc++. This is only a compiler metadata/preprocessor probe, not an engine compile, JavaScript execution or JIT validation. OpenJPEG is a full GTK package build-dependency, not a stated JSCOnly option dependency; do not use the full GTK closure as the JSC-only dependency list. Next derive the exact host/target inputs and a scoped configure preflight from the retained source and existing indexes, with explicit selected features and no autoconf or unrelated producer intake.

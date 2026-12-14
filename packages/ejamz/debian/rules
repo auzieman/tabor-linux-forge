@@ -1,0 +1,31 @@
+#!/usr/bin/make -f
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+include /usr/share/dpkg/default.mk
+export PKG_CONFIG = $(DEB_HOST_GNU_TYPE)-pkg-config
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	mkdir -p output
+	$(CC) -std=gnu11 -Wall -Wextra $(CPPFLAGS) $(CFLAGS) \
+	  $$($(PKG_CONFIG) --cflags elementary gstreamer-1.0 ecore-x) \
+	  src/ui/prototype.c -o output/ejamz $(LDFLAGS) \
+	  $$($(PKG_CONFIG) --libs elementary gstreamer-1.0 ecore-x)
+	python3 -m fontTools.varLib.instancer assets/fonts/Doto-variable.ttf \
+	  wght=800 ROND=0 -o output/EJamzLCD.ttf
+	edje_cc -fd output -id assets/skins/blue-steel/assets src/ui/player.edc output/player.edj
+
+override_dh_auto_install:
+	install -Dm755 output/ejamz debian/ejamz/usr/libexec/ejamz
+	install -Dm755 debian/ejamz.launcher debian/ejamz/usr/bin/ejamz
+	install -Dm644 debian/ejamz.desktop debian/ejamz/usr/share/applications/ejamz.desktop
+	install -Dm644 output/player.edj debian/ejamz/usr/share/ejamz/player.edj
+	install -Dm644 output/EJamzLCD.ttf debian/ejamz/usr/share/ejamz/EJamzLCD.ttf
+	install -Dm644 assets/fonts/OFL.txt debian/ejamz/usr/share/doc/ejamz/Doto-OFL.txt
+	cp -a LICENSES debian/ejamz/usr/share/doc/ejamz/
+
+override_dh_auto_test:
+	test -s output/ejamz
+	test -s output/player.edj
+	test -s output/EJamzLCD.ttf

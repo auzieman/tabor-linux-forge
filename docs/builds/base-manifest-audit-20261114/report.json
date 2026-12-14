@@ -1,0 +1,4189 @@
+{
+  "scope": "Installed-base manifest plus frozen Debian Essential/Required closure solved by native amd64 APT; reference package-role inventory, not SPE installability or complete installer udeb closure",
+  "manifest_sha256": "76e3c30b4db011330351a7c83fd7bebb28161f99b0a849e78fd2be69155c93ac",
+  "native_packages_sha256": "2272039eb57b1e9fef4552936d5224ebe251e46e83bd7d7e54236a168685ef23",
+  "target_archive": "archive/snapshots/base-20261114-008",
+  "seed_count": 28,
+  "required_count": 139,
+  "published_count": 116,
+  "gaps": [
+    {
+      "package": "cpio",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "cpio",
+      "reference_architecture": "amd64",
+      "reference_version": "2.15+dfsg-2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "dracut-install",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "dracut",
+      "reference_architecture": "amd64",
+      "reference_version": "106-6",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "gcc-14-base",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "gcc-14",
+      "reference_architecture": "amd64",
+      "reference_version": "14.2.0-19",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "hostname",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "hostname",
+      "reference_architecture": "amd64",
+      "reference_version": "3.25",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "initramfs-tools-bin",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "initramfs-tools",
+      "reference_architecture": "amd64",
+      "reference_version": "0.148.4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "klibc-utils",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "klibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.0.14-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libapparmor1",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "apparmor",
+      "reference_architecture": "amd64",
+      "reference_version": "4.1.0-1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-011-base-libraries-apparmor/receipt.json",
+          "file": "libapparmor1_4.1.0-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-apparmor/receipt.json",
+          "file": "libapparmor1_4.1.0-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libklibc",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "klibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.0.14-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libproc2-0",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "procps",
+      "reference_architecture": "amd64",
+      "reference_version": "2:4.0.4-9",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libseccomp2",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "libseccomp",
+      "reference_architecture": "amd64",
+      "reference_version": "2.6.0-2",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-026-base-libraries-libseccomp/receipt.json",
+          "file": "libseccomp2_2.6.0-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libseccomp/receipt.json",
+          "file": "libseccomp2_2.6.0-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libsemanage-common",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "libsemanage",
+      "reference_architecture": "all",
+      "reference_version": "3.8.1-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libsystemd-shared",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libsystemd-shared_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libsystemd-shared_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libsystemd0",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libsystemd0_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libsystemd0_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libtext-charwidth-perl",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "libtext-charwidth-perl",
+      "reference_architecture": "amd64",
+      "reference_version": "0.04-11+b4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libudev1",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libudev1_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libudev1_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "ncurses-base",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "ncurses",
+      "reference_architecture": "all",
+      "reference_version": "6.5+20250216-2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "procps",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "procps",
+      "reference_architecture": "amd64",
+      "reference_version": "2:4.0.4-9",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "sqv",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "rust-sequoia-sqv",
+      "reference_architecture": "amd64",
+      "reference_version": "1.3.0-3+b2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "systemd",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "systemd_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "systemd_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "systemd-sysv",
+      "explicit_seed": true,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "systemd-sysv_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "systemd-sysv_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "sysvinit-utils",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "sysvinit",
+      "reference_architecture": "amd64",
+      "reference_version": "3.14-4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "tzdata",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "tzdata",
+      "reference_architecture": "all",
+      "reference_version": "2026c-0+deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/debian-tzdata-510/receipt.json",
+          "file": "tzdata_2026c-0+deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-tzdata-102/receipt.json",
+          "file": "tzdata_2026c-0+deb13u1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "udev",
+      "explicit_seed": true,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "udev_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "udev_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "package": "adduser",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "adduser",
+      "reference_architecture": "all",
+      "reference_version": "3.152",
+      "published_version": "3.152",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "adduser_3.152_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-adduser-510/receipt.json",
+          "file": "adduser_3.152_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-adduser-101/receipt.json",
+          "file": "adduser_3.152+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "apt",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "apt",
+      "reference_architecture": "amd64",
+      "reference_version": "3.0.3",
+      "published_version": "3.0.3",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-apt/receipt.json",
+          "file": "apt_3.0.3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "base-files",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "base-files",
+      "reference_architecture": "amd64",
+      "reference_version": "13.8+deb13u7",
+      "published_version": "13.8+deb13u7",
+      "retained": [
+        {
+          "receipt": "work/debian-base-files-001/receipt.json",
+          "file": "base-files_13.8+deb13u7+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-007-desktop-services-base-files/receipt.json",
+          "file": "base-files_13.8+deb13u7_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-base-files/receipt.json",
+          "file": "base-files_13.8+deb13u7_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-base-files-510/receipt.json",
+          "file": "base-files_13.8+deb13u7_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "base-passwd",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "base-passwd",
+      "reference_architecture": "amd64",
+      "reference_version": "3.6.7",
+      "published_version": "3.6.7",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-base-passwd/receipt.json",
+          "file": "base-passwd_3.6.7_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-017-desktop-services-base-passwd/receipt.json",
+          "file": "base-passwd_3.6.7_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "bash",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "bash",
+      "reference_architecture": "amd64",
+      "reference_version": "5.2.37-2+b10",
+      "published_version": "5.2.37-2",
+      "retained": [
+        {
+          "receipt": "work/port-workstation-20261111-005-desktop-services-bash/receipt.json",
+          "file": "bash_5.2.37-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-bash-510/receipt.json",
+          "file": "bash_5.2.37-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-bash/receipt.json",
+          "file": "bash_5.2.37-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "bsdutils",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "1:2.41.5-0+deb13u1",
+      "published_version": "1:2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "bsdutils_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "ca-certificates",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "ca-certificates",
+      "reference_architecture": "all",
+      "reference_version": "20250419",
+      "published_version": "20250419+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/debian-ca-certificates-102/receipt.json",
+          "file": "ca-certificates_20250419+deb13u1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-ca-certificates-510/receipt.json",
+          "file": "ca-certificates_20250419+deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "ca-certificates_20250419+deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "coreutils",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "coreutils",
+      "reference_architecture": "amd64",
+      "reference_version": "9.7-3",
+      "published_version": "9.7-3",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-desktop-services-coreutils/receipt.json",
+          "file": "coreutils_9.7-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-coreutils/receipt.json",
+          "file": "coreutils_9.7-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "cpio",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "cpio",
+      "reference_architecture": "amd64",
+      "reference_version": "2.15+dfsg-2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "dash",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "dash",
+      "reference_architecture": "amd64",
+      "reference_version": "0.5.12-12",
+      "published_version": "0.5.12-12",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-007-desktop-services-dash/receipt.json",
+          "file": "dash_0.5.12-12_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-dash/receipt.json",
+          "file": "dash_0.5.12-12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-dash-510/receipt.json",
+          "file": "dash_0.5.12-12_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-dash-002/receipt.json",
+          "file": "dash_0.5.12-12+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-qualification-20261111-008-desktop-services-dash/receipt.json",
+          "file": "dash_0.5.12-12_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "debconf",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "debconf",
+      "reference_architecture": "all",
+      "reference_version": "1.5.91",
+      "published_version": "1.5.91",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "debconf_1.5.91_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-debconf-510/receipt.json",
+          "file": "debconf_1.5.91_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-debconf-003/receipt.json",
+          "file": "debconf_1.5.91+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "debian-archive-keyring",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "debian-archive-keyring",
+      "reference_architecture": "all",
+      "reference_version": "2025.1",
+      "published_version": "2025.1",
+      "retained": [
+        {
+          "receipt": "work/debian-debian-archive-keyring-102/receipt.json",
+          "file": "debian-archive-keyring_2025.1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "debian-archive-keyring_2025.1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-debian-archive-keyring-510/receipt.json",
+          "file": "debian-archive-keyring_2025.1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "debianutils",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "debianutils",
+      "reference_architecture": "amd64",
+      "reference_version": "5.23.2",
+      "published_version": "5.23.2",
+      "retained": [
+        {
+          "receipt": "work/debian-debianutils-510/receipt.json",
+          "file": "debianutils_5.23.2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-debianutils/receipt.json",
+          "file": "debianutils_5.23.2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-debianutils/receipt.json",
+          "file": "debianutils_5.23.2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-debianutils-003/receipt.json",
+          "file": "debianutils_5.23.2+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "dhcpcd-base",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "dhcpcd",
+      "reference_architecture": "amd64",
+      "reference_version": "1:10.1.0-11+deb13u4",
+      "published_version": "1:10.1.0-11+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-dhcpcd/receipt.json",
+          "file": "dhcpcd-base_10.1.0-11+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "diffutils",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "diffutils",
+      "reference_architecture": "amd64",
+      "reference_version": "1:3.10-4",
+      "published_version": "1:3.10-4",
+      "retained": [
+        {
+          "receipt": "work/debian-diffutils-002/receipt.json",
+          "file": "diffutils_3.10-4+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-diffutils/receipt.json",
+          "file": "diffutils_3.10-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-diffutils-510/receipt.json",
+          "file": "diffutils_3.10-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-diffutils/receipt.json",
+          "file": "diffutils_3.10-4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "dpkg",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "dpkg",
+      "reference_architecture": "amd64",
+      "reference_version": "1.22.22",
+      "published_version": "1.22.22",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-dpkg/receipt.json",
+          "file": "dpkg_1.22.22_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/sbuild-ready-20261102-003-dpkg/receipt.json",
+          "file": "dpkg_1.22.22_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "dracut-install",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "dracut",
+      "reference_architecture": "amd64",
+      "reference_version": "106-6",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "e2fsprogs",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "e2fsprogs",
+      "reference_architecture": "amd64",
+      "reference_version": "1.47.2-3+b12",
+      "published_version": "1.47.2-3+b12",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+          "file": "e2fsprogs_1.47.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+          "file": "e2fsprogs_1.47.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+          "file": "e2fsprogs_1.47.2-3+b12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "findutils",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "findutils",
+      "reference_architecture": "amd64",
+      "reference_version": "4.10.0-3",
+      "published_version": "4.10.0-3",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-findutils/receipt.json",
+          "file": "findutils_4.10.0-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-findutils-540/receipt.json",
+          "file": "findutils_4.10.0-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-findutils/receipt.json",
+          "file": "findutils_4.10.0-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "gcc-14-base",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "gcc-14",
+      "reference_architecture": "amd64",
+      "reference_version": "14.2.0-19",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "gpgv",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "gnupg2",
+      "reference_architecture": "amd64",
+      "reference_version": "2.4.7-21+deb13u1+b5",
+      "published_version": "2.4.7-21+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-base-init-20261114-010-desktop-services-gnupg2/receipt.json",
+          "file": "gpgv_2.4.7-21+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "grep",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "grep",
+      "reference_architecture": "amd64",
+      "reference_version": "3.11-4",
+      "published_version": "3.11-4",
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-grep/receipt.json",
+          "file": "grep_3.11-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-grep-520/receipt.json",
+          "file": "grep_3.11-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-grep/receipt.json",
+          "file": "grep_3.11-4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "gzip",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "gzip",
+      "reference_architecture": "amd64",
+      "reference_version": "1.13-1+deb13u1",
+      "published_version": "1.13-1+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/debian-gzip-004/receipt.json",
+          "file": "gzip_1.13-1+deb13u1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-gzip/receipt.json",
+          "file": "gzip_1.13-1+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-gzip/receipt.json",
+          "file": "gzip_1.13-1+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gzip-510/receipt.json",
+          "file": "gzip_1.13-1+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gzip-003/receipt.json",
+          "file": "gzip_1.13-1+deb13u1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "hostname",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "hostname",
+      "reference_architecture": "amd64",
+      "reference_version": "3.25",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "ifupdown",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "ifupdown",
+      "reference_architecture": "amd64",
+      "reference_version": "0.8.44+deb13u1",
+      "published_version": "0.8.44+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ifupdown/receipt.json",
+          "file": "ifupdown_0.8.44+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "init-system-helpers",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "init-system-helpers",
+      "reference_architecture": "all",
+      "reference_version": "1.69~deb13u1",
+      "published_version": "1.69~deb13u1",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "init-system-helpers_1.69~deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-init-system-helpers-002/receipt.json",
+          "file": "init-system-helpers_1.69~deb13u1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-init-system-helpers-510/receipt.json",
+          "file": "init-system-helpers_1.69~deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-init-system-helpers-005/receipt.json",
+          "file": "init-system-helpers_1.69~deb13u1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "initramfs-tools",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "initramfs-tools",
+      "reference_architecture": "all",
+      "reference_version": "0.148.4",
+      "published_version": "0.148.4",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "initramfs-tools_0.148.4_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "initramfs-tools-bin",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "initramfs-tools",
+      "reference_architecture": "amd64",
+      "reference_version": "0.148.4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "initramfs-tools-core",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "initramfs-tools",
+      "reference_architecture": "all",
+      "reference_version": "0.148.4",
+      "published_version": "0.148.4",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "initramfs-tools-core_0.148.4_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "iproute2",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "iproute2",
+      "reference_architecture": "amd64",
+      "reference_version": "6.15.0-1",
+      "published_version": "6.15.0-1",
+      "retained": [
+        {
+          "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-iproute2/receipt.json",
+          "file": "iproute2_6.15.0-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "klibc-utils",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "klibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.0.14-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "kmod",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "kmod",
+      "reference_architecture": "amd64",
+      "reference_version": "34.2-2",
+      "published_version": "34.2-2",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-013-desktop-services-kmod/receipt.json",
+          "file": "kmod_34.2-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-kmod/receipt.json",
+          "file": "kmod_34.2-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "less",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "less",
+      "reference_architecture": "amd64",
+      "reference_version": "668-1",
+      "published_version": "668-1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-less/receipt.json",
+          "file": "less_668-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libacl1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "acl",
+      "reference_architecture": "amd64",
+      "reference_version": "2.3.2-2+b1",
+      "published_version": "2.3.2-2+b1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-020-binary-rebuilds-acl/receipt.json",
+          "file": "libacl1_2.3.2-2+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-acl-401/receipt.json",
+          "file": "libacl1_2.3.2-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-acl/receipt.json",
+          "file": "libacl1_2.3.2-2+b1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-acl-503/receipt.json",
+          "file": "libacl1_2.3.2-2+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libapparmor1",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "apparmor",
+      "reference_architecture": "amd64",
+      "reference_version": "4.1.0-1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-011-base-libraries-apparmor/receipt.json",
+          "file": "libapparmor1_4.1.0-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-apparmor/receipt.json",
+          "file": "libapparmor1_4.1.0-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libapt-pkg7.0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "apt",
+      "reference_architecture": "amd64",
+      "reference_version": "3.0.3",
+      "published_version": "3.0.3",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-apt/receipt.json",
+          "file": "libapt-pkg7.0_3.0.3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libattr1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "attr",
+      "reference_architecture": "amd64",
+      "reference_version": "1:2.5.2-3",
+      "published_version": "1:2.5.2-3",
+      "retained": [
+        {
+          "receipt": "work/port-qualification-20261111-008-desktop-services-attr/receipt.json",
+          "file": "libattr1_2.5.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-attr-001/receipt.json",
+          "file": "libattr1_2.5.2-3+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-attr/receipt.json",
+          "file": "libattr1_2.5.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-007-desktop-services-attr/receipt.json",
+          "file": "libattr1_2.5.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-attr-401/receipt.json",
+          "file": "libattr1_2.5.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libaudit-common",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "audit",
+      "reference_architecture": "all",
+      "reference_version": "1:4.0.2-2+deb13u1",
+      "published_version": "1:4.0.2-2+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-002/receipt.json",
+          "file": "libaudit-common_4.0.2-2+deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libaudit1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "audit",
+      "reference_architecture": "amd64",
+      "reference_version": "1:4.0.2-2+deb13u1",
+      "published_version": "1:4.0.2-2+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-018-base-libraries-audit/receipt.json",
+          "file": "libaudit1_4.0.2-2+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-audit/receipt.json",
+          "file": "libaudit1_4.0.2-2+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libblkid1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-003-base-libraries-util-linux/receipt.json",
+          "file": "libblkid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-util-linux/receipt.json",
+          "file": "libblkid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "libblkid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libblkid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libblkid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libbpf1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libbpf",
+      "reference_architecture": "amd64",
+      "reference_version": "1:1.5.0-3",
+      "published_version": "1:1.5.0-3",
+      "retained": [
+        {
+          "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-libbpf/receipt.json",
+          "file": "libbpf1_1.5.0-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libbsd0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libbsd",
+      "reference_architecture": "amd64",
+      "reference_version": "0.12.2-2",
+      "published_version": "0.12.2-2",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-libbsd/receipt.json",
+          "file": "libbsd0_0.12.2-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libbsd-540/receipt.json",
+          "file": "libbsd0_0.12.2-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libbsd/receipt.json",
+          "file": "libbsd0_0.12.2-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libbz2-1.0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "bzip2",
+      "reference_architecture": "amd64",
+      "reference_version": "1.0.8-6",
+      "published_version": "1.0.8-6",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-bzip2/receipt.json",
+          "file": "libbz2-1.0_1.0.8-6_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-bzip2-503/receipt.json",
+          "file": "libbz2-1.0_1.0.8-6_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-bzip2/receipt.json",
+          "file": "libbz2-1.0_1.0.8-6_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libc-bin",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "glibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41-12+deb13u4",
+      "published_version": "2.41-12+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-glibc/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-402/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-004/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4+tabor1~stage2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-401/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-003/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4+tabor1~stage2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/glibc-return-address-20261114-002/receipt.json",
+          "file": "libc-bin_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "afecee0618122281ac79161c740c771789cb4bec1346e50d432e538cafef17ac"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libc-l10n",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "glibc",
+      "reference_architecture": "all",
+      "reference_version": "2.41-12+deb13u4",
+      "published_version": "2.41-12+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "libc-l10n_2.41-12+deb13u4_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libc6",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "glibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41-12+deb13u4",
+      "published_version": "2.41-12+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-base-runtime-producers-20261114-002-desktop-services-glibc/receipt.json",
+          "file": "libc6_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-402/receipt.json",
+          "file": "libc6_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-004/receipt.json",
+          "file": "libc6_2.41-12+deb13u4+tabor1~stage2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-401/receipt.json",
+          "file": "libc6_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-glibc-003/receipt.json",
+          "file": "libc6_2.41-12+deb13u4+tabor1~stage2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/glibc-return-address-20261114-002/receipt.json",
+          "file": "libc6_2.41-12+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "afecee0618122281ac79161c740c771789cb4bec1346e50d432e538cafef17ac"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcap-ng0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libcap-ng",
+      "reference_architecture": "amd64",
+      "reference_version": "0.8.5-4+b1",
+      "published_version": "0.8.5-4+b1",
+      "retained": [
+        {
+          "receipt": "work/debian-libcap-ng-503/receipt.json",
+          "file": "libcap-ng0_0.8.5-4+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libcap-ng-002/receipt.json",
+          "file": "libcap-ng0_0.8.5-4+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libcap-ng/receipt.json",
+          "file": "libcap-ng0_0.8.5-4+b1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-provider-recheck-20261111-011-base-libraries-libcap-ng/receipt.json",
+          "file": "libcap-ng0_0.8.5-4+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libcap-ng-501/receipt.json",
+          "file": "libcap-ng0_0.8.5-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcap2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libcap2",
+      "reference_architecture": "amd64",
+      "reference_version": "1:2.75-10+deb13u1+b3",
+      "published_version": "1:2.75-10+deb13u1+b3",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-binary-rebuilds-libcap2/receipt.json",
+          "file": "libcap2_2.75-10+deb13u1+b3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-libcap2/receipt.json",
+          "file": "libcap2_2.75-10+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc14-header-libcap2-20261113-001/receipt.json",
+          "file": "libcap2_2.75-10+deb13u1+b3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcap2-bin",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libcap2",
+      "reference_architecture": "amd64",
+      "reference_version": "1:2.75-10+deb13u1+b3",
+      "published_version": "1:2.75-10+deb13u1+b3",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-binary-rebuilds-libcap2/receipt.json",
+          "file": "libcap2-bin_2.75-10+deb13u1+b3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-libcap2/receipt.json",
+          "file": "libcap2-bin_2.75-10+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc14-header-libcap2-20261113-001/receipt.json",
+          "file": "libcap2-bin_2.75-10+deb13u1+b3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcbor0.10",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libcbor",
+      "reference_architecture": "amd64",
+      "reference_version": "0.10.2-2",
+      "published_version": "0.10.2-2",
+      "retained": [
+        {
+          "receipt": "work/port-netinstall-base-20261113-002-desktop-services-libcbor/receipt.json",
+          "file": "libcbor0.10_0.10.2-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcom-err2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "e2fsprogs",
+      "reference_architecture": "amd64",
+      "reference_version": "1.47.2-3+b12",
+      "published_version": "1.47.2-3+b12",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+          "file": "libcom-err2_1.47.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+          "file": "libcom-err2_1.47.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+          "file": "libcom-err2_1.47.2-3+b12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libcrypt1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libxcrypt",
+      "reference_architecture": "amd64",
+      "reference_version": "1:4.4.38-1",
+      "published_version": "1:4.4.38-1",
+      "retained": [
+        {
+          "receipt": "work/debian-libxcrypt-401/receipt.json",
+          "file": "libcrypt1_4.4.38-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libxcrypt/receipt.json",
+          "file": "libcrypt1_4.4.38-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-libxcrypt/receipt.json",
+          "file": "libcrypt1_4.4.38-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libdb5.3t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "db5.3",
+      "reference_architecture": "amd64",
+      "reference_version": "5.3.28+dfsg2-9",
+      "published_version": "5.3.28+dfsg2-9",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261103-001-base-libraries-db5.3/receipt.json",
+          "file": "libdb5.3t64_5.3.28+dfsg2-9_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-failure-retry-20261113-002-desktop-services-db5.3/receipt.json",
+          "file": "libdb5.3t64_5.3.28+dfsg2-9_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libdebconfclient0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "cdebconf",
+      "reference_architecture": "amd64",
+      "reference_version": "0.280",
+      "published_version": "0.280",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-cdebconf/receipt.json",
+          "file": "libdebconfclient0_0.280_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-017-desktop-services-cdebconf/receipt.json",
+          "file": "libdebconfclient0_0.280_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libedit2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libedit",
+      "reference_architecture": "amd64",
+      "reference_version": "3.1-20250104-1",
+      "published_version": "3.1-20250104-1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-desktop-services-libedit/receipt.json",
+          "file": "libedit2_3.1-20250104-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libelf1t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "elfutils",
+      "reference_architecture": "amd64",
+      "reference_version": "0.192-4",
+      "published_version": "0.192-4",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-elfutils/receipt.json",
+          "file": "libelf1t64_0.192-4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-010-base-libraries-elfutils/receipt.json",
+          "file": "libelf1t64_0.192-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libext2fs2t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "e2fsprogs",
+      "reference_architecture": "amd64",
+      "reference_version": "1.47.2-3+b12",
+      "published_version": "1.47.2-3+b12",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+          "file": "libext2fs2t64_1.47.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+          "file": "libext2fs2t64_1.47.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+          "file": "libext2fs2t64_1.47.2-3+b12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libfido2-1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libfido2",
+      "reference_architecture": "amd64",
+      "reference_version": "1.15.0-1+b1",
+      "published_version": "1.15.0-1",
+      "retained": [
+        {
+          "receipt": "work/port-netinstall-base-20261113-002-desktop-services-libfido2/receipt.json",
+          "file": "libfido2-1_1.15.0-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libgcc-s1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "gcc-14",
+      "reference_architecture": "amd64",
+      "reference_version": "14.2.0-19",
+      "published_version": "14.2.0+spe2",
+      "retained": [
+        {
+          "receipt": "work/gcc14-final-runtime-20261114-001/receipt.json",
+          "file": "libgcc-s1_14.2.0+spe1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc-runtime-package-002/receipt.json",
+          "file": "libgcc-s1_8.5.0+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc14-final-runtime-20261114-002/receipt.json",
+          "file": "libgcc-s1_14.2.0+spe2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc-runtime-package-003/receipt.json",
+          "file": "libgcc-s1_8.5.0+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libgcrypt20",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libgcrypt20",
+      "reference_architecture": "amd64",
+      "reference_version": "1.11.0-7+deb13u1",
+      "published_version": "1.11.0-7+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libgcrypt20/receipt.json",
+          "file": "libgcrypt20_1.11.0-7+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-013-base-libraries-libgcrypt20/receipt.json",
+          "file": "libgcrypt20_1.11.0-7+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libgmp10",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "gmp",
+      "reference_architecture": "amd64",
+      "reference_version": "2:6.3.0+dfsg-3",
+      "published_version": "2:6.3.0+dfsg-3",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-gmp/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gmp-506/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-gmp/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gmp-301/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gmp-503/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-gmp-505/receipt.json",
+          "file": "libgmp10_6.3.0+dfsg-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libgpg-error0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libgpg-error",
+      "reference_architecture": "amd64",
+      "reference_version": "1.51-4",
+      "published_version": "1.51-4",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libgpg-error/receipt.json",
+          "file": "libgpg-error0_1.51-4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261104-013-base-libraries-libgpg-error/receipt.json",
+          "file": "libgpg-error0_1.51-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libgssapi-krb5-2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "krb5",
+      "reference_architecture": "amd64",
+      "reference_version": "1.21.3-5+deb13u1",
+      "published_version": "1.21.3-5+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-core-fallout-20261111-015-desktop-services-krb5/receipt.json",
+          "file": "libgssapi-krb5-2_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-krb5/receipt.json",
+          "file": "libgssapi-krb5-2_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libhogweed6t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "nettle",
+      "reference_architecture": "amd64",
+      "reference_version": "3.10.1-1",
+      "published_version": "3.10.1-1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-004-base-libraries-nettle/receipt.json",
+          "file": "libhogweed6t64_3.10.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-nettle/receipt.json",
+          "file": "libhogweed6t64_3.10.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libk5crypto3",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "krb5",
+      "reference_architecture": "amd64",
+      "reference_version": "1.21.3-5+deb13u1",
+      "published_version": "1.21.3-5+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-core-fallout-20261111-015-desktop-services-krb5/receipt.json",
+          "file": "libk5crypto3_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-krb5/receipt.json",
+          "file": "libk5crypto3_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libkeyutils1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "keyutils",
+      "reference_architecture": "amd64",
+      "reference_version": "1.6.3-6",
+      "published_version": "1.6.3-6",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-012-base-libraries-keyutils/receipt.json",
+          "file": "libkeyutils1_1.6.3-6_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-keyutils/receipt.json",
+          "file": "libkeyutils1_1.6.3-6_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libklibc",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "klibc",
+      "reference_architecture": "amd64",
+      "reference_version": "2.0.14-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libkmod2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "kmod",
+      "reference_architecture": "amd64",
+      "reference_version": "34.2-2",
+      "published_version": "34.2-2",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-013-desktop-services-kmod/receipt.json",
+          "file": "libkmod2_34.2-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-kmod/receipt.json",
+          "file": "libkmod2_34.2-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libkrb5-3",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "krb5",
+      "reference_architecture": "amd64",
+      "reference_version": "1.21.3-5+deb13u1",
+      "published_version": "1.21.3-5+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-core-fallout-20261111-015-desktop-services-krb5/receipt.json",
+          "file": "libkrb5-3_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-krb5/receipt.json",
+          "file": "libkrb5-3_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libkrb5support0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "krb5",
+      "reference_architecture": "amd64",
+      "reference_version": "1.21.3-5+deb13u1",
+      "published_version": "1.21.3-5+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-core-fallout-20261111-015-desktop-services-krb5/receipt.json",
+          "file": "libkrb5support0_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-krb5/receipt.json",
+          "file": "libkrb5support0_1.21.3-5+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "liblastlog2-2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-003-base-libraries-util-linux/receipt.json",
+          "file": "liblastlog2-2_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-util-linux/receipt.json",
+          "file": "liblastlog2-2_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "liblastlog2-2_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "liblastlog2-2_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "liblastlog2-2_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "liblz4-1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "lz4",
+      "reference_architecture": "amd64",
+      "reference_version": "1.10.0-4",
+      "published_version": "1.10.0-4",
+      "retained": [
+        {
+          "receipt": "work/debian-lz4-508/receipt.json",
+          "file": "liblz4-1_1.10.0-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-lz4/receipt.json",
+          "file": "liblz4-1_1.10.0-4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-lz4/receipt.json",
+          "file": "liblz4-1_1.10.0-4_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "liblzma5",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "xz-utils",
+      "reference_architecture": "amd64",
+      "reference_version": "5.8.1-1+deb13u1",
+      "published_version": "5.8.1-1+deb13u2",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-xz-utils/receipt.json",
+          "file": "liblzma5_5.8.1-1+deb13u2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xz-utils/receipt.json",
+          "file": "liblzma5_5.8.1-1+deb13u2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-xz-utils-504/receipt.json",
+          "file": "liblzma5_5.8.1-1+deb13u2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libmd0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libmd",
+      "reference_architecture": "amd64",
+      "reference_version": "1.1.0-2+b1",
+      "published_version": "1.1.0-2+b1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-020-binary-rebuilds-libmd/receipt.json",
+          "file": "libmd0_1.1.0-2+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libmd-501/receipt.json",
+          "file": "libmd0_1.1.0-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libmd-005/receipt.json",
+          "file": "libmd0_1.1.0-2+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libmd-002/receipt.json",
+          "file": "libmd0_1.1.0-2+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libmd-503/receipt.json",
+          "file": "libmd0_1.1.0-2+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libmd-006/receipt.json",
+          "file": "libmd0_1.1.0-2+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-libmd/receipt.json",
+          "file": "libmd0_1.1.0-2+b1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libmnl0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libmnl",
+      "reference_architecture": "amd64",
+      "reference_version": "1.0.5-3",
+      "published_version": "1.0.5-3",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-013-base-libraries-libmnl/receipt.json",
+          "file": "libmnl0_1.0.5-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libmnl/receipt.json",
+          "file": "libmnl0_1.0.5-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libmount1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-003-base-libraries-util-linux/receipt.json",
+          "file": "libmount1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-util-linux/receipt.json",
+          "file": "libmount1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "libmount1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libmount1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libmount1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libncursesw6",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "ncurses",
+      "reference_architecture": "amd64",
+      "reference_version": "6.5+20250216-2",
+      "published_version": "6.5+20250216-2",
+      "retained": [
+        {
+          "receipt": "work/debian-ncurses-509/receipt.json",
+          "file": "libncursesw6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-ncurses/receipt.json",
+          "file": "libncursesw6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ncurses/receipt.json",
+          "file": "libncursesw6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libnettle8t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "nettle",
+      "reference_architecture": "amd64",
+      "reference_version": "3.10.1-1",
+      "published_version": "3.10.1-1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-004-base-libraries-nettle/receipt.json",
+          "file": "libnettle8t64_3.10.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-nettle/receipt.json",
+          "file": "libnettle8t64_3.10.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libpam-modules",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "pam",
+      "reference_architecture": "amd64",
+      "reference_version": "1.7.0-5",
+      "published_version": "1.7.0-5",
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-pam/receipt.json",
+          "file": "libpam-modules_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-pam/receipt.json",
+          "file": "libpam-modules_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-pam/receipt.json",
+          "file": "libpam-modules_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-pam/receipt.json",
+          "file": "libpam-modules_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libpam-modules-bin",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "pam",
+      "reference_architecture": "amd64",
+      "reference_version": "1.7.0-5",
+      "published_version": "1.7.0-5",
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-pam/receipt.json",
+          "file": "libpam-modules-bin_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-pam/receipt.json",
+          "file": "libpam-modules-bin_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-pam/receipt.json",
+          "file": "libpam-modules-bin_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-pam/receipt.json",
+          "file": "libpam-modules-bin_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libpam-runtime",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "pam",
+      "reference_architecture": "all",
+      "reference_version": "1.7.0-5",
+      "published_version": "1.7.0-5",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "libpam-runtime_1.7.0-5_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libpam0g",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "pam",
+      "reference_architecture": "amd64",
+      "reference_version": "1.7.0-5",
+      "published_version": "1.7.0-5",
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-pam/receipt.json",
+          "file": "libpam0g_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-desktop-services-pam/receipt.json",
+          "file": "libpam0g_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-pam/receipt.json",
+          "file": "libpam0g_1.7.0-5_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-pam/receipt.json",
+          "file": "libpam0g_1.7.0-5_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libpcre2-8-0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "pcre2",
+      "reference_architecture": "amd64",
+      "reference_version": "10.46-1~deb13u2",
+      "published_version": "10.46-1~deb13u3",
+      "retained": [
+        {
+          "receipt": "work/port-qualification-20261111-008-desktop-services-pcre2/receipt.json",
+          "file": "libpcre2-8-0_10.46-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-pcre2-502/receipt.json",
+          "file": "libpcre2-8-0_10.46-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-007-desktop-services-pcre2/receipt.json",
+          "file": "libpcre2-8-0_10.46-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-pcre2/receipt.json",
+          "file": "libpcre2-8-0_10.46-1~deb13u3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-pcre2-001/receipt.json",
+          "file": "libpcre2-8-0_10.46-1~deb13u3+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libproc2-0",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "procps",
+      "reference_architecture": "amd64",
+      "reference_version": "2:4.0.4-9",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libseccomp2",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "libseccomp",
+      "reference_architecture": "amd64",
+      "reference_version": "2.6.0-2",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-boot-media-20261111-026-base-libraries-libseccomp/receipt.json",
+          "file": "libseccomp2_2.6.0-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libseccomp/receipt.json",
+          "file": "libseccomp2_2.6.0-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libselinux1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libselinux",
+      "reference_architecture": "amd64",
+      "reference_version": "3.8.1-1",
+      "published_version": "3.8.1-1",
+      "retained": [
+        {
+          "receipt": "work/debian-libselinux-520/receipt.json",
+          "file": "libselinux1_3.8.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libselinux/receipt.json",
+          "file": "libselinux1_3.8.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261103-002-base-libraries-libselinux/receipt.json",
+          "file": "libselinux1_3.8.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libsemanage-common",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "libsemanage",
+      "reference_architecture": "all",
+      "reference_version": "3.8.1-1",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libsemanage2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libsemanage",
+      "reference_architecture": "amd64",
+      "reference_version": "3.8.1-1",
+      "published_version": "3.8.1-1",
+      "retained": [
+        {
+          "receipt": "work/port-base-init-20261114-008-desktop-services-libsemanage/receipt.json",
+          "file": "libsemanage2_3.8.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libsepol2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libsepol",
+      "reference_architecture": "amd64",
+      "reference_version": "3.8.1-1",
+      "published_version": "3.8.1-1",
+      "retained": [
+        {
+          "receipt": "work/debian-libsepol-502/receipt.json",
+          "file": "libsepol2_3.8.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-007-desktop-services-libsepol/receipt.json",
+          "file": "libsepol2_3.8.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-qualification-20261111-008-desktop-services-libsepol/receipt.json",
+          "file": "libsepol2_3.8.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libsepol-001/receipt.json",
+          "file": "libsepol2_3.8.1-1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libsepol/receipt.json",
+          "file": "libsepol2_3.8.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libsmartcols1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-003-base-libraries-util-linux/receipt.json",
+          "file": "libsmartcols1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-util-linux/receipt.json",
+          "file": "libsmartcols1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "libsmartcols1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libsmartcols1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libsmartcols1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libsqlite3-0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "sqlite3",
+      "reference_architecture": "amd64",
+      "reference_version": "3.46.1-7+deb13u2",
+      "published_version": "3.46.1-7+deb13u2",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-sqlite3/receipt.json",
+          "file": "libsqlite3-0_3.46.1-7+deb13u2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-pipeline-20261103-002-base-libraries-sqlite3/receipt.json",
+          "file": "libsqlite3-0_3.46.1-7+deb13u2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libss2",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "e2fsprogs",
+      "reference_architecture": "amd64",
+      "reference_version": "1.47.2-3+b12",
+      "published_version": "1.47.2-3+b12",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+          "file": "libss2_1.47.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+          "file": "libss2_1.47.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+          "file": "libss2_1.47.2-3+b12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libssl3t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "openssl",
+      "reference_architecture": "amd64",
+      "reference_version": "3.5.7-1~deb13u2",
+      "published_version": "3.5.7-1~deb13u3",
+      "retained": [
+        {
+          "receipt": "work/sbuild-openssl-005/receipt.json",
+          "file": "libssl3t64_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-zero-regs-consumers-20261113-004-desktop-services-openssl/receipt.json",
+          "file": "libssl3t64_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libstdc++6",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "gcc-14",
+      "reference_architecture": "amd64",
+      "reference_version": "14.2.0-19",
+      "published_version": "14.2.0+spe2",
+      "retained": [
+        {
+          "receipt": "work/gcc14-final-runtime-20261114-001/receipt.json",
+          "file": "libstdc++6_14.2.0+spe1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc-runtime-package-002/receipt.json",
+          "file": "libstdc++6_8.5.0+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc14-final-runtime-20261114-002/receipt.json",
+          "file": "libstdc++6_14.2.0+spe2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc-runtime-package-003/receipt.json",
+          "file": "libstdc++6_8.5.0+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libsystemd-shared",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libsystemd-shared_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libsystemd-shared_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libsystemd0",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libsystemd0_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libsystemd0_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libtext-charwidth-perl",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "libtext-charwidth-perl",
+      "reference_architecture": "amd64",
+      "reference_version": "0.04-11+b4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "libtext-wrapi18n-perl",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libtext-wrapi18n-perl",
+      "reference_architecture": "all",
+      "reference_version": "0.06-10",
+      "published_version": "0.06-10",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "libtext-wrapi18n-perl_0.06-10_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libtinfo6",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "ncurses",
+      "reference_architecture": "amd64",
+      "reference_version": "6.5+20250216-2",
+      "published_version": "6.5+20250216-2",
+      "retained": [
+        {
+          "receipt": "work/debian-ncurses-509/receipt.json",
+          "file": "libtinfo6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-ncurses/receipt.json",
+          "file": "libtinfo6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ncurses/receipt.json",
+          "file": "libtinfo6_6.5+20250216-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libtirpc-common",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libtirpc",
+      "reference_architecture": "all",
+      "reference_version": "1.3.6+ds-1",
+      "published_version": "1.3.6+ds-1",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "libtirpc-common_1.3.6+ds-1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libtirpc3t64",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libtirpc",
+      "reference_architecture": "amd64",
+      "reference_version": "1.3.6+ds-1",
+      "published_version": "1.3.6+ds-1",
+      "retained": [
+        {
+          "receipt": "work/port-core-fallout-20261111-015-desktop-services-libtirpc/receipt.json",
+          "file": "libtirpc3t64_1.3.6+ds-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-libtirpc/receipt.json",
+          "file": "libtirpc3t64_1.3.6+ds-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libudev1",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "libudev1_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "libudev1_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libuuid1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-003-base-libraries-util-linux/receipt.json",
+          "file": "libuuid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-qualification-20261104-002-base-libraries-util-linux/receipt.json",
+          "file": "libuuid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "libuuid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libuuid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-util-linux/receipt.json",
+          "file": "libuuid1_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "libwrap0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "tcp-wrappers",
+      "reference_architecture": "amd64",
+      "reference_version": "7.6.q-36",
+      "published_version": "7.6.q-36",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-tcp-wrappers/receipt.json",
+          "file": "libwrap0_7.6.q-36_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-broad-core-20261111-016-desktop-services-tcp-wrappers/receipt.json",
+          "file": "libwrap0_7.6.q-36_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libwtmpdb0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "wtmpdb",
+      "reference_architecture": "amd64",
+      "reference_version": "0.73.0-3+deb13u1",
+      "published_version": "0.73.0-3+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-base-blockers-20261114-001-desktop-services-wtmpdb/receipt.json",
+          "file": "libwtmpdb0_0.73.0-3+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libxtables12",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "iptables",
+      "reference_architecture": "amd64",
+      "reference_version": "1.8.11-2",
+      "published_version": "1.8.11-2",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-013-base-libraries-iptables/receipt.json",
+          "file": "libxtables12_1.8.11-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-iptables/receipt.json",
+          "file": "libxtables12_1.8.11-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libxxhash0",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "xxhash",
+      "reference_architecture": "amd64",
+      "reference_version": "0.8.3-2",
+      "published_version": "0.8.3-2",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xxhash/receipt.json",
+          "file": "libxxhash0_0.8.3-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-xxhash-505/receipt.json",
+          "file": "libxxhash0_0.8.3-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-boot-media-20261111-026-desktop-services-xxhash/receipt.json",
+          "file": "libxxhash0_0.8.3-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "libzstd1",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "libzstd",
+      "reference_architecture": "amd64",
+      "reference_version": "1.5.7+dfsg-1",
+      "published_version": "1.5.7+dfsg-1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-libzstd/receipt.json",
+          "file": "libzstd1_1.5.7+dfsg-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-libzstd-509/receipt.json",
+          "file": "libzstd1_1.5.7+dfsg-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-provider-recheck-20261111-011-desktop-services-libzstd/receipt.json",
+          "file": "libzstd1_1.5.7+dfsg-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "linux-base",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "linux-base",
+      "reference_architecture": "all",
+      "reference_version": "4.12.1",
+      "published_version": "4.12.1",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "linux-base_4.12.1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "locales",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "glibc",
+      "reference_architecture": "all",
+      "reference_version": "2.41-12+deb13u4",
+      "published_version": "2.41-12+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "locales_2.41-12+deb13u4_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "login",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "published_version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "login_4.16.0-2+really2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "login.defs",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "shadow",
+      "reference_architecture": "all",
+      "reference_version": "1:4.17.4-2",
+      "published_version": "1:4.17.4-2",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-002/receipt.json",
+          "file": "login.defs_4.17.4-2_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "logsave",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "e2fsprogs",
+      "reference_architecture": "amd64",
+      "reference_version": "1.47.2-3+b12",
+      "published_version": "1.47.2-3+b12",
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+          "file": "logsave_1.47.2-3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+          "file": "logsave_1.47.2-3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json",
+          "file": "logsave_1.47.2-3+b12_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "mawk",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "mawk",
+      "reference_architecture": "amd64",
+      "reference_version": "1.3.4.20250131-1",
+      "published_version": "1.3.4.20250131-1",
+      "retained": [
+        {
+          "receipt": "work/debian-mawk-510/receipt.json",
+          "file": "mawk_1.3.4.20250131-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-mawk-002/receipt.json",
+          "file": "mawk_1.3.4.20250131-1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-mawk/receipt.json",
+          "file": "mawk_1.3.4.20250131-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-mawk/receipt.json",
+          "file": "mawk_1.3.4.20250131-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "mount",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "mount_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "nano",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "nano",
+      "reference_architecture": "amd64",
+      "reference_version": "8.4-1+deb13u1",
+      "published_version": "8.4-1+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-netinstall-base-20261113-002-desktop-services-nano/receipt.json",
+          "file": "nano_8.4-1+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "ncurses-base",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "ncurses",
+      "reference_architecture": "all",
+      "reference_version": "6.5+20250216-2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "ncurses-bin",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "ncurses",
+      "reference_architecture": "amd64",
+      "reference_version": "6.5+20250216-2",
+      "published_version": "6.5+20250216-2",
+      "retained": [
+        {
+          "receipt": "work/debian-ncurses-509/receipt.json",
+          "file": "ncurses-bin_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-boot-media-20261111-025-desktop-services-ncurses/receipt.json",
+          "file": "ncurses-bin_6.5+20250216-2_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ncurses/receipt.json",
+          "file": "ncurses-bin_6.5+20250216-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "openssh-client",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "openssh",
+      "reference_architecture": "amd64",
+      "reference_version": "1:10.0p1-7+deb13u4",
+      "published_version": "1:10.0p1-7+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-base-blockers-20261114-001-desktop-services-openssh/receipt.json",
+          "file": "openssh-client_10.0p1-7+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "openssh-server",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "openssh",
+      "reference_architecture": "amd64",
+      "reference_version": "1:10.0p1-7+deb13u4",
+      "published_version": "1:10.0p1-7+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-base-blockers-20261114-001-desktop-services-openssh/receipt.json",
+          "file": "openssh-server_10.0p1-7+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "openssh-sftp-server",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "openssh",
+      "reference_architecture": "amd64",
+      "reference_version": "1:10.0p1-7+deb13u4",
+      "published_version": "1:10.0p1-7+deb13u4",
+      "retained": [
+        {
+          "receipt": "work/port-base-blockers-20261114-001-desktop-services-openssh/receipt.json",
+          "file": "openssh-sftp-server_10.0p1-7+deb13u4_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "openssl",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "openssl",
+      "reference_architecture": "amd64",
+      "reference_version": "3.5.7-1~deb13u2",
+      "published_version": "3.5.7-1~deb13u3",
+      "retained": [
+        {
+          "receipt": "work/sbuild-openssl-005/receipt.json",
+          "file": "openssl_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-zero-regs-consumers-20261113-004-desktop-services-openssl/receipt.json",
+          "file": "openssl_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "openssl",
+      "reference_architecture": "amd64",
+      "reference_version": "3.5.7-1~deb13u2",
+      "published_version": "3.5.7-1~deb13u3",
+      "retained": [
+        {
+          "receipt": "work/sbuild-openssl-005/receipt.json",
+          "file": "openssl-provider-legacy_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-zero-regs-consumers-20261113-004-desktop-services-openssl/receipt.json",
+          "file": "openssl-provider-legacy_3.5.7-1~deb13u3_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "passwd",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "shadow",
+      "reference_architecture": "amd64",
+      "reference_version": "1:4.17.4-2",
+      "published_version": "1:4.17.4-2",
+      "retained": [
+        {
+          "receipt": "work/port-base-init-20261114-008-desktop-services-shadow/receipt.json",
+          "file": "passwd_4.17.4-2_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "perl-base",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "perl",
+      "reference_architecture": "amd64",
+      "reference_version": "5.40.1-6+deb13u1",
+      "published_version": "5.40.1-6+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-perl-base-20261114-002-desktop-services-perl/receipt.json",
+          "file": "perl-base_5.40.1-6+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "procps",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "procps",
+      "reference_architecture": "amd64",
+      "reference_version": "2:4.0.4-9",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "runit-helper",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "dh-runit",
+      "reference_architecture": "all",
+      "reference_version": "2.16.4",
+      "published_version": "2.16.4",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "runit-helper_2.16.4_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "sed",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "sed",
+      "reference_architecture": "amd64",
+      "reference_version": "4.9-2+deb13u1",
+      "published_version": "4.9-2+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-fallthrough-20261111-009-desktop-services-sed/receipt.json",
+          "file": "sed_4.9-2+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-sed/receipt.json",
+          "file": "sed_4.9-2+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-sed-540/receipt.json",
+          "file": "sed_4.9-2+deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "sensible-utils",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "sensible-utils",
+      "reference_architecture": "all",
+      "reference_version": "0.0.25",
+      "published_version": "0.0.25",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "sensible-utils_0.0.25_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "sqv",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "rust-sequoia-sqv",
+      "reference_architecture": "amd64",
+      "reference_version": "1.3.0-3+b2",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "systemd",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "systemd_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "systemd_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "systemd-sysv",
+      "explicit_seed": true,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "systemd-sysv_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "systemd-sysv_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "sysvinit-utils",
+      "explicit_seed": false,
+      "status": "missing",
+      "source": "sysvinit",
+      "reference_architecture": "amd64",
+      "reference_version": "3.14-4",
+      "published_version": null,
+      "retained": []
+    },
+    {
+      "package": "tar",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "tar",
+      "reference_architecture": "amd64",
+      "reference_version": "1.35+dfsg-3.1",
+      "published_version": "1.35+dfsg-3.1",
+      "retained": [
+        {
+          "receipt": "work/port-gcc14-workstation-factory-20261113-001-desktop-services-tar/receipt.json",
+          "file": "tar_1.35+dfsg-3.1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/sbuild-ready-20261102-003-tar/receipt.json",
+          "file": "tar_1.35+dfsg-3.1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "tzdata",
+      "explicit_seed": false,
+      "status": "retained-review-required",
+      "source": "tzdata",
+      "reference_architecture": "all",
+      "reference_version": "2026c-0+deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/debian-tzdata-510/receipt.json",
+          "file": "tzdata_2026c-0+deb13u1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-tzdata-102/receipt.json",
+          "file": "tzdata_2026c-0+deb13u1+tabor1_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "ucf",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "ucf",
+      "reference_architecture": "all",
+      "reference_version": "3.0052",
+      "published_version": "3.0052",
+      "retained": [
+        {
+          "receipt": "work/frozen-base-architecture-all-20261114-001/receipt.json",
+          "file": "ucf_3.0052_all.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "udev",
+      "explicit_seed": true,
+      "status": "retained-review-required",
+      "source": "systemd",
+      "reference_architecture": "amd64",
+      "reference_version": "257.13-1~deb13u1",
+      "published_version": null,
+      "retained": [
+        {
+          "receipt": "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+          "file": "udev_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": true
+        },
+        {
+          "receipt": "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json",
+          "file": "udev_257.13-1~deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "2b43453f772fe7713cf7a956ec02a1e7f8089e5d4c448cd01a4b3a6ca233b6a3"
+          },
+          "bootstrap": true
+        }
+      ]
+    },
+    {
+      "package": "util-linux",
+      "explicit_seed": true,
+      "status": "published",
+      "source": "util-linux",
+      "reference_architecture": "amd64",
+      "reference_version": "2.41.5-0+deb13u1",
+      "published_version": "2.41.5-0+deb13u1",
+      "retained": [
+        {
+          "receipt": "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json",
+          "file": "util-linux_2.41.5-0+deb13u1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "3b84e9688f961b1b30ceb1225fc41c51a1268d7cb80949d31ed70d8aa64c26e1"
+          },
+          "bootstrap": false
+        }
+      ]
+    },
+    {
+      "package": "zlib1g",
+      "explicit_seed": false,
+      "status": "published",
+      "source": "zlib",
+      "reference_architecture": "amd64",
+      "reference_version": "1:1.3.dfsg+really1.3.1-1+b1",
+      "published_version": "1:1.3.dfsg+really1.3.1-1+b1",
+      "retained": [
+        {
+          "receipt": "work/debian-zlib-205/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/gcc14-zlib-sbuild-20261113-002/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "0c1fe3a1b4086f6f0b707d2f009eaa7c7f6762d0e04086e56bbf9eeb98ebc1ac"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-zlib-504/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-zlib/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1+b1_powerpcspe.deb",
+          "compiler": {
+            "gcc_major": 14,
+            "sdk_receipt_sha256": "95081b3e65158005bac6c76875857dd994d2812f359fcf864ef9dc4a6a0a842a"
+          },
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-zlib-204/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1+tabor1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/manual-zlib-20261111-012/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1+b1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        },
+        {
+          "receipt": "work/debian-zlib-503/receipt.json",
+          "file": "zlib1g_1.3.dfsg+really1.3.1-1_powerpcspe.deb",
+          "compiler": null,
+          "bootstrap": false
+        }
+      ]
+    }
+  ],
+  "installer_udeb_gate": "Not expanded by this installed-base reference check; frozen debian-installer package lists and platform config remain a separate required inventory"
+}

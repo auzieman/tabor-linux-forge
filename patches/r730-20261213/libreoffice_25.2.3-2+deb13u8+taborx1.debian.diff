@@ -1,0 +1,653 @@
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/changelog debian/changelog
+--- /tmp/tmp.NVvcR7lv6U/debian/changelog	2026-10-03 03:46:08.000000000 -0700
++++ debian/changelog	2026-12-12 12:25:52.504568483 -0800
+@@ -1,3 +1,12 @@
++libreoffice (4:25.2.3-2+deb13u8+taborx1) trixie; urgency=medium
++
++  * Cross build: ladder adaptation (GTK3 frontend, no Qt/KF6/evolution
++    on powerpcspe yet) plus cross Build-Depends: build-machine gcc/g++,
++    python3, fontforge and header-only arch:all libfrozen/libmdds/node-
++    prismjs as :native; target Python from libpython3-dev.
++
++ -- Tabor lanes <lanes@tabor.invalid>  Sat, 12 Dec 2026 12:25:52 -0800
++
+ libreoffice (4:25.2.3-2+deb13u8) trixie-security; urgency=medium
+ 
+   * debian/patches/CVE-2026-63277.diff: fix CVE-2026-63277
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/control debian/control
+--- /tmp/tmp.NVvcR7lv6U/debian/control	2026-10-03 03:46:08.000000000 -0700
++++ debian/control	2026-12-12 12:25:00.704784864 -0800
+@@ -11,26 +11,19 @@
+ Build-Depends: autoconf,
+                automake,
+                bc,
+-               binutils (>= 2.37-9) [ppc64],
+                bison,
+                bzip2,
+                clang [i386],
+                debhelper-compat (= 12),
+-               default-jdk (>= 2:1.9) [!hppa !hurd-amd64 !hurd-i386 !kfreebsd-amd64 !kfreebsd-i386 !powerpcspe !s390 !sparc !ppc64el !s390x !armhf !armel] <!nojava>,
+                dh-python <!nopython>,
+                dpkg-dev (>= 1.22.5) [armel armhf hppa kfreebsd-i386 m68k mips mipsel powerpc powerpcspe sparc],
+                flex,
+-               g++ (>= 4:12) [!i386],
+-               gcc (>= 4:12) [!i386],
++               g++:native (>= 4:12) [!i386],
++               gcc:native (>= 4:12) [!i386],
+                gperf,
+-               java-common (>= 0.75) <!nojava>,
+-               javahelper [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+-               junit4 [amd64 arm64] <!nocheck !nojava>,
+                libabw-dev (<< 0.2~),
+                libabw-dev (>= 0.1),
+-               libarchive-zip-perl [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libargon2-dev,
+-               libbase-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libbluetooth-dev [linux-any],
+                libboost-date-time-dev,
+                libboost-dev,
+@@ -60,14 +53,11 @@
+                libexpat1-dev,
+                libexttextcat-dev,
+                libfixmath-dev,
+-               libflute-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libfontconfig-dev,
+-               libfonts-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+-               libformula-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libfreehand-dev (<< 0.2~),
+                libfreehand-dev (>= 0.1),
+                libfreetype-dev,
+-               libfrozen-dev,
++               libfrozen-dev:native,
+                libgl-dev,
+                libglib2.0-dev,
+                libglm-dev,
+@@ -75,7 +65,6 @@
+                libgstreamer-plugins-base1.0-dev,
+                libgstreamer1.0-dev,
+                libharfbuzz-dev (>= 5.1.0),
+-               libhsqldb1.8.0-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libhunspell-dev,
+                libhyphen-dev,
+                libice-dev,
+@@ -83,12 +72,10 @@
+                libjpeg-dev,
+                libkrb5-dev,
+                liblangtag-dev,
+-               liblayout-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                liblcms2-dev,
+-               libloader-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                liblockfile-bin,
+-               libmdds-dev (<< 2.2~),
+-               libmdds-dev (>= 2.1),
++               libmdds-dev:native (<< 2.2~),
++               libmdds-dev:native (>= 2.1),
+                libmspub-dev (<< 0.2~),
+                libmspub-dev (>= 0.1),
+                libmwaw-dev (<< 0.4~),
+@@ -103,7 +90,6 @@
+                liborcus-dev (>= 0.19.1),
+                libpagemaker-dev,
+                libpagemaker-dev (<< 0.1~),
+-               libpentaho-reporting-flow-engine-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libpng-dev,
+                libpoppler-cpp-dev,
+                libpoppler-dev,
+@@ -111,12 +97,9 @@
+                libqxp-dev,
+                libqxp-dev (<< 0.1~),
+                librdf0-dev,
+-               librepository-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                librevenge-dev,
+                librevenge-dev (<< 0.1~),
+-               libsac-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libsane-dev,
+-               libserializer-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libsm-dev,
+                libstaroffice-dev,
+                libstaroffice-dev (<< 0.1~),
+@@ -137,7 +120,6 @@
+                libxext-dev,
+                libxinerama-dev,
+                libxkbfile-dev,
+-               libxml-java [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                libxml2-dev,
+                libxml2-utils,
+                libxmlsec1-dev (>= 1.2.35),
+@@ -150,11 +132,10 @@
+                libzmf-dev (<< 0.1~),
+                libzxcvbn-dev,
+                libzxing-dev,
+-               maven-repo-helper [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+                pkgconf,
+                po-debconf,
+-               python3,
+-               python3-dev <!nopython>,
++               python3:native,
++               libpython3-dev <!nopython>,
+                python3-setuptools <!nopython>,
+                unixodbc-dev,
+                unzip,
+@@ -162,41 +143,17 @@
+                xsltproc,
+                zip,
+                zlib1g-dev
+-Build-Depends-Arch: at-spi2-core [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    clang [!alpha !hppa !ia64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !s390x !sparc !sparc64],
+-                    coinor-libcoinmp-dev,
++Build-Depends-Arch: coinor-libcoinmp-dev,
+                     coinor-libcoinutils-dev,
+-                    culmus [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    dbus-x11 [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+                     firebird-dev [!m68k],
+-                    firebird4.0-server-core [!m68k] <!nocheck>,
+-                    fontconfig [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-crosextra-caladea [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-crosextra-carlito (>= 20230309) [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-dejavu [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-hosny-amiri (>= 1.000) [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-liberation (>= 1:2) [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-linuxlibertine [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+-                    fonts-noto-core [amd64 arm64 armel i386 ppc64el s390x riscv64] <!nocheck>,
+                     fonts-opensymbol <!pkg.libreoffice.opensymbolbuild>,
+-                    gdb [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    ghostscript [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+                     gobject-introspection <!nogir>,
+-                    gpg [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    gpg-agent [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    gpgconf [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    hunspell-en-us [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    hyphen-en-us [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    imagemagick [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+                     libabsl-dev [alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64],
+                     libatk1.0-dev,
+-                    libatspi2.0-dev [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+                     libavahi-client-dev,
+                     libcairo2-dev,
+                     libcppunit-dev,
+-                    libcppunit-dev (>= 1.15.1-4) [amd64 arm64],
+                     libdbus-1-dev,
+-                    libebook1.2-dev,
+                     libgirepository1.0-dev <!nogir>,
+                     libglib2.0-dev,
+                     libgpg-error-dev,
+@@ -204,50 +161,21 @@
+                     libgpgmepp-dev,
+                     libgtk-3-dev,
+                     libgtk-4-dev (>= 4.10),
+-                    libkf6config-dev,
+-                    libkf6coreaddons-dev,
+-                    libkf6i18n-dev,
+-                    libkf6kio-dev,
+-                    libkf6windowsystem-dev,
+                     libldap-dev,
+                     libmariadb-dev,
+-                    libnumbertext-data (>= 1.0.11) <!nocheck>,
+                     libopenjp2-7-dev [alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64],
+-                    libpq-dev,
+-                    libqt5x11extras5-dev,
+-                    libxcb1-dev,
+-                    llvm [!alpha !hppa !ia64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !s390x !sparc !sparc64],
+-                    locales <!nocheck> | locales-all <!nocheck>,
+-                    poppler-data [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    pstoedit [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    python3-lxml [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck !nopython>,
+-                    qmake6 (>= 6.5.0),
+-                    qt5-qmake,
+-                    qt6-base-dev (>= 6.5.0),
+-                    qt6-base-dev-tools (>= 6.5.0),
+-                    qt6-multimedia-dev (>= 6.5.0),
+-                    qtbase5-dev,
+-                    qtbase5-dev-tools,
+-                    xauth [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>,
+-                    xvfb [!alpha !armel !armhf !hppa !i386 !ia64 !kfreebsd-amd64 !kfreebsd-i386 !loong64 !m68k !mips !mipsel !mips64 !mips64el !powerpc !powerpcspe !ppc64 !ppc64el !riscv64 !s390x !sparc !sparc64] <!nocheck>
+-Build-Depends-Indep: ant [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+-                     ant-optional [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc] <!nojava>,
+-                     apparmor <!nocheck>,
++                    libpq-dev
++Build-Depends-Indep: apparmor <!nocheck>,
+                      dh-apparmor,
+-                     doxygen <!nodoc>,
+-                     fontforge-nox | fontforge <!pkg.libreoffice.noopensymbolbuild>,
++                     fontforge-nox:native | fontforge:native <!pkg.libreoffice.noopensymbolbuild>,
+                      gettext,
+-                     graphviz <!nodoc>,
+                      junit4 <!nojava>,
+-                     libbsh-java <!nojava>,
+-                     librhino-java <!nojava>,
+                      node-normalize.css,
+-                     node-prismjs,
++                     node-prismjs:native,
+                      rdfind,
+                      symlinks
+ Build-Conflicts: amd-libopencl1,
+                  clang [alpha hppa ia64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el s390x sparc sparc64],
+-                 gpg-from-sq [amd64 arm64] <!nocheck>,
+                  nvidia-glx-dev,
+                  nvidia-glx-legacy-dev,
+                  nvidia-libopencl1
+@@ -267,7 +195,7 @@
+          libreoffice-draw,
+          libreoffice-impress,
+          libreoffice-math,
+-         libreoffice-report-builder-bin [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc],
++         libreoffice-report-builder-bin,
+          libreoffice-writer,
+          ${misc:Depends},
+          ${pyuno-depends}
+@@ -281,7 +209,7 @@
+             fonts-noto-ui-core,
+             fonts-sil-gentium-basic,
+             libreoffice-nlpsolver,
+-            libreoffice-report-builder [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc],
++            libreoffice-report-builder,
+             libreoffice-script-provider-bsh,
+             libreoffice-script-provider-js,
+             libreoffice-script-provider-python,
+@@ -299,7 +227,7 @@
+           hyphen-hyphenation-patterns,
+           imagemagick | graphicsmagick-imagemagick-compat,
+           libgl1,
+-          libreoffice-gnome | libreoffice-plasma,
++          libreoffice-gnome,
+           libreoffice-grammarcheck,
+           libreoffice-help (= ${help-l10n-virtual-version}),
+           libreoffice-l10n (= ${help-l10n-virtual-version}),
+@@ -367,7 +295,7 @@
+          libreoffice-draw-nogui,
+          libreoffice-impress-nogui,
+          libreoffice-math-nogui,
+-         libreoffice-report-builder-bin-nogui [!armel !armhf !hppa !kfreebsd-amd64 !kfreebsd-i386 !mips64 !powerpcspe !ppc64el !s390x !sparc],
++         libreoffice-report-builder-bin-nogui,
+          libreoffice-writer-nogui,
+          ${misc:Depends},
+          ${pyuno-depends}
+@@ -1128,7 +1056,7 @@
+          ${java:Depends},
+          ${misc:Depends},
+          ${shlibs:Depends}
+-Architecture: alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips
++Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+ Section: database
+ Enhances: libreoffice-base-drivers
+ Pre-Depends: ucf, libreoffice-common (>= 4:25.2.1~rc1-3~)
+@@ -1166,7 +1094,7 @@
+           libreoffice-sdbc-mysql | libmyodbc | libmariadb-java,
+           libreoffice-sdbc-postgresql | odbc-postgresql | libpg-java,
+           libsqliteodbc | tdsodbc | odbc-mdbtools
+-Recommends: libreoffice-sdbc-hsqldb [alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips],
++Recommends: libreoffice-sdbc-hsqldb [alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64],
+             ${base-firebird-recommends}
+ Replaces: libreoffice-base (<< 1:4.3.0-3), libreoffice-core (<< 1:6.2.0~beta1~)
+ Breaks: libreoffice-base (<< 1:4.3.0-3)
+@@ -1250,7 +1178,7 @@
+          ${misc:Depends},
+          ${shlibs:Depends}
+ Recommends: libreoffice-core-nogui | libreoffice-core
+-Architecture: alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips
++Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+ Replaces: libreoffice-officebean (<< 1:6.4.0~rc2-1)
+ Breaks: libreoffice-officebean (<< 1:6.4.0~rc2-1)
+ Build-Profiles: <!nojava>
+@@ -5132,7 +5060,7 @@
+ 
+ Package: ure-java
+ Section: java
+-Architecture: alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips
++Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+ Depends: libunoloader-java,
+          uno-libs-private (= ${binary:Version}),
+          ure (= ${binary:Version}),
+@@ -5188,117 +5116,6 @@
+  .
+  This package contains the public Java libraries.
+ 
+-Package: libreoffice-wiki-publisher
+-Section: misc
+-Architecture: all
+-Depends: liblibreoffice-java,
+-         libreoffice-core,
+-         ${java-common-depends},
+-         ${java-runtime-depends},
+-         ${java:Depends},
+-         ${misc:Depends}
+-Enhances: libreoffice-writer
+-Suggests: libreoffice-help-common, mediawiki
+-Description: LibreOffice extension for working with MediaWiki articles
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains an extension to create/edit/publish MediaWiki
+- articles with LibreOffice
+-
+-Package: libreoffice-report-builder
+-Section: misc
+-Architecture: all
+-Pre-Depends: ucf, libreoffice-common (>= 4:25.2.1~rc1-3~)
+-Depends: liblibreoffice-java,
+-         libreoffice-common (>= 1:7.0.0~alpha),
+-         libreoffice-core | libreoffice-core-nogui,
+-         libreoffice-report-builder-bin (>= ${base-version}),
+-         libreoffice-uiconfig-report-builder (= ${source:Version}),
+-         ${java-common-depends},
+-         ${java:Depends},
+-         ${misc:Depends},
+-         ${report-builder-jar-depends}
+-Provides: libreoffice-reportdesigner
+-Enhances: libreoffice-base
+-Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
+-Replaces: libreoffice-common (<< 1:6.4.2~r~~)
+-Description: LibreOffice component for building database reports
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains the report builder:
+-  "Create with the Sun Report Builder stylish, smart-looking database reports.
+-  The flexible report editor can define group and page headers as well as
+-  group and page footers and even calculation fields are available to
+-  accomplish complex database reports."
+-
+-Package: libreoffice-report-builder-bin
+-Section: misc
+-Architecture: alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips
+-Depends: libreoffice-base, libreoffice-core, ${misc:Depends}, ${shlibs:Depends}
+-Description: LibreOffice component for building database reports -- libraries
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains some architecture-dependent support libraries
+- (librpt*.so) for the report builder component.
+-
+-Package: libreoffice-report-builder-bin-nogui
+-Section: misc
+-Architecture: alpha amd64 arm64 i386 ia64 loong64 mipsel mips64el powerpc ppc64 riscv64 sparc64 m68k mips
+-Depends: libreoffice-base-nogui | libreoffice-base,
+-         libreoffice-core-nogui | libreoffice-core,
+-         ${misc:Depends},
+-         ${shlibs:Depends}
+-Conflicts: libreoffice-report-builder-bin
+-Replaces: libreoffice-report-builder-bin
+-Description: LibreOffice component for building database reports -- libraries (no GUI variant)
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains some architecture-dependent support libraries
+- (librpt*.so) for the report builder component.
+-
+-Package: libreoffice-uiconfig-report-builder
+-Section: misc
+-Architecture: all
+-Replaces: libreoffice-common (<< 4:7.6.0~beta1),
+-          libreoffice-report-builder (<< 4:7.6.0~beta1)
+-Breaks: libreoffice-common (<< 4:7.6.0~beta1),
+-        libreoffice-report-builder (<< 4:7.6.0~beta1)
+-Depends: ${misc:Depends}
+-Description: UI data ("config") for the LibreOffice Report Builder
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains internal "configuration" of various UI components.
+- It is not meant to be editable. It is just split out for dependencies of
+- other packages.
+- .
+- You will usually not need to install this package manually but it should
+- just be pulled in by other packages.
+-
+-Package: libreoffice-nlpsolver
+-Architecture: all
+-Depends: liblibreoffice-java,
+-         libreoffice-calc,
+-         libreoffice-core,
+-         ${java-common-depends},
+-         ${java-runtime-depends},
+-         ${misc:Depends}
+-Suggests: libreoffice-help-common
+-Section: math
+-Description: "Solver for Nonlinear Programming" extension for LibreOffice
+- By default LibreOffice Calc ships with a solver engine for linear
+- programming only. This allows the optimization of models to a certain degree.
+- However, if the formulas or constraints become more complex,
+- nonlinear programming is required. That missing gap is now filled by the
+- Solver for Nonlinear Programming extension.
+- .
+- Currently it incorporates two Evolutionary Algorithms which are able to
+- handle floating point and integer variables as well as nonlinear constraints.
+-
+ Package: fonts-opensymbol
+ Section: fonts
+ Architecture: all
+@@ -5487,66 +5304,6 @@
+  .
+  You need to enable it manually by export SAL_USE_VCLPLUGIN=gtk4.
+ 
+-Package: libreoffice-kf6
+-Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+-Depends: libreoffice-core (= ${binary:Version}),
+-         ${kf6-qt6-depends},
+-         ${misc:Depends},
+-         ${shlibs:Depends}
+-Recommends: ${plasma-iconset-dep}
+-Section: kde
+-Enhances: libreoffice
+-Description: office productivity suite -- KDE Frameworks 6 integration
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains the KF6 plugin for LibreOffice and a KF6-based File
+- Picker when running under Plasma.
+-
+-Package: libreoffice-qt5
+-Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+-Depends: libreoffice-core (= ${binary:Version}),
+-         ${misc:Depends},
+-         ${shlibs:Depends}
+-Recommends: qtgstreamer-plugins-qt5
+-Enhances: libreoffice
+-Description: office productivity suite -- Qt 5 integration
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains the Qt 5 plugin for drawing LibreOffices widgets
+- with Qt 5 and a Qt File Picker and print dialog.
+- .
+- You need to enable it manually by export SAL_USE_VCLPLUGIN=qt5 if you are
+- not using Plasma.
+-
+-Package: libreoffice-qt6
+-Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+-Depends: libreoffice-core (= ${binary:Version}),
+-         ${misc:Depends},
+-         ${shlibs:Depends}
+-Enhances: libreoffice
+-Description: office productivity suite -- Qt 6 integration
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains the Qt 6 plugin for drawing LibreOffices widgets
+- with Qt 6 and a Qt File Picker and print dialog.
+- .
+- You need to enable it manually by export SAL_USE_VCLPLUGIN=qt6.
+-
+-Package: libreoffice-plasma
+-Architecture: all
+-Depends: ${misc:Depends}, ${shlibs:Depends}
+-Recommends: libreoffice-kf6
+-Replaces: libreoffice-kde5 (<< 1:6.4.0~)
+-Description: office productivity suite -- some Plasma integration
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package contains some minor Plasma integration (like AppData
+- and "Create New..." integration) .
+-
+ Package: libreoffice-sdbc-postgresql
+ Section: misc
+ Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+@@ -5565,25 +5322,6 @@
+  LibreOffice without any wrapper layer such as ODBC or JDBC.
+ Homepage: http://wiki.documentfoundation.org/PostgreSQL-SDBC
+ 
+-Package: libreoffice-evolution
+-Architecture: alpha amd64 arm64 armel armhf hppa i386 ia64 kfreebsd-amd64 kfreebsd-i386 loong64 m68k mips mipsel mips64 mips64el powerpc powerpcspe ppc64 ppc64el riscv64 s390x sparc sparc64
+-Section: gnome
+-Depends: libreoffice-base,
+-         libreoffice-common (>= 1:7.0.0~alpha~),
+-         libreoffice-core (= ${binary:Version}),
+-         ${libebook-dep},
+-         ${misc:Depends},
+-         ${shlibs:Depends}
+-Replaces: libreoffice-common (= 4:24.2.1-3)
+-Recommends: evolution
+-Pre-Depends: ucf, libreoffice-common (>= 4:25.2.1~rc1-3~)
+-Description: office productivity suite -- Evolution addressbook support
+- LibreOffice is a full-featured office productivity suite that provides
+- a near drop-in replacement for Microsoft(R) Office.
+- .
+- This package allows LibreOffice to access Evolution address books.
+- You need to install evolution separately.
+-
+ Package: libreoffice-subsequentcheckbase
+ Section: libs
+ Architecture: all
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/patches/series debian/patches/series
+--- /tmp/tmp.NVvcR7lv6U/debian/patches/series	2026-10-03 03:46:08.000000000 -0700
++++ debian/patches/series	2026-12-12 22:55:11.515502134 -0800
+@@ -90,3 +90,5 @@
+ firebird-module-path.diff
+ firebird-call-writeFile-outside-the-SAL_WARN_IF-cond.patch
+ 
++tabor-cross-introspection-tools.diff
++tabor-spe-svx-function-parser-O1.diff
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/patches/tabor-cross-introspection-tools.diff debian/patches/tabor-cross-introspection-tools.diff
+--- /tmp/tmp.NVvcR7lv6U/debian/patches/tabor-cross-introspection-tools.diff	1969-12-31 16:00:00.000000000 -0800
++++ debian/patches/tabor-cross-introspection-tools.diff	2026-12-12 21:14:57.066369220 -0800
+@@ -0,0 +1,29 @@
++Description: use the configured g-ir tools for LOKDocView introspection
++ The rule ran plain g-ir-scanner/g-ir-compiler, so cross builds ran the build
++ machine tools on target binaries (ldd on a powerpcspe dumper). Use
++ INTROSPECTION_SCANNER (the triplet wrapper in a cross build) and its compiler.
++Author: Tabor lanes <lanes@tabor.invalid>
++Forwarded: not-yet
++---
++Index: libreoffice/sysui/CustomTarget_share.mk
++===================================================================
++--- libreoffice.orig/sysui/CustomTarget_share.mk
+++++ libreoffice/sysui/CustomTarget_share.mk
++@@ -165,7 +165,7 @@ ifneq ($(INTROSPECTION_SCANNER),)
++ $(share_WORKDIR)/%/LOKDocView-0.1.gir: \
++ 		$(call gb_Library_get_target,libreofficekitgtk)
++ 	mkdir -p $(dir $@)
++-	PYTHONWARNINGS=default g-ir-scanner "${SRCDIR}/include/LibreOfficeKit/LibreOfficeKitGtk.h" \
+++	PYTHONWARNINGS=default $(INTROSPECTION_SCANNER) "${SRCDIR}/include/LibreOfficeKit/LibreOfficeKitGtk.h" \
++ 				 "${SRCDIR}/libreofficekit/source/gtk/lokdocview.cxx" \
++                  `${PKG_CONFIG} --cflags-only-I gobject-introspection-1.0 gtk+-3.0` \
++ 				 -I"${SRCDIR}/include/" \
++@@ -177,7 +177,7 @@ $(share_WORKDIR)/%/LOKDocView-0.1.gir: \
++ 				 --output="$@" --warn-all --no-libtool
++ 
++ $(share_WORKDIR)/%/LOKDocView-0.1.typelib: $(share_WORKDIR)/%/LOKDocView-0.1.gir
++-	g-ir-compiler "$<" --output="$@"
+++	$(subst g-ir-scanner,g-ir-compiler,$(INTROSPECTION_SCANNER)) "$<" --output="$@"
++ 
++ endif
++ 
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/patches/tabor-spe-svx-function-parser-O1.diff debian/patches/tabor-spe-svx-function-parser-O1.diff
+--- /tmp/tmp.NVvcR7lv6U/debian/patches/tabor-spe-svx-function-parser-O1.diff	1969-12-31 16:00:00.000000000 -0800
++++ debian/patches/tabor-spe-svx-function-parser-O1.diff	2026-12-12 22:55:12.131498612 -0800
+@@ -0,0 +1,29 @@
++Description: compile EnhancedCustomShapeFunctionParser at -O1 on powerpc-*-gnuspe
++ The powerpc-linux-gnuspe GCC 14.2.0 cross compiler segfaults (ICE) on this
++ Boost.Spirit file at -O2 (deterministic, unlimited stack); -O1 compiles.
++Author: Tabor lanes <lanes@tabor.invalid>
++Forwarded: not-needed
++---
++Index: libreoffice/svx/Library_svxcore.mk
++===================================================================
++--- libreoffice.orig/svx/Library_svxcore.mk
+++++ libreoffice/svx/Library_svxcore.mk
++@@ -114,7 +114,6 @@ $(eval $(call gb_Library_add_exception_o
++     svx/source/core/graphichelper \
++     svx/source/core/extendedprimitive2dxmldump \
++     svx/source/customshapes/EnhancedCustomShape2d \
++-    svx/source/customshapes/EnhancedCustomShapeFunctionParser \
++     svx/source/customshapes/EnhancedCustomShapeGeometry \
++     svx/source/customshapes/EnhancedCustomShapeTypeNames \
++     svx/source/diagram/datamodel \
++@@ -497,3 +496,10 @@ $(eval $(call gb_SdiTarget_set_include,s
++ ))
++ 
++ # vim: set noet sw=4 ts=4:
+++
+++# tabor-spe-O1: the powerpc-linux-gnuspe GCC 14.2.0 segfaults (ICE) on this Boost.Spirit parser at -O2; -O1 compiles.
+++# Same object, same exception flags; the trailing -O1 overrides the default optimisation level on that host only.
+++$(eval $(call gb_Library_add_cxxobjects,svxcore,\
+++    svx/source/customshapes/EnhancedCustomShapeFunctionParser \
+++    , $(gb_LinkTarget_EXCEPTIONFLAGS) $(if $(filter %-linux-gnuspe,$(HOST_PLATFORM)),-O1) \
+++))
+diff -ruN '--exclude=.pc' /tmp/tmp.NVvcR7lv6U/debian/rules debian/rules
+--- /tmp/tmp.NVvcR7lv6U/debian/rules	2026-10-03 03:46:08.000000000 -0700
++++ debian/rules	2026-12-12 23:43:21.541692770 -0800
+@@ -216,6 +216,14 @@
+ ENABLE_QT6_MULTIMEDIA=y
+ ENABLE_KF6=y
+ endif
++# Tabor powerpcspe: Qt5/Qt6/KF6 are not built for this port yet; the GTK3 frontend ships
++ifeq "$(DEB_HOST_ARCH)" "powerpcspe"
++  BUILD_PLASMA=n
++  ENABLE_QT5=n
++  ENABLE_QT6=n
++  ENABLE_QT6_MULTIMEDIA=n
++  ENABLE_KF6=n
++endif
+ # go sure. if we want plasma, we want kfX, too and if we want that
+ # one we want qtX, too.
+ ifeq "$(BUILD_PLASMA)" "y"
+@@ -358,6 +366,10 @@
+ endif
+ BUILD_GTK4=y
+ ENABLE_EVO2=y
++# Tabor powerpcspe: evolution-data-server (libebook1.2) is not built natively yet; the evolution address book comes back with it
++ifeq "$(DEB_HOST_ARCH)" "powerpcspe"
++  ENABLE_EVO2=n
++endif
+ ENABLE_GIO=y
+ ENABLE_DCONF=y
+ ENABLE_RANDR=y
+@@ -520,6 +532,17 @@
+ ENABLE_AVAHI=n
+ endif
+ 
++# Tabor cross: the BUILD side (helper tools run on the build machine) uses the build machine system libraries;
++# Debian sources carry no bundled externals for it to fall back on
++ifneq ($(DEB_BUILD_ARCH),$(DEB_HOST_ARCH))
++# the libraries whose amd64 and powerpcspe builds cannot co-install (binNMU/+speN skew) stay internal there: the BUILD
++# side only builds the cross toolset, which uses none of them; so do the host-only (Multi-Arch: no) -dev libraries
++CONFIGURE_FLAGS += '--with-build-platform-configure-options=--with-system-libs --with-system-headers --without-system-xmlsec --without-system-cppunit --disable-cppunit --without-system-hunspell --without-system-altlinuxhyph --without-system-mythes --without-system-libexttextcat --without-system-argon2 --disable-lpsolve --disable-coinmp --without-system-libfreehand --without-system-libqxp --without-system-redland --without-system-odbc --without-system-sane --without-system-bluez --without-system-epoxy'
++# configure cannot ask the target python in a cross build: give it the target python3-embed flags
++export PYTHON_CFLAGS := $(shell $(DEB_HOST_GNU_TYPE)-pkg-config --cflags python3-embed)
++export PYTHON_LIBS := $(shell $(DEB_HOST_GNU_TYPE)-pkg-config --libs python3-embed)
++endif
++
+ # Default flags to pass to configure
+ CONFIGURE_FLAGS+= \
+ 		--with-vendor='$(OOO_VENDOR)' \
+@@ -786,6 +809,11 @@
+ ifneq "$(BUILD_NOGUI_PACKAGES)" "y"
+ DEBHELPER_OPTIONS += -Nlibreoffice-core-nogui -Nlibreoffice-calc-nogui -Nlibreoffice-writer-nogui -Nlibreoffice-draw-nogui -Nlibreoffice-report-builder-bin-nogui -Nlibreoffice-base-nogui -Nlibreoffice-impress-nogui -Nlibreoffice-math-nogui
+ endif
++# tabor-nojava-report-builder: nojava removes report-builder-bin(-nogui) from debian/control and dh_gencontrol
++# rejects -N for packages it does not know
++ifneq (,$(filter nojava,$(DEB_BUILD_PROFILES)))
++DEBHELPER_OPTIONS := $(filter-out -Nlibreoffice-report-builder-bin -Nlibreoffice-report-builder-bin-nogui,$(DEBHELPER_OPTIONS))
++endif
+ 
+ # this assumes autopkgtest -B. Without -B it tries to use the built packages
+ # which would break (nogui being empty, needed l10ns not being there)
+@@ -812,6 +840,7 @@
+   ENABLE_CPDB=n
+   BUILD_GTK4=n
+   ENABLE_KF6=n
++  ENABLE_EVO2=n
+   PLASMA_VERSION=5
+ ifneq ($(MAKECMDGOALS),binary-indep)
+   ENABLE_KF5=y

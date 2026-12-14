@@ -1,0 +1,46 @@
+{
+  "status": "reviewed-shared-helpers-not-complete-server-export",
+  "source_repository": "amigaos-toolchain_patch",
+  "files": [
+    {
+      "path": "scripts/binary_package_completeness.py",
+      "sha256": "138cafe5899db779af6e54cb4d71d3ddf954032e6839a334bc078495929e8b9b",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/prepared_source_reuse.py",
+      "sha256": "2c3bae6c3208cb4f1e4ec50089b02e6b1d782d10ffadecf07c97e5826b666c45",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/report-apt-probe.py",
+      "sha256": "03402900ae56084d29b533e77b8190dd745bacb7b33d9e0edb6a799cb124abca",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/probe-reviewed-build-requests.py",
+      "sha256": "c8de68aaccfb43c8da7f33a7eb2db24ee38ea80ab5c79d78212ff62a6b33effc",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/recover-sbuild-accounting.py",
+      "sha256": "a3e26f1738f892c60a979958c6423963cf2fdce616a2605b8476348e1f985b07",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/bounded_build_dispatch.py",
+      "sha256": "f055144af7760df0025057f7ecc6e196db649d1b685de0e2bad09dae78734559",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/build_retry_policy.py",
+      "sha256": "a9353b673230be4a3a4eb68c5b4a66fc58456d2fe75bb170afcdb2e063bdb59f",
+      "identical_to_toolchain_worktree": true
+    },
+    {
+      "path": "scripts/cross_build_roles.py",
+      "sha256": "22f85028b1d4b39320dc6859eccc6335cc1fa2b0bbb222d1a063b754f7a9512b",
+      "identical_to_toolchain_worktree": true
+    }
+  ]
+}

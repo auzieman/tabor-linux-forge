@@ -59,6 +59,8 @@ def main():
     ap.add_argument('--previous', default='headless-20261115-002',
                     help='published snapshot whose frozen Architecture: all inputs carry forward')
     ap.add_argument('--apps', nargs='*', default=APPS)
+    ap.add_argument('--all-seeds', nargs='*', default=[],
+                    help='Additional Architecture:all runtime dependencies to cache from authenticated frozen metadata')
     ap.add_argument('--native-audit', default='work/apps-producers-audit-20261119-001',
                     help='authenticated frozen Debian metadata used to cache Architecture: all halves')
     a = ap.parse_args()
@@ -87,7 +89,7 @@ def main():
 
     # Unpatched split sources take Debian's own Architecture: all packages, hash-checked
     # against the frozen snapshot metadata (the archive builder verifies them again).
-    seeds = sorted({n for names in rep.get('frozen_arch_all_needed', {}).values() for n in names})
+    seeds = sorted(set(a.all_seeds) | {n for names in rep.get('frozen_arch_all_needed', {}).values() for n in names})
     if seeds:
         cache = f'work/frozen-arch-all-{ident}'
         out = subprocess.run(SSH + [SERVER, 'sudo -n python3 ' + ' '.join(map(shlex.quote, [

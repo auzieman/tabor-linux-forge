@@ -1,0 +1,36 @@
+{
+  "scope": "Signed Debian PowerPC WebKit Cairo reference; authenticated DSC and retained input hashes",
+  "base_lock_sha256": "4424724a6c264ac7333550c95aeb5bc3070360a1a778daee7581eaff1cbcff73",
+  "components": {
+    "webkit2gtk": {
+      "version": "2.52.6-1",
+      "dsc": "webkit2gtk_2.52.6-1.dsc",
+      "files": [
+        {
+          "filename": "webkit2gtk_2.52.6-1.dsc",
+          "url": "https://deb.debian.org/debian/pool/main/w/webkit2gtk/webkit2gtk_2.52.6-1.dsc",
+          "size": 4694,
+          "sha256": "1487570ba4c88491757f411079ca0883b3979b2aff93fca12c72a2178bf65a52"
+        },
+        {
+          "filename": "webkit2gtk_2.52.6.orig.tar.xz",
+          "url": "https://deb.debian.org/debian/pool/main/w/webkit2gtk/webkit2gtk_2.52.6.orig.tar.xz",
+          "size": 65746000,
+          "sha256": "179a2ea3f8f6edd4be7f31fdc55afc57bd0729f1fba648c61d4181539ac116fc"
+        },
+        {
+          "filename": "webkit2gtk_2.52.6.orig.tar.xz.asc",
+          "url": "https://deb.debian.org/debian/pool/main/w/webkit2gtk/webkit2gtk_2.52.6.orig.tar.xz.asc",
+          "size": 195,
+          "sha256": "6694b1f87b10c4b799f2aadf20da7a0b6725b9c3b41b598ecba8bc35d54e7090"
+        },
+        {
+          "filename": "webkit2gtk_2.52.6-1.debian.tar.xz",
+          "url": "https://deb.debian.org/debian/pool/main/w/webkit2gtk/webkit2gtk_2.52.6-1.debian.tar.xz",
+          "size": 93796,
+          "sha256": "e0432b1dffea8cc569326d8b59e0df47d83f8dbc44ee87b24791ae2cfa1db0c5"
+        }
+      ]
+    }
+  }
+}

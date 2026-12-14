@@ -1,0 +1,16 @@
+# Workstation source intake; absent sources remain explicit blockers.
+libreoffice
+zed
+galculator
+mousepad
+pluma
+geany
+chromium
+ejamz
+ephoto
+gimp
+evince
+file-roller
+thunar
+pavucontrol
+audacious

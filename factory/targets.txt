@@ -1,0 +1,7 @@
+# Debian source package names, one per line. Edit to select a factory wave.
+gstreamer1.0
+gst-plugins-base1.0
+geany
+pluma
+mesa-demos
+chromium

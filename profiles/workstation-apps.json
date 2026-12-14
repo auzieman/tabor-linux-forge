@@ -1,0 +1,35 @@
+{
+  "schema": "tabor.workstation-intake.v1",
+  "snapshot": "20261102T220000Z",
+  "target": "powerpcspe",
+  "status": "dependency-intake-not-build-qualification",
+  "apps": {
+    "office": "libreoffice",
+    "editor_requested": "zed",
+    "calculator": "galculator",
+    "notepad": "mousepad",
+    "text_editor": "pluma",
+    "development_editor": "geany",
+    "browser": "chromium",
+    "music": "ejamz",
+    "photos": "ephoto",
+    "image_editor": "gimp",
+    "pdf": "evince",
+    "archives": "file-roller",
+    "files": "thunar",
+    "sound_control": "pavucontrol",
+    "media": "audacious"
+  },
+  "policy": "Probe each requested source; retain absent sources as intake blockers. Native source-name APT intake does not qualify patched SPE build requests. Preserve all applicable runtime/dev/data outputs.",
+  "intake_holds": {
+    "zed": {
+      "reason": "Frozen Debian source zed is github.com/ocaml-community/zed, an OCaml library, not the requested Zed editor. Pin upstream editor source and port recipe before dependency qualification.",
+      "upstream": "https://github.com/zed-industries/zed",
+      "runtime_gate": "Vulkan GPU support and SPE/Rust/32-bit/big-endian qualification",
+      "documentation": "https://zed.dev/docs/linux"
+    },
+    "ejamz": {
+      "reason": "No Debian source in frozen indexes; use existing custom Debian recipe and patched-source audit."
+    }
+  }
+}

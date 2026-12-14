@@ -1,0 +1,18 @@
+{
+ "mousepad": {
+  "installable": true,
+  "new_packages": 0
+ },
+ "python3-pyfuse3": {
+  "installable": false,
+  "blockers": [
+   "python3-pyfuse3 : Depends: python3-trio but it is not installable"
+  ]
+ },
+ "ejamz": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ }
+}

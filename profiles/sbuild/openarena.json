@@ -1,0 +1,9 @@
+{
+  "package": "openarena",
+  "source_patch": {
+    "path": "patches/openarena/0001-powerpcspe-client-radeonsi-defaults.patch",
+    "sha256": "168123387bab10977ddbcac7a2eddfc5fc7820b037aa783ba0963703375e92a1",
+    "version": "0.8.8+dfsg-8+tabor1",
+    "changelog_entry": "Set the powerpcspe client RadeonSI defaults in the package launcher."
+  }
+}

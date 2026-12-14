@@ -1,0 +1,1064 @@
+{
+  "scope": "All121 user reference entries; direct inventory, dependency closure still requires target APT",
+  "counts": {
+    "missing": 51,
+    "platform-mapping": 4,
+    "published": 57,
+    "retained-review": 9
+  },
+  "packages": [
+    {
+      "package": "adduser",
+      "status": "published",
+      "source": "adduser",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json",
+        "work/debian-adduser-510/receipt.json",
+        "work/debian-adduser-101/receipt.json"
+      ]
+    },
+    {
+      "package": "apt",
+      "status": "published",
+      "source": "apt",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-apt/receipt.json"
+      ]
+    },
+    {
+      "package": "apt-listchanges",
+      "status": "missing",
+      "source": "apt-listchanges",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "apt-utils",
+      "status": "published",
+      "source": "apt",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-apt/receipt.json"
+      ]
+    },
+    {
+      "package": "base-files",
+      "status": "published",
+      "source": "base-files",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-base-files-001/receipt.json",
+        "work/port-fallthrough-20261111-007-desktop-services-base-files/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-base-files/receipt.json",
+        "work/debian-base-files-510/receipt.json"
+      ]
+    },
+    {
+      "package": "base-passwd",
+      "status": "published",
+      "source": "base-passwd",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-base-passwd/receipt.json",
+        "work/port-pipeline-20261104-017-desktop-services-base-passwd/receipt.json"
+      ]
+    },
+    {
+      "package": "bash",
+      "status": "published",
+      "source": "bash",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-workstation-20261111-005-desktop-services-bash/receipt.json",
+        "work/debian-bash-510/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-bash/receipt.json"
+      ]
+    },
+    {
+      "package": "bash-completion",
+      "status": "missing",
+      "source": "bash-completion",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "bind9-dnsutils",
+      "status": "missing",
+      "source": "bind9",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "bind9-host",
+      "status": "missing",
+      "source": "bind9",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "bsdextrautils",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "bsdutils",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "bzip2",
+      "status": "published",
+      "source": "bzip2",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-fallthrough-20261111-009-desktop-services-bzip2/receipt.json",
+        "work/debian-bzip2-503/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-bzip2/receipt.json"
+      ]
+    },
+    {
+      "package": "ca-certificates",
+      "status": "published",
+      "source": "ca-certificates",
+      "architecture": "all",
+      "retained": [
+        "work/debian-ca-certificates-102/receipt.json",
+        "work/debian-ca-certificates-510/receipt.json",
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "coreutils",
+      "status": "published",
+      "source": "coreutils",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-017-desktop-services-coreutils/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-coreutils/receipt.json"
+      ]
+    },
+    {
+      "package": "cpio",
+      "status": "missing",
+      "source": "cpio",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "cron",
+      "status": "missing",
+      "source": "cron",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "cron-daemon-common",
+      "status": "missing",
+      "source": "cron",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "dash",
+      "status": "published",
+      "source": "dash",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-fallthrough-20261111-007-desktop-services-dash/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-dash/receipt.json",
+        "work/debian-dash-510/receipt.json",
+        "work/debian-dash-002/receipt.json",
+        "work/port-qualification-20261111-008-desktop-services-dash/receipt.json"
+      ]
+    },
+    {
+      "package": "dbus",
+      "status": "published",
+      "source": "dbus",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-netinstall-base-20261113-001-desktop-services-dbus/receipt.json"
+      ]
+    },
+    {
+      "package": "debconf",
+      "status": "published",
+      "source": "debconf",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json",
+        "work/debian-debconf-510/receipt.json",
+        "work/debian-debconf-003/receipt.json"
+      ]
+    },
+    {
+      "package": "debconf-i18n",
+      "status": "retained-review",
+      "source": "debconf",
+      "architecture": "all",
+      "retained": [
+        "work/debian-debconf-510/receipt.json",
+        "work/debian-debconf-003/receipt.json"
+      ]
+    },
+    {
+      "package": "debian-archive-keyring",
+      "status": "published",
+      "source": "debian-archive-keyring",
+      "architecture": "all",
+      "retained": [
+        "work/debian-debian-archive-keyring-102/receipt.json",
+        "work/frozen-base-architecture-all-20261114-001/receipt.json",
+        "work/debian-debian-archive-keyring-510/receipt.json"
+      ]
+    },
+    {
+      "package": "debian-faq",
+      "status": "missing",
+      "source": "debian-faq",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "debianutils",
+      "status": "published",
+      "source": "debianutils",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-debianutils-510/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-debianutils/receipt.json",
+        "work/port-fallthrough-20261111-009-desktop-services-debianutils/receipt.json",
+        "work/debian-debianutils-003/receipt.json"
+      ]
+    },
+    {
+      "package": "diffutils",
+      "status": "published",
+      "source": "diffutils",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-diffutils-002/receipt.json",
+        "work/port-fallthrough-20261111-009-desktop-services-diffutils/receipt.json",
+        "work/debian-diffutils-510/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-diffutils/receipt.json"
+      ]
+    },
+    {
+      "package": "dmidecode",
+      "status": "missing",
+      "source": "dmidecode",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "dmsetup",
+      "status": "published",
+      "source": "lvm2",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-lvm2/receipt.json"
+      ]
+    },
+    {
+      "package": "doc-debian",
+      "status": "missing",
+      "source": "doc-debian",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "dpkg",
+      "status": "published",
+      "source": "dpkg",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-desktop-services-dpkg/receipt.json",
+        "work/sbuild-ready-20261102-003-dpkg/receipt.json"
+      ]
+    },
+    {
+      "package": "e2fsprogs",
+      "status": "published",
+      "source": "e2fsprogs",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json"
+      ]
+    },
+    {
+      "package": "eject",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "file",
+      "status": "missing",
+      "source": "file",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "findutils",
+      "status": "published",
+      "source": "findutils",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-findutils/receipt.json",
+        "work/debian-findutils-540/receipt.json",
+        "work/port-fallthrough-20261111-009-desktop-services-findutils/receipt.json"
+      ]
+    },
+    {
+      "package": "firmware-linux-free",
+      "status": "missing",
+      "source": "firmware-free",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "gettext-base",
+      "status": "missing",
+      "source": "gettext",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "gpgv",
+      "status": "published",
+      "source": "gnupg2",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-base-init-20261114-010-desktop-services-gnupg2/receipt.json"
+      ]
+    },
+    {
+      "package": "grep",
+      "status": "published",
+      "source": "grep",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-boot-media-20261111-025-desktop-services-grep/receipt.json",
+        "work/debian-grep-520/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-grep/receipt.json"
+      ]
+    },
+    {
+      "package": "groff-base",
+      "status": "missing",
+      "source": "groff",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "grub-common",
+      "status": "missing",
+      "source": "grub2",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "grub-efi-amd64",
+      "status": "platform-mapping",
+      "source": "grub2",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "grub-pc",
+      "status": "platform-mapping",
+      "source": "grub2",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "grub2-common",
+      "status": "missing",
+      "source": "grub2",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "gzip",
+      "status": "published",
+      "source": "gzip",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-gzip-004/receipt.json",
+        "work/port-fallthrough-20261111-009-desktop-services-gzip/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-gzip/receipt.json",
+        "work/debian-gzip-510/receipt.json",
+        "work/debian-gzip-003/receipt.json"
+      ]
+    },
+    {
+      "package": "hostname",
+      "status": "missing",
+      "source": "hostname",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "ifupdown",
+      "status": "published",
+      "source": "ifupdown",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ifupdown/receipt.json"
+      ]
+    },
+    {
+      "package": "init",
+      "status": "published",
+      "source": "init-system-helpers",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-fallthrough-20261111-009-desktop-services-init-system-helpers/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-init-system-helpers/receipt.json"
+      ]
+    },
+    {
+      "package": "init-system-helpers",
+      "status": "published",
+      "source": "init-system-helpers",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json",
+        "work/debian-init-system-helpers-002/receipt.json",
+        "work/debian-init-system-helpers-510/receipt.json",
+        "work/debian-init-system-helpers-005/receipt.json"
+      ]
+    },
+    {
+      "package": "initramfs-tools",
+      "status": "published",
+      "source": "initramfs-tools",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "initramfs-tools-core",
+      "status": "published",
+      "source": "initramfs-tools",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "installation-report",
+      "status": "missing",
+      "source": "installation-report",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "iproute2",
+      "status": "published",
+      "source": "iproute2",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-base-runtime-producers-20261114-002-desktop-services-iproute2/receipt.json"
+      ]
+    },
+    {
+      "package": "iputils-ping",
+      "status": "missing",
+      "source": "iputils",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "isc-dhcp-client",
+      "status": "missing",
+      "source": "isc-dhcp",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "kmod",
+      "status": "published",
+      "source": "kmod",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-013-desktop-services-kmod/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-kmod/receipt.json"
+      ]
+    },
+    {
+      "package": "krb5-locales",
+      "status": "missing",
+      "source": "krb5",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "laptop-detect",
+      "status": "missing",
+      "source": "laptop-detect",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "less",
+      "status": "published",
+      "source": "less",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-less/receipt.json"
+      ]
+    },
+    {
+      "package": "linux-base",
+      "status": "published",
+      "source": "linux-base",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "linux-image-amd64",
+      "status": "platform-mapping",
+      "source": "linux-signed-amd64",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "locales",
+      "status": "published",
+      "source": "glibc",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "login",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "logrotate",
+      "status": "missing",
+      "source": "logrotate",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "logsave",
+      "status": "published",
+      "source": "e2fsprogs",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-007-base-libraries-e2fsprogs/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-e2fsprogs/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-004-binary-rebuilds-e2fsprogs/receipt.json"
+      ]
+    },
+    {
+      "package": "lsof",
+      "status": "missing",
+      "source": "lsof",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "man-db",
+      "status": "missing",
+      "source": "man-db",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "manpages",
+      "status": "missing",
+      "source": "manpages",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "mawk",
+      "status": "published",
+      "source": "mawk",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-mawk-510/receipt.json",
+        "work/debian-mawk-002/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-mawk/receipt.json",
+        "work/port-fallthrough-20261111-009-desktop-services-mawk/receipt.json"
+      ]
+    },
+    {
+      "package": "media-types",
+      "status": "retained-review",
+      "source": "media-types",
+      "architecture": "all",
+      "retained": [
+        "work/debian-media-types-101/receipt.json",
+        "work/debian-media-types-510/receipt.json"
+      ]
+    },
+    {
+      "package": "mount",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "nano",
+      "status": "published",
+      "source": "nano",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-netinstall-base-20261113-002-desktop-services-nano/receipt.json"
+      ]
+    },
+    {
+      "package": "ncurses-base",
+      "status": "retained-review",
+      "source": "ncurses",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-gap-all-20261114-002/receipt.json"
+      ]
+    },
+    {
+      "package": "ncurses-bin",
+      "status": "published",
+      "source": "ncurses",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-ncurses-509/receipt.json",
+        "work/port-boot-media-20261111-025-desktop-services-ncurses/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-ncurses/receipt.json"
+      ]
+    },
+    {
+      "package": "ncurses-term",
+      "status": "missing",
+      "source": "ncurses",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "netbase",
+      "status": "missing",
+      "source": "netbase",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "netcat-traditional",
+      "status": "missing",
+      "source": "netcat",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "nftables",
+      "status": "missing",
+      "source": "nftables",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "openssh-client",
+      "status": "published",
+      "source": "openssh",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-base-blockers-20261114-001-desktop-services-openssh/receipt.json"
+      ]
+    },
+    {
+      "package": "openssl",
+      "status": "published",
+      "source": "openssl",
+      "architecture": "amd64",
+      "retained": [
+        "work/sbuild-openssl-005/receipt.json",
+        "work/port-gcc14-zero-regs-consumers-20261113-004-desktop-services-openssl/receipt.json"
+      ]
+    },
+    {
+      "package": "os-prober",
+      "status": "missing",
+      "source": "os-prober",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "passwd",
+      "status": "published",
+      "source": "shadow",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-base-init-20261114-008-desktop-services-shadow/receipt.json"
+      ]
+    },
+    {
+      "package": "pci.ids",
+      "status": "missing",
+      "source": "pci.ids",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "pciutils",
+      "status": "missing",
+      "source": "pciutils",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "perl",
+      "status": "published",
+      "source": "perl",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-perl-base-20261114-002-desktop-services-perl/receipt.json"
+      ]
+    },
+    {
+      "package": "perl-base",
+      "status": "published",
+      "source": "perl",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-perl-base-20261114-002-desktop-services-perl/receipt.json"
+      ]
+    },
+    {
+      "package": "pinentry-curses",
+      "status": "missing",
+      "source": "pinentry",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "procps",
+      "status": "missing",
+      "source": "procps",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "psmisc",
+      "status": "missing",
+      "source": "psmisc",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "python3",
+      "status": "published",
+      "source": "python3-defaults",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-python3-defaults/receipt.json",
+        "work/port-pipeline-20261104-020-base-libraries-python3-defaults/receipt.json"
+      ]
+    },
+    {
+      "package": "python3-apt",
+      "status": "missing",
+      "source": "python-apt",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "python3-debconf",
+      "status": "retained-review",
+      "source": "debconf",
+      "architecture": "all",
+      "retained": [
+        "work/debian-debconf-510/receipt.json",
+        "work/debian-debconf-003/receipt.json"
+      ]
+    },
+    {
+      "package": "python3-debian",
+      "status": "missing",
+      "source": "python-debian",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "python3-debianbts",
+      "status": "missing",
+      "source": "python-debianbts",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "python3-httplib2",
+      "status": "missing",
+      "source": "python-httplib2",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "python3-minimal",
+      "status": "published",
+      "source": "python3-defaults",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-python3-defaults/receipt.json",
+        "work/port-pipeline-20261104-020-base-libraries-python3-defaults/receipt.json"
+      ]
+    },
+    {
+      "package": "python3-reportbug",
+      "status": "missing",
+      "source": "reportbug",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "readline-common",
+      "status": "published",
+      "source": "readline",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "reportbug",
+      "status": "missing",
+      "source": "reportbug",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "sed",
+      "status": "published",
+      "source": "sed",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-fallthrough-20261111-009-desktop-services-sed/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-sed/receipt.json",
+        "work/debian-sed-540/receipt.json"
+      ]
+    },
+    {
+      "package": "sensible-utils",
+      "status": "published",
+      "source": "sensible-utils",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "shim-signed",
+      "status": "platform-mapping",
+      "source": "shim-signed",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "systemd",
+      "status": "retained-review",
+      "source": "systemd",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json"
+      ]
+    },
+    {
+      "package": "systemd-sysv",
+      "status": "retained-review",
+      "source": "systemd",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json"
+      ]
+    },
+    {
+      "package": "systemd-timesyncd",
+      "status": "retained-review",
+      "source": "systemd",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json"
+      ]
+    },
+    {
+      "package": "sysvinit-utils",
+      "status": "missing",
+      "source": "sysvinit",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "tar",
+      "status": "published",
+      "source": "tar",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-tar/receipt.json",
+        "work/sbuild-ready-20261102-003-tar/receipt.json"
+      ]
+    },
+    {
+      "package": "tasksel",
+      "status": "missing",
+      "source": "tasksel",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "tasksel-data",
+      "status": "missing",
+      "source": "tasksel",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "traceroute",
+      "status": "missing",
+      "source": "traceroute",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "tzdata",
+      "status": "retained-review",
+      "source": "tzdata",
+      "architecture": "all",
+      "retained": [
+        "work/debian-tzdata-510/receipt.json",
+        "work/frozen-base-gap-all-20261114-002/receipt.json",
+        "work/debian-tzdata-102/receipt.json"
+      ]
+    },
+    {
+      "package": "ucf",
+      "status": "published",
+      "source": "ucf",
+      "architecture": "all",
+      "retained": [
+        "work/frozen-base-architecture-all-20261114-001/receipt.json"
+      ]
+    },
+    {
+      "package": "udev",
+      "status": "retained-review",
+      "source": "systemd",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-017-base-libraries-systemd/receipt.json",
+        "work/port-gcc14-workstation-blockers-20261113-003-base-libraries-systemd/receipt.json"
+      ]
+    },
+    {
+      "package": "usbutils",
+      "status": "missing",
+      "source": "usbutils",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "util-linux",
+      "status": "published",
+      "source": "util-linux",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-local-storage-base-20261114-002-desktop-services-util-linux/receipt.json"
+      ]
+    },
+    {
+      "package": "vim-common",
+      "status": "missing",
+      "source": "vim",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "vim-tiny",
+      "status": "missing",
+      "source": "vim",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "wamerican",
+      "status": "missing",
+      "source": "scowl",
+      "architecture": "all",
+      "retained": []
+    },
+    {
+      "package": "wget",
+      "status": "missing",
+      "source": "wget",
+      "architecture": "amd64",
+      "retained": []
+    },
+    {
+      "package": "whiptail",
+      "status": "published",
+      "source": "newt",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-pipeline-20261104-003-desktop-services-newt/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-base-libraries-newt/receipt.json"
+      ]
+    },
+    {
+      "package": "xz-utils",
+      "status": "published",
+      "source": "xz-utils",
+      "architecture": "amd64",
+      "retained": [
+        "work/port-fallthrough-20261111-009-desktop-services-xz-utils/receipt.json",
+        "work/port-gcc14-workstation-factory-20261113-001-desktop-services-xz-utils/receipt.json",
+        "work/debian-xz-utils-504/receipt.json"
+      ]
+    },
+    {
+      "package": "zlib1g",
+      "status": "published",
+      "source": "zlib",
+      "architecture": "amd64",
+      "retained": [
+        "work/debian-zlib-205/receipt.json",
+        "work/gcc14-zlib-sbuild-20261113-002/receipt.json",
+        "work/debian-zlib-504/receipt.json",
+        "work/port-gcc14-boot-media-20261113-003-binary-rebuilds-zlib/receipt.json",
+        "work/debian-zlib-204/receipt.json",
+        "work/manual-zlib-20261111-012/receipt.json",
+        "work/debian-zlib-503/receipt.json"
+      ]
+    }
+  ]
+}

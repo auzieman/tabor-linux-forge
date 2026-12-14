@@ -1,0 +1,9 @@
+{
+  "package": "webkit2gtk",
+  "source_patch": {
+    "path": "patches/webkit2gtk/0005-cairo-cloop-gtk3-reference.patch",
+    "sha256": "751ba9732652a94fafef8e631431f596c010fa3dad8a8e6272992054ed493b62",
+    "version": "2.52.6-1+spe1",
+    "changelog_entry": "Use signed Debian 2.52.6 PowerPC Cairo reference for A1222; explicit CLoop/no-JIT and GTK3 flavour; preserve video, Web Audio, WebGL and normal codecs."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "status": "source-input-candidate-not-release-qualified",
+  "source_project": "amigaos-toolchain_patch",
+  "efl_source_fix_commit": "ed7addb2340dde59486c3b4c19158b43f92ff8c9",
+  "efl_quilt_series_sha256": "ef82c8f1bf2794bde1622ee812a996e08b43f5b625155ed80831e492268dbc72",
+  "source_lock": {
+    "path": "workstation-app-sources.lock.json",
+    "sha256": "4be94e08a3ab439e261fd592977f34a1f49369c7e59d2493821c8fac7e0aad5e"
+  },
+  "plans": [
+    {
+      "path": "plans/apps-efl-patched-20261119.json",
+      "sha256": "7230e24daf5f3633339c25ce0cddc98d49e1d0ba3047e5da97ff25c7f8e0b342"
+    },
+    {
+      "path": "plans/apps-geany-20261119.json",
+      "sha256": "2eb7fd576dd09515b82be2c743ad5c3c9220f4f583d1da8217390db07487f674"
+    },
+    {
+      "path": "plans/apps-gimp-20261119.json",
+      "sha256": "8553718fc0841d1be5925cbc98f176ead1034369bbe48133b351b76e1a6eeab3"
+    },
+    {
+      "path": "plans/apps-libreoffice-20261119.json",
+      "sha256": "6631209e219e4cfd357958acdfaffdb9c30410481722e77edd2f1c7f422f3a4a"
+    },
+    {
+      "path": "plans/apps-terminology-20261119.json",
+      "sha256": "e4bc6b3bb9f419410d5f40ffb1a375b3a775768f9da9e92556b87e96151e30f6"
+    },
+    {
+      "path": "plans/apps-terminology-data-20261119.json",
+      "sha256": "aa3cb759eaa8fd6440a96d2445b9d56fc1d9f526ff0312bbb7a519406ba74c72"
+    }
+  ],
+  "metadata_audits": [
+    {
+      "scope": "geany,gimp,libreoffice",
+      "receipt_sha256": "5a8c8e3e53a715120300df04a15263063bad4328a6cb08fac2f2639ddf45a511"
+    },
+    {
+      "scope": "gtk+3.0,gcc-defaults",
+      "receipt_sha256": "4f1e6b3151d9f755c98f51c12fc71862b35b056086bb0abb4052d1b7c5b4f376"
+    }
+  ],
+  "qualified_sdk_export": null,
+  "native_build_root_export": null,
+  "build_launched": false,
+  "target_installed": false,
+  "terminology_source_patch": {
+    "toolchain_path": "patches/terminology/0001-add-pixman-build-dependency.patch",
+    "sha256": "c2e101ad5173db881376cba1f57ce8c109c6cef488d7b9ed6cd5a0c2c1ddbd6d",
+    "source_version": "1.14.0-1+spe1",
+    "spec_sha256": "37f0ce8c23ae69fba4e2593d8a84dafa6f57055063d87e15d4122cb639c4a837"
+  }
+}

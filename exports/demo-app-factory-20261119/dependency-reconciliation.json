@@ -1,0 +1,962 @@
+{
+  "initial_gap_report_sha256": "dcdd324b223ec17d90e41ed4ffb024880c45238808a97a7ffc96dd39fd1476cf",
+  "plan_sha256": "7bac319ff8d67197c908e947915feb4247634fc6cb4b99dc35b299409a61ecb1",
+  "producer_candidates": 146,
+  "selected_pinned_producers": 146,
+  "unselected_candidates": [],
+  "producers": {
+    "graphene": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-base1.0: libgraphene-1.0-dev"
+      ]
+    },
+    "libtheora": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-base1.0: libtheora-dev",
+        "ffmpeg: libtheora-dev"
+      ]
+    },
+    "libvisual": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-base1.0: libvisual-0.4-dev"
+      ]
+    },
+    "libcaca": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libcaca-dev",
+        "ffmpeg: libcaca-dev"
+      ]
+    },
+    "libshout": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libshout-dev"
+      ]
+    },
+    "jackd2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libjack-jackd2-dev",
+        "ffmpeg: libjack-jackd2-dev",
+        "pipewire: libjack-jackd2-dev"
+      ]
+    },
+    "lame": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libmp3lame-dev",
+        "ffmpeg: libmp3lame-dev"
+      ]
+    },
+    "twolame": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libtwolame-dev",
+        "ffmpeg: libtwolame-dev"
+      ]
+    },
+    "v4l-utils": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-good1.0: libv4l-dev",
+        "pipewire: libv4l-dev",
+        "gegl: libv4l-dev"
+      ]
+    },
+    "ladspa-sdk": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: ladspa-sdk",
+        "ffmpeg: ladspa-sdk"
+      ]
+    },
+    "aom": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libaom-dev",
+        "ffmpeg: libaom-dev"
+      ]
+    },
+    "libass": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libass-dev",
+        "ffmpeg: libass-dev"
+      ]
+    },
+    "libavtp": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libavtp-dev"
+      ]
+    },
+    "bluez": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libbluetooth-dev",
+        "pulseaudio: libbluetooth-dev",
+        "pipewire: libbluetooth-dev"
+      ]
+    },
+    "libbs2b": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libbs2b-dev",
+        "ffmpeg: libbs2b-dev"
+      ]
+    },
+    "chromaprint": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libchromaprint-dev",
+        "ffmpeg: libchromaprint-dev"
+      ]
+    },
+    "libdc1394": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libdc1394-dev",
+        "ffmpeg: libdc1394-dev"
+      ]
+    },
+    "libdca": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libdca-dev"
+      ]
+    },
+    "libde265": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libde265-dev"
+      ]
+    },
+    "libdvdnav": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libdvdnav-dev",
+        "ffmpeg: libdvdnav-dev"
+      ]
+    },
+    "exempi": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libexempi-dev"
+      ]
+    },
+    "faad2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libfaad-dev"
+      ]
+    },
+    "fluidsynth": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libfluidsynth-dev"
+      ]
+    },
+    "libfreeaptx": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libfreeaptx-dev",
+        "pipewire: libfreeaptx-dev"
+      ]
+    },
+    "game-music-emu": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libgme-dev",
+        "ffmpeg: libgme-dev"
+      ]
+    },
+    "libgsm": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libgsm1-dev",
+        "ffmpeg: libgsm1-dev"
+      ]
+    },
+    "libkate": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libkate-dev"
+      ]
+    },
+    "liblc3": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: liblc3-dev",
+        "pipewire: liblc3-dev"
+      ]
+    },
+    "libldac": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libldacbt-enc-dev",
+        "pipewire: libldacbt-abr-dev",
+        "pipewire: libldacbt-enc-dev"
+      ]
+    },
+    "lilv": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: liblilv-dev",
+        "ffmpeg: liblilv-dev",
+        "pipewire: liblilv-dev"
+      ]
+    },
+    "liblrdf": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: liblrdf0-dev"
+      ]
+    },
+    "libltc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libltc-dev"
+      ]
+    },
+    "mjpegtools": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libmjpegtools-dev"
+      ]
+    },
+    "libmodplug": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libmodplug-dev"
+      ]
+    },
+    "libmpc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libmpcdec-dev"
+      ]
+    },
+    "neon27": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libneon27-dev"
+      ]
+    },
+    "libnice": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libnice-dev"
+      ]
+    },
+    "openal-soft": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libopenal-dev",
+        "ffmpeg: libopenal-dev",
+        "mpg123: libopenal-dev"
+      ]
+    },
+    "openexr": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libopenexr-dev",
+        "gegl: libopenexr-dev",
+        "gimp: libopenexr-dev"
+      ]
+    },
+    "openh264": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libopenh264-dev",
+        "chromium: libopenh264-dev"
+      ]
+    },
+    "openni2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libopenni2-dev"
+      ]
+    },
+    "qrencode": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libqrencode-dev"
+      ]
+    },
+    "librsvg": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: librsvg2-dev",
+        "ffmpeg: librsvg2-dev",
+        "efl: librsvg2-dev",
+        "gegl: librsvg2-dev",
+        "gimp: librsvg2-dev"
+      ]
+    },
+    "sbc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsbc-dev",
+        "pulseaudio: libsbc-dev",
+        "pipewire: libsbc-dev"
+      ]
+    },
+    "libsndfile": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsndfile1-dev",
+        "libopenmpt: libsndfile1-dev",
+        "pulseaudio: libsndfile1-dev",
+        "pipewire: libsndfile1-dev",
+        "efl: libsndfile-dev",
+        "jack-audio-connection-kit: libsndfile1-dev"
+      ]
+    },
+    "soundtouch": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsoundtouch-dev"
+      ]
+    },
+    "spandsp": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libspandsp-dev"
+      ]
+    },
+    "srt": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsrt-gnutls-dev",
+        "ffmpeg: libsrt-gnutls-dev"
+      ]
+    },
+    "libsrtp2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsrtp2-dev"
+      ]
+    },
+    "svt-av1": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libsvtav1enc-dev",
+        "ffmpeg: libsvtav1enc-dev"
+      ]
+    },
+    "vo-aacenc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libvo-aacenc-dev"
+      ]
+    },
+    "vo-amrwbenc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libvo-amrwbenc-dev",
+        "ffmpeg: libvo-amrwbenc-dev"
+      ]
+    },
+    "libwebp": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libwebp-dev",
+        "ffmpeg: libwebp-dev",
+        "efl: libwebp-dev",
+        "gegl: libwebp-dev",
+        "gimp: libwebp-dev"
+      ]
+    },
+    "wildmidi": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libwildmidi-dev"
+      ]
+    },
+    "wpebackend-fdo": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libwpebackend-fdo-1.0-dev"
+      ]
+    },
+    "x265": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libx265-dev",
+        "ffmpeg: libx265-dev"
+      ]
+    },
+    "xvidcore": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libxvidcore-dev",
+        "ffmpeg: libxvidcore-dev"
+      ]
+    },
+    "zbar": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libzbar-dev"
+      ]
+    },
+    "zvbi": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-bad1.0: libzvbi-dev",
+        "ffmpeg: libzvbi-dev"
+      ]
+    },
+    "a52dec": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: liba52-0.7.4-dev"
+      ]
+    },
+    "libcdio": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: libcdio-dev"
+      ]
+    },
+    "libdvdread": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: libdvdread-dev",
+        "ffmpeg: libdvdread-dev"
+      ]
+    },
+    "mpeg2dec": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: libmpeg2-4-dev"
+      ]
+    },
+    "libsidplay": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: libsidplay1-dev"
+      ]
+    },
+    "x264": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gst-plugins-ugly1.0: libx264-dev",
+        "ffmpeg: libx264-dev"
+      ]
+    },
+    "aribb24": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libaribb24-dev"
+      ]
+    },
+    "libbluray": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libbluray-dev"
+      ]
+    },
+    "libcdio-paranoia": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libcdio-paranoia-dev"
+      ]
+    },
+    "codec2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libcodec2-dev"
+      ]
+    },
+    "jpeg-xl": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libjxl-dev",
+        "efl: libjxl-dev",
+        "gimp: libjxl-dev"
+      ]
+    },
+    "libplacebo": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libplacebo-dev"
+      ]
+    },
+    "pocketsphinx": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libpocketsphinx-dev"
+      ]
+    },
+    "librabbitmq": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: librabbitmq-dev"
+      ]
+    },
+    "rust-rav1e": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: librav1e-dev"
+      ]
+    },
+    "librist": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: librist-dev"
+      ]
+    },
+    "rubberband": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: librubberband-dev"
+      ]
+    },
+    "shine": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libshine-dev"
+      ]
+    },
+    "samba": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libsmbclient-dev",
+        "pulseaudio: libtdb-dev"
+      ]
+    },
+    "snappy": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libsnappy-dev"
+      ]
+    },
+    "libsoxr": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libsoxr-dev",
+        "pulseaudio: libsoxr-dev"
+      ]
+    },
+    "tesseract": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libtesseract-dev"
+      ]
+    },
+    "libvidstab": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libvidstab-dev"
+      ]
+    },
+    "zimg": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libzimg-dev"
+      ]
+    },
+    "zeromq3": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: libzmq3-dev"
+      ]
+    },
+    "ocl-icd": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: ocl-icd-opencl-dev | opencl-dev"
+      ]
+    },
+    "nasm": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: nasm"
+      ]
+    },
+    "tree": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "ffmpeg: tree"
+      ]
+    },
+    "portaudio19": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "libopenmpt: portaudio19-dev",
+        "mpg123: portaudio19-dev"
+      ]
+    },
+    "lirc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pulseaudio: liblirc-dev"
+      ]
+    },
+    "libcamera": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pipewire: libcamera-dev"
+      ]
+    },
+    "libcanberra": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pipewire: libcanberra-dev"
+      ]
+    },
+    "libffado": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pipewire: libffado-dev",
+        "jack-audio-connection-kit: libffado-dev"
+      ]
+    },
+    "roc-toolkit": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pipewire: libroc-dev"
+      ]
+    },
+    "modemmanager": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pipewire: modemmanager-dev"
+      ]
+    },
+    "libheif": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libheif-dev",
+        "gimp: libheif-dev"
+      ]
+    },
+    "libinput": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libinput-dev"
+      ]
+    },
+    "poppler": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libpoppler-cpp-dev",
+        "gegl: libpoppler-glib-dev",
+        "gimp: libpoppler-glib-dev"
+      ]
+    },
+    "libraw": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libraw-dev",
+        "gegl: libraw-dev"
+      ]
+    },
+    "scim": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libscim-dev"
+      ]
+    },
+    "libspectre": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libspectre-dev"
+      ]
+    },
+    "tiff": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libtiff-dev",
+        "gegl: libtiff-dev",
+        "gimp: libtiff-dev",
+        "gdk-pixbuf: libtiff-dev",
+        "lcms2: libtiff-dev",
+        "openjpeg2: libtiff-dev"
+      ]
+    },
+    "vlc": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "efl: libvlc-dev"
+      ]
+    },
+    "z3": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "llvm-toolchain-19: libz3-dev"
+      ]
+    },
+    "pthreadpool": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libpthreadpool-dev"
+      ]
+    },
+    "double-conversion": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libdouble-conversion-dev"
+      ]
+    },
+    "libxnvctrl": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libxnvctrl-dev"
+      ]
+    },
+    "libsecret": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libsecret-1-dev"
+      ]
+    },
+    "speech-dispatcher": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libspeechd-dev"
+      ]
+    },
+    "hunspell": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "chromium: libhunspell-dev",
+        "enchant-2: libhunspell-dev"
+      ]
+    },
+    "vala": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gspell: valac",
+        "gegl: valac",
+        "gimp: valac",
+        "babl: valac",
+        "gtksourceview4: valac"
+      ]
+    },
+    "lapack": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: libblas-dev"
+      ]
+    },
+    "gexiv2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: libgexiv2-dev",
+        "gimp: libgexiv2-dev"
+      ]
+    },
+    "lensfun": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: liblensfun-dev"
+      ]
+    },
+    "maxflow": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: libmaxflow-dev"
+      ]
+    },
+    "libspiro": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: libspiro-dev"
+      ]
+    },
+    "suitesparse": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gegl: libsuitesparse-dev"
+      ]
+    },
+    "libcloudproviders": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gtk+3.0: libcloudproviders-dev"
+      ]
+    },
+    "colord": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gtk+3.0: libcolord-dev"
+      ]
+    },
+    "qt6-base": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "audacious: qt6-base-dev"
+      ]
+    },
+    "qt6-svg": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "audacious: qt6-svg-dev"
+      ]
+    },
+    "libxfce4ui": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "mousepad: libxfce4ui-2-dev"
+      ]
+    },
+    "xfconf": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "mousepad: libxfconf-0-dev"
+      ]
+    },
+    "xfce4-dev-tools": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "mousepad: xfce4-dev-tools"
+      ]
+    },
+    "glib-networking": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: glib-networking"
+      ]
+    },
+    "appstream-glib": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libappstream-glib-dev"
+      ]
+    },
+    "cfitsio": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libcfitsio-dev"
+      ]
+    },
+    "exiv2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libexiv2-dev"
+      ]
+    },
+    "ghostscript": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libgs-dev"
+      ]
+    },
+    "libmypaint": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libmypaint-dev"
+      ]
+    },
+    "libwmf": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gimp: libwmf-dev"
+      ]
+    },
+    "libsamplerate": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "alsa-utils: libsamplerate-dev",
+        "jack-audio-connection-kit: libsamplerate-dev"
+      ]
+    },
+    "gcc-defaults": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "fftw3: gfortran"
+      ]
+    },
+    "mpi-defaults": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "fftw3: mpi-default-dev"
+      ]
+    },
+    "chafa": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "harfbuzz: libchafa-dev"
+      ]
+    },
+    "apache2": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "openjpeg2: dh-apache2"
+      ]
+    },
+    "java-common": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "openjpeg2: default-jdk"
+      ]
+    },
+    "libthai": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "pango1.0: libthai-dev"
+      ]
+    },
+    "hspell": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "enchant-2: hspell"
+      ]
+    },
+    "aspell": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "enchant-2: libpspell-dev"
+      ]
+    },
+    "libvoikko": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "enchant-2: libvoikko-dev"
+      ]
+    },
+    "spirv-tools": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "glslang: spirv-tools"
+      ]
+    },
+    "glade": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "gtksourceview4: libgladeui-dev",
+        "libpeas: libgladeui-dev"
+      ]
+    },
+    "zita-alsa-pcmi": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "jack-audio-connection-kit: libzita-alsa-pcmi-dev"
+      ]
+    },
+    "zita-resampler": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "jack-audio-connection-kit: libzita-resampler-dev"
+      ]
+    },
+    "libxslt": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "lxml: libxslt1-dev"
+      ]
+    },
+    "cython": {
+      "disposition": "source-pinned-and-selected-awaiting-build-readiness",
+      "consumers": [
+        "lxml: cython3"
+      ]
+    }
+  },
+  "limitation": "Pinned source selection does not establish dependency installation, complete binaries or hardware acceptance"
+}

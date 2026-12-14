@@ -1,0 +1,36 @@
+--- a/debian/control
++++ b/debian/control
+@@ -7,11 +7,11 @@
+ Build-Depends:
+  cmake,
+  debhelper-compat (= 13),
+- libavcodec-dev,
+- libavformat-dev,
++ libavcodec-dev <!stage1>,
++ libavformat-dev <!stage1>,
+  libgtest-dev <!nocheck>,
+- libswresample-dev,
++ libswresample-dev <!stage1>,
+  python3-docutils
+ Standards-Version: 4.6.2
+ Section: libs
+ Homepage: https://acoustid.org/chromaprint
+@@ -46,6 +46,7 @@
+  accurate identifier for record tracks
+ 
+ Package: libchromaprint-tools
++Build-Profiles: <!stage1>
+ Section: sound
+ Architecture: any
+ Depends:
+--- a/debian/rules
++++ b/debian/rules
+@@ -2,7 +2,7 @@
+ # -*- makefile -*-
+ # export DH_VERBOSE=1
+ 
+-CONFIGURE_FLAGS  = -DBUILD_TOOLS=ON
++CONFIGURE_FLAGS  = -DBUILD_TOOLS=$(if $(filter stage1,$(DEB_BUILD_PROFILES)),OFF,ON)
+ CONFIGURE_FLAGS += -DBUILD_SHARED_LIBS=ON
+ CONFIGURE_FLAGS += -DLIB_SUFFIX="/$(DEB_HOST_MULTIARCH)"
+ CONFIGURE_FLAGS += -DFFT_LIB=kissfft

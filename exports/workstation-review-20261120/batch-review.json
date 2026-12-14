@@ -1,0 +1,3571 @@
+{
+  "schema": "tabor.workstation-batch-review.v1",
+  "scope": "Maintained 628-source plan, patched requests and overrides; 590 cross requests plus 38 native independent requests. Metadata readiness is not build/architecture/hardware qualification.",
+  "counts": {
+    "ok": 411,
+    "broken": 217
+  },
+  "ready_sources": [
+    "gstreamer1.0",
+    "ejamz",
+    "mbedtls",
+    "libgit2",
+    "usbutils",
+    "cups",
+    "curl",
+    "gobject-introspection",
+    "libglu",
+    "libglvnd",
+    "libva",
+    "mesa",
+    "nss",
+    "python3-defaults",
+    "python3-stdlib-extensions",
+    "vulkan-loader",
+    "binutils",
+    "flite",
+    "glew",
+    "glslang",
+    "java-common",
+    "libthai",
+    "nano",
+    "terminology",
+    "sudo",
+    "pciutils",
+    "x11-apps",
+    "x11-utils",
+    "x11-xserver-utils",
+    "dosfstools",
+    "ntfs-3g",
+    "parted",
+    "a52dec",
+    "aribb24",
+    "aspell",
+    "double-conversion",
+    "exempi",
+    "faad2",
+    "game-music-emu",
+    "graphene",
+    "hunspell",
+    "lensfun",
+    "libavtp",
+    "libcdio",
+    "libcdio-paranoia",
+    "libdc1394",
+    "libdca",
+    "libdvdnav",
+    "libdvdread",
+    "libfreeaptx",
+    "libgsm",
+    "liblc3",
+    "libltc",
+    "libmodplug",
+    "librabbitmq",
+    "librist",
+    "libsidplay",
+    "libsoxr",
+    "libspiro",
+    "libsrtp2",
+    "libvidstab",
+    "libxnvctrl",
+    "libxslt",
+    "maxflow",
+    "neon27",
+    "ocl-icd",
+    "openh264",
+    "sbc",
+    "shine",
+    "soundtouch",
+    "spirv-tools",
+    "tree",
+    "vo-aacenc",
+    "vo-amrwbenc",
+    "wildmidi",
+    "xfce4-dev-tools",
+    "xvidcore",
+    "zimg",
+    "zita-alsa-pcmi",
+    "zvbi",
+    "libmd",
+    "attr",
+    "dash",
+    "libsepol",
+    "pcre2",
+    "gzip",
+    "base-files",
+    "debianutils",
+    "diffutils",
+    "findutils",
+    "grep",
+    "sed",
+    "mawk",
+    "dpkg",
+    "base-passwd",
+    "init-system-helpers",
+    "acl",
+    "tar",
+    "bash",
+    "coreutils",
+    "zlib",
+    "libpng1.6",
+    "pixman",
+    "libdrm",
+    "libpciaccess",
+    "libevdev",
+    "xserver-xorg-input-evdev",
+    "xinit",
+    "xorg-server",
+    "mtdev",
+    "libxcrypt",
+    "expat",
+    "freetype",
+    "fontconfig",
+    "fribidi",
+    "openssl",
+    "lua5.1",
+    "libxkbcommon",
+    "libxkbfile",
+    "libfontenc",
+    "libxfont",
+    "libxcvt",
+    "libxshmfence",
+    "x11-xkb-utils",
+    "libvncserver",
+    "x11vnc",
+    "giflib",
+    "libpthread-stubs",
+    "libxau",
+    "libxdmcp",
+    "libxcb",
+    "libx11",
+    "libxext",
+    "libxrender",
+    "libxfixes",
+    "libxdamage",
+    "libxcomposite",
+    "libxi",
+    "libxinerama",
+    "libxcursor",
+    "libxrandr",
+    "libxtst",
+    "libxss",
+    "xcb-util",
+    "xcb-util-image",
+    "xcb-util-keysyms",
+    "bzip2",
+    "xz-utils",
+    "libzstd",
+    "ncurses",
+    "gmp",
+    "pam",
+    "pkgconf",
+    "gpm",
+    "lz4",
+    "xxhash",
+    "libbsd",
+    "readline",
+    "libffi",
+    "alsa-lib",
+    "db-defaults",
+    "e2fsprogs",
+    "fuse3",
+    "gnutls28",
+    "libarchive",
+    "libice",
+    "libidn2",
+    "libonig",
+    "libsm",
+    "libtool",
+    "libunistring",
+    "libxaw",
+    "libxt",
+    "ruby-defaults",
+    "slang2",
+    "util-linux",
+    "wayland",
+    "p11-kit",
+    "popt",
+    "tcltk-defaults",
+    "sqlite3",
+    "icu",
+    "tcl8.6",
+    "libtasn1-6",
+    "nettle",
+    "json-c",
+    "keyutils",
+    "libevent",
+    "libtextwrap",
+    "architecture-properties",
+    "iptables",
+    "kmod",
+    "libdebian-installer",
+    "libmnl",
+    "libnetfilter-conntrack",
+    "libnfnetlink",
+    "libnftnl",
+    "lzo2",
+    "blt",
+    "gdbm",
+    "libnsl",
+    "libtirpc",
+    "tk8.6",
+    "libev",
+    "libverto",
+    "libxmu",
+    "lmdb",
+    "xft",
+    "libdaemon",
+    "libxpm",
+    "libxxf86vm",
+    "c-ares",
+    "libpsl",
+    "libssh2",
+    "libusb-1.0",
+    "lm-sensors",
+    "nghttp3",
+    "ngtcp2",
+    "tcp-wrappers",
+    "cunit",
+    "libseccomp",
+    "cryptsetup",
+    "libedit",
+    "libssh",
+    "libaio",
+    "dhcpcd",
+    "ifupdown",
+    "iproute2",
+    "less",
+    "cmocka",
+    "libfido2",
+    "linux-atm",
+    "valgrind-if-available",
+    "perl",
+    "wtmpdb",
+    "cjson",
+    "dav1d",
+    "libyuv",
+    "libbpf",
+    "kronosnet",
+    "libnl3",
+    "libqb",
+    "libstatgrab",
+    "lksctp-tools",
+    "nspr",
+    "jemalloc",
+    "rtmpdump",
+    "shadow",
+    "libmicrohttpd",
+    "policykit-1",
+    "ding-libs",
+    "duktape",
+    "libconfuse",
+    "libtpms",
+    "uthash",
+    "libvdpau",
+    "libxres",
+    "libxv",
+    "libepoxy",
+    "xcb-util-renderutil",
+    "xcb-util-wm",
+    "xauth",
+    "xorg",
+    "libexif",
+    "desktop-file-utils",
+    "shared-mime-info",
+    "x11-session-utils",
+    "xdg-user-dirs",
+    "xfonts-utils",
+    "aalib",
+    "abseil",
+    "acpid",
+    "bc",
+    "bubblewrap",
+    "busybox",
+    "cairo",
+    "cdparanoia",
+    "ddcutil",
+    "exfatprogs",
+    "flac",
+    "gsettings-desktop-schemas",
+    "highway",
+    "ijs",
+    "isl",
+    "jbig2dec",
+    "jbigkit",
+    "libasyncns",
+    "libatasmart",
+    "libavc1394",
+    "libbytesize",
+    "libconfig",
+    "libdatrie",
+    "libdeflate",
+    "libdv",
+    "libebur128",
+    "libgudev",
+    "libidn",
+    "libiec61883",
+    "libmysofa",
+    "libnvme",
+    "libogg",
+    "libpaper",
+    "libpipeline",
+    "libraw1394",
+    "libsigc++-2.0",
+    "libtext-iconv-perl",
+    "libvorbis",
+    "libvpx",
+    "libwacom",
+    "libxklavier",
+    "libxmlb",
+    "libxvmc",
+    "libxxf86dga",
+    "libyaml",
+    "lua5.4",
+    "luit",
+    "man-db",
+    "mpclib3",
+    "mpfr4",
+    "opencore-amr",
+    "openfec",
+    "opus",
+    "orc",
+    "rtkit",
+    "snowball",
+    "sord",
+    "speex",
+    "speexdsp",
+    "taglib",
+    "uchardet",
+    "wavpack",
+    "webrtc-audio-processing",
+    "xf86-input-wacom",
+    "xserver-xorg-video-amdgpu",
+    "xserver-xorg-video-ati",
+    "xserver-xorg-video-fbdev",
+    "xserver-xorg-video-nouveau",
+    "xserver-xorg-video-qxl",
+    "zix",
+    "check",
+    "cppunit",
+    "cpputest",
+    "diffstat",
+    "freeglut",
+    "googletest",
+    "heimdal",
+    "i2c-tools",
+    "libiberty",
+    "libwebm",
+    "mysql-defaults",
+    "nas",
+    "libjsoncpp",
+    "libpfm4",
+    "http-parser",
+    "avahi",
+    "glib2.0",
+    "dbus",
+    "libcap-ng",
+    "brotli",
+    "newt",
+    "libxml2",
+    "sanlock",
+    "libselinux",
+    "libsemanage",
+    "e17",
+    "openssh",
+    "cdebconf",
+    "elfutils",
+    "db5.3",
+    "unbound",
+    "openldap",
+    "apt",
+    "gnupg2",
+    "debconf",
+    "adduser",
+    "debian-archive-keyring",
+    "media-types",
+    "tzdata",
+    "ca-certificates",
+    "xkeyboard-config",
+    "fonts-dejavu",
+    "xorgproto",
+    "xtrans",
+    "xcb-proto",
+    "publicsuffix",
+    "console-setup",
+    "adwaita-icon-theme",
+    "hicolor-icon-theme",
+    "xfonts-base",
+    "xfonts-encodings",
+    "alsa-topology-conf",
+    "alsa-ucm-conf",
+    "desktop-base",
+    "fonts-android",
+    "fonts-quicksand",
+    "fonts-urw-base35",
+    "iso-codes",
+    "linux-base",
+    "lsb",
+    "pci.ids",
+    "poppler-data",
+    "sgml-base",
+    "usb.ids",
+    "xfonts-100dpi",
+    "xfonts-75dpi",
+    "xfonts-scalable",
+    "xml-core",
+    "xorg-docs",
+    "javatools",
+    "mako",
+    "mate-submodules"
+  ],
+  "gaps": [
+    {
+      "consumer": "gst-plugins-base1.0",
+      "dependency": "libtheora-dev:powerpcspe (>= 1.1)",
+      "producer_candidates": [
+        "libtheora"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libtheora"
+      ]
+    },
+    {
+      "consumer": "gst-plugins-good1.0",
+      "dependency": "libgstreamer-plugins-base1.0-dev:powerpcspe (>= 1.26.0)",
+      "producer_candidates": [
+        "gst-plugins-base1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "consumer": "gst-plugins-bad1.0",
+      "dependency": "gstreamer1.0-plugins-base:powerpcspe (>= 1.26.0)",
+      "producer_candidates": [
+        "gst-plugins-base1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "consumer": "gst-plugins-ugly1.0",
+      "dependency": "libgstreamer-plugins-base1.0-dev:powerpcspe (>= 1.26.0)",
+      "producer_candidates": [
+        "gst-plugins-base1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "consumer": "gst-libav1.0",
+      "dependency": "libgstreamer-plugins-base1.0-dev:powerpcspe (>= 1.26.0)",
+      "producer_candidates": [
+        "gst-plugins-base1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "consumer": "ffmpeg",
+      "dependency": "cleancss:powerpcspe",
+      "producer_candidates": [
+        "node-clean-css"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libopenmpt",
+      "dependency": "libmpg123-dev:powerpcspe",
+      "producer_candidates": [
+        "mpg123"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "mpg123"
+      ]
+    },
+    {
+      "consumer": "pulseaudio",
+      "dependency": "libbluetooth-dev:powerpcspe",
+      "producer_candidates": [
+        "bluez"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "bluez"
+      ]
+    },
+    {
+      "consumer": "pipewire",
+      "dependency": "libbluetooth-dev:powerpcspe",
+      "producer_candidates": [
+        "bluez"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "bluez"
+      ]
+    },
+    {
+      "consumer": "efl",
+      "dependency": "libgstreamer-plugins-base1.0-dev:powerpcspe",
+      "producer_candidates": [
+        "gst-plugins-base1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gst-plugins-base1.0"
+      ]
+    },
+    {
+      "consumer": "llvm-toolchain-19",
+      "classification": "native-target-version-or-role-correction",
+      "reason": {
+        "conflict": {
+          "pkg1": {
+            "package": "libsframe1",
+            "version": "2.44-3+spe1",
+            "architecture": "powerpcspe",
+            "unsat-conflict": "libsframe1:amd64 (!= 2.44-3+spe1)"
+          },
+          "pkg2": {
+            "package": "libsframe1",
+            "version": "2.44-3",
+            "architecture": "amd64"
+          },
+          "depchain1": [
+            {
+              "depchain": [
+                {
+                  "package": "llvm-toolchain-19",
+                  "version": "1:19.1.7-3+spe2",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "binutils-dev:powerpcspe"
+                },
+                {
+                  "package": "binutils-dev",
+                  "version": "2.44-3+spe1",
+                  "architecture": "powerpcspe",
+                  "depends": "libsframe1:powerpcspe (= 2.44-3+spe1)"
+                }
+              ]
+            }
+          ],
+          "depchain2": [
+            {
+              "depchain": [
+                {
+                  "package": "llvm-toolchain-19",
+                  "version": "1:19.1.7-3+spe2",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "crossbuild-essential-powerpcspe:amd64"
+                },
+                {
+                  "package": "crossbuild-essential-powerpcspe",
+                  "version": "1.0+spe12",
+                  "architecture": "all",
+                  "depends": "binutils-powerpc-linux-gnu:amd64"
+                },
+                {
+                  "package": "binutils-powerpc-linux-gnu",
+                  "version": "2.44-3",
+                  "architecture": "amd64",
+                  "depends": "libsframe1:amd64 (>= 2.41)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "consumer": "rustc",
+      "dependency": "libllvm19:powerpcspe (>= 1:19.0.0)",
+      "producer_candidates": [
+        "llvm-toolchain-19"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "llvm-toolchain-19"
+      ]
+    },
+    {
+      "consumer": "chromium",
+      "dependency": "libclang-rt-19-dev:powerpcspe",
+      "producer_candidates": [
+        "llvm-toolchain-19"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "llvm-toolchain-19"
+      ]
+    },
+    {
+      "consumer": "mpg123",
+      "dependency": "libjack-dev:powerpcspe | libjack-dev:powerpcspe",
+      "producer_candidates": [
+        "jack-audio-connection-kit"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "jack-audio-connection-kit"
+      ]
+    },
+    {
+      "consumer": "libdecor-0",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "gspell",
+      "dependency": "libgtksourceview-4-doc:powerpcspe",
+      "producer_candidates": [
+        "gtksourceview4"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtksourceview4"
+      ]
+    },
+    {
+      "consumer": "gegl",
+      "dependency": "gir1.2-babl-0.1-dev:powerpcspe | gir1.2-babl-0.1-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "pluma",
+      "dependency": "libenchant-2-dev:powerpcspe",
+      "producer_candidates": [
+        "enchant-2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "enchant-2"
+      ]
+    },
+    {
+      "consumer": "gtk+3.0",
+      "dependency": "gir1.2-gdkpixbuf-2.0-dev:powerpcspe | gir1.2-gdkpixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "geany",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "audacious",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "mousepad",
+      "dependency": "libgspell-1-dev:powerpcspe",
+      "producer_candidates": [
+        "gspell"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gspell"
+      ]
+    },
+    {
+      "consumer": "gimp",
+      "dependency": "gegl:powerpcspe (>= 1:0.4.62)",
+      "producer_candidates": [
+        "gegl"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gegl"
+      ]
+    },
+    {
+      "consumer": "mesa-demos",
+      "dependency": "libdecor-0-dev:powerpcspe",
+      "producer_candidates": [
+        "libdecor-0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libdecor-0"
+      ]
+    },
+    {
+      "consumer": "alsa-utils",
+      "dependency": "libfftw3-dev:powerpcspe",
+      "producer_candidates": [
+        "fftw3"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "fftw3"
+      ]
+    },
+    {
+      "consumer": "at-spi2-core",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "fftw3",
+      "dependency": "gfortran:powerpcspe",
+      "producer_candidates": [
+        "gcc-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gcc-defaults"
+      ]
+    },
+    {
+      "consumer": "gdk-pixbuf",
+      "dependency": "libtiff-dev:powerpcspe",
+      "producer_candidates": [
+        "tiff"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "tiff"
+      ]
+    },
+    {
+      "consumer": "harfbuzz",
+      "dependency": "libchafa-dev:powerpcspe",
+      "producer_candidates": [
+        "chafa"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "chafa"
+      ]
+    },
+    {
+      "consumer": "lcms2",
+      "dependency": "libtiff-dev:powerpcspe",
+      "producer_candidates": [
+        "tiff"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "tiff"
+      ]
+    },
+    {
+      "consumer": "openjpeg2",
+      "dependency": "openjdk-21-jre-headless:powerpcspe",
+      "producer_candidates": [
+        "openjdk-21"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "openjdk-21"
+      ]
+    },
+    {
+      "consumer": "pango1.0",
+      "dependency": "gir1.2-harfbuzz-0.0-dev:powerpcspe (>= 8.4.0) | gir1.2-harfbuzz-0.0-dev:powerpcspe (>= 8.4.0)",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "babl",
+      "dependency": "liblcms2-dev:powerpcspe (>= 2.8)",
+      "producer_candidates": [
+        "lcms2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "lcms2"
+      ]
+    },
+    {
+      "consumer": "dbus-python",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "enchant-2",
+      "dependency": "hspell:powerpcspe (>= 0.7-2)",
+      "producer_candidates": [
+        "hspell"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "hspell"
+      ]
+    },
+    {
+      "consumer": "gtksourceview4",
+      "dependency": "gir1.2-gdk-3.0-dev:powerpcspe | gir1.2-gdk-3.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "jack-audio-connection-kit",
+      "dependency": "libffado-dev:powerpcspe",
+      "producer_candidates": [
+        "libffado"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libffado"
+      ]
+    },
+    {
+      "consumer": "libpeas",
+      "dependency": "libgladeui-dev:powerpcspe",
+      "producer_candidates": [
+        "glade"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "glade"
+      ]
+    },
+    {
+      "consumer": "lxml",
+      "dependency": "python3-bs4:powerpcspe",
+      "producer_candidates": [
+        "beautifulsoup4"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "pygobject",
+      "dependency": "python3-cairo-dev:powerpcspe (>= 1.16.0)",
+      "producer_candidates": [
+        "pycairo"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "aom",
+      "dependency": "libwebm-dev:powerpcspe (>= 1.0.0.30-2~)",
+      "producer_candidates": [
+        "libwebm"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libwebm"
+      ]
+    },
+    {
+      "consumer": "apache2",
+      "dependency": "libapr1-dev:powerpcspe",
+      "producer_candidates": [
+        "apr"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "bluez",
+      "dependency": "libebook1.2-dev:powerpcspe",
+      "producer_candidates": [
+        "evolution-data-server"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "evolution-data-server"
+      ]
+    },
+    {
+      "consumer": "colord",
+      "dependency": "argyll:powerpcspe",
+      "producer_candidates": [
+        "argyll"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "gcc-defaults",
+      "dependency": "gcc-14-base:powerpcspe (>= 14.1.0-4~)",
+      "producer_candidates": [
+        "gcc-14"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "ghostscript",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "glib-networking",
+      "dependency": "libproxy-dev:powerpcspe (>= 0.5)",
+      "producer_candidates": [
+        "libproxy"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libproxy"
+      ]
+    },
+    {
+      "consumer": "jpeg-xl",
+      "dependency": "libavif-dev:powerpcspe (>= 0.10.1)",
+      "producer_candidates": [
+        "libavif"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libavif"
+      ]
+    },
+    {
+      "consumer": "lame",
+      "dependency": "libsndfile1-dev:powerpcspe",
+      "producer_candidates": [
+        "libsndfile"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsndfile"
+      ]
+    },
+    {
+      "consumer": "libcaca",
+      "dependency": "libimlib2-dev:powerpcspe",
+      "producer_candidates": [
+        "imlib2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libcloudproviders",
+      "dependency": "valac:powerpcspe",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "libffado",
+      "dependency": "pyqt5-dev-tools:powerpcspe",
+      "producer_candidates": [
+        "pyqt5"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libinput",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "libraw",
+      "dependency": "liblcms2-dev:powerpcspe",
+      "producer_candidates": [
+        "lcms2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "lcms2"
+      ]
+    },
+    {
+      "consumer": "librsvg",
+      "dependency": "cargo:powerpcspe | cargo:powerpcspe",
+      "producer_candidates": [
+        "rustc"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "rustc"
+      ]
+    },
+    {
+      "consumer": "libsamplerate",
+      "dependency": "libfftw3-dev:powerpcspe",
+      "producer_candidates": [
+        "fftw3"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "fftw3"
+      ]
+    },
+    {
+      "consumer": "libshout",
+      "dependency": "libtheora-dev:powerpcspe",
+      "producer_candidates": [
+        "libtheora"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libtheora"
+      ]
+    },
+    {
+      "consumer": "libsndfile",
+      "dependency": "libmp3lame-dev:powerpcspe",
+      "producer_candidates": [
+        "lame"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "lame"
+      ]
+    },
+    {
+      "consumer": "libspectre",
+      "dependency": "libgs-dev:powerpcspe (>= 9.53.0~)",
+      "producer_candidates": [
+        "ghostscript"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ghostscript"
+      ]
+    },
+    {
+      "consumer": "libtheora",
+      "dependency": "libsdl1.2-dev:powerpcspe",
+      "producer_candidates": [
+        "sdl12-compat"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "sdl12-compat"
+      ]
+    },
+    {
+      "consumer": "libvisual",
+      "dependency": "libsdl1.2-dev:powerpcspe",
+      "producer_candidates": [
+        "sdl12-compat"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "sdl12-compat"
+      ]
+    },
+    {
+      "consumer": "libwebp",
+      "dependency": "libtiff-dev:powerpcspe",
+      "producer_candidates": [
+        "tiff"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "tiff"
+      ]
+    },
+    {
+      "consumer": "lilv",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "mpi-defaults",
+      "dependency": "libmpich-dev:powerpcspe",
+      "producer_candidates": [
+        "mpich"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "mpich"
+      ]
+    },
+    {
+      "consumer": "poppler",
+      "dependency": "libboost-dev:powerpcspe (>= 1.71.0)",
+      "producer_candidates": [
+        "boost-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost-defaults"
+      ]
+    },
+    {
+      "consumer": "qrencode",
+      "dependency": "libsdl2-dev:powerpcspe | libsdl2-dev:powerpcspe",
+      "producer_candidates": [
+        "libsdl2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "qt6-base",
+      "dependency": "qt6-base-dev:powerpcspe (>= 6.8~)",
+      "producer_candidates": [
+        "qt6-base"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "qt6-base"
+      ]
+    },
+    {
+      "consumer": "roc-toolkit",
+      "dependency": "libpulse-dev:powerpcspe",
+      "producer_candidates": [
+        "pulseaudio"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "pulseaudio"
+      ]
+    },
+    {
+      "consumer": "scim",
+      "dependency": "libpango1.0-dev:powerpcspe",
+      "producer_candidates": [
+        "pango1.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "pango1.0"
+      ]
+    },
+    {
+      "consumer": "svt-av1",
+      "dependency": "nasm:powerpcspe",
+      "producer_candidates": [
+        "nasm"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "nasm"
+      ]
+    },
+    {
+      "consumer": "tiff",
+      "dependency": "libwebp-dev:powerpcspe",
+      "producer_candidates": [
+        "libwebp"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libwebp"
+      ]
+    },
+    {
+      "consumer": "twolame",
+      "dependency": "libsndfile1-dev:powerpcspe",
+      "producer_candidates": [
+        "libsndfile"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsndfile"
+      ]
+    },
+    {
+      "consumer": "v4l-utils",
+      "dependency": "libqt5opengl5-dev:powerpcspe",
+      "producer_candidates": [
+        "qtbase-opensource-src"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "qtbase-opensource-src"
+      ]
+    },
+    {
+      "consumer": "vala",
+      "dependency": "libgraphviz-dev:powerpcspe (>= 2.16)",
+      "producer_candidates": [
+        "graphviz"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "graphviz"
+      ]
+    },
+    {
+      "consumer": "vlc",
+      "dependency": "libass-dev:powerpcspe (>= 0.9.8)",
+      "producer_candidates": [
+        "libass"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libass"
+      ]
+    },
+    {
+      "consumer": "xterm",
+      "dependency": "libutempter-dev:powerpcspe",
+      "producer_candidates": [
+        "libutempter"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "mpv",
+      "dependency": "libass-dev:powerpcspe",
+      "producer_candidates": [
+        "libass"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libass"
+      ]
+    },
+    {
+      "consumer": "appstream-glib",
+      "dependency": "gir1.2-gdkpixbuf-2.0-dev:powerpcspe | gir1.2-gdkpixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "cfitsio",
+      "dependency": "gfortran-for-host:powerpcspe",
+      "producer_candidates": [
+        "gcc-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gcc-defaults"
+      ]
+    },
+    {
+      "consumer": "chafa",
+      "dependency": "libwebp-dev:powerpcspe",
+      "producer_candidates": [
+        "libwebp"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libwebp"
+      ]
+    },
+    {
+      "consumer": "chromaprint",
+      "dependency": "libavcodec-dev:powerpcspe",
+      "producer_candidates": [
+        "ffmpeg"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "consumer": "codec2",
+      "dependency": "libsamplerate0-dev:powerpcspe",
+      "producer_candidates": [
+        "libsamplerate"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsamplerate"
+      ]
+    },
+    {
+      "consumer": "cython",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "exiv2",
+      "dependency": "libinih-dev:powerpcspe",
+      "producer_candidates": [
+        "libinih"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "fluidsynth",
+      "dependency": "ladspa-sdk:powerpcspe",
+      "producer_candidates": [
+        "ladspa-sdk"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ladspa-sdk"
+      ]
+    },
+    {
+      "consumer": "gexiv2",
+      "dependency": "libexiv2-dev:powerpcspe",
+      "producer_candidates": [
+        "exiv2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "exiv2"
+      ]
+    },
+    {
+      "consumer": "glade",
+      "dependency": "libgtk-3-dev:powerpcspe (>= 3.24.0)",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "hspell",
+      "dependency": "aspell-he:powerpcspe",
+      "producer_candidates": [
+        "aspell-he"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "jackd2",
+      "dependency": "libsamplerate-dev:powerpcspe | libsamplerate-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "ladspa-sdk",
+      "dependency": "libsndfile1-dev:powerpcspe",
+      "producer_candidates": [
+        "libsndfile"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsndfile"
+      ]
+    },
+    {
+      "consumer": "lapack",
+      "dependency": "gfortran-for-host:powerpcspe",
+      "producer_candidates": [
+        "gcc-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gcc-defaults"
+      ]
+    },
+    {
+      "consumer": "libass",
+      "dependency": "libharfbuzz-dev:powerpcspe",
+      "producer_candidates": [
+        "harfbuzz"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "harfbuzz"
+      ]
+    },
+    {
+      "consumer": "libbluray",
+      "dependency": "javahelper:powerpcspe",
+      "producer_candidates": [
+        "javatools"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "javatools"
+      ]
+    },
+    {
+      "consumer": "libbs2b",
+      "dependency": "libsndfile1-dev:powerpcspe",
+      "producer_candidates": [
+        "libsndfile"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsndfile"
+      ]
+    },
+    {
+      "consumer": "libcamera",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libcanberra",
+      "dependency": "libgtk-3-dev:powerpcspe (>= 3.0.0)",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "libde265",
+      "dependency": "qtbase5-dev:powerpcspe",
+      "producer_candidates": [
+        "qtbase-opensource-src"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "qtbase-opensource-src"
+      ]
+    },
+    {
+      "consumer": "libheif",
+      "dependency": "libaom-dev:powerpcspe",
+      "producer_candidates": [
+        "aom"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "aom"
+      ]
+    },
+    {
+      "consumer": "libkate",
+      "dependency": "liboggz-dev:powerpcspe | liboggz-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libldac",
+      "dependency": "mini-soong:powerpcspe",
+      "producer_candidates": [
+        "mini-soong"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "liblrdf",
+      "dependency": "ladspa-sdk:powerpcspe",
+      "producer_candidates": [
+        "ladspa-sdk"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ladspa-sdk"
+      ]
+    },
+    {
+      "consumer": "libmpc",
+      "dependency": "libreplaygain-dev:powerpcspe",
+      "producer_candidates": [
+        "libreplaygain"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libmypaint",
+      "dependency": "python3-breathe:powerpcspe",
+      "producer_candidates": [
+        "breathe"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libnice",
+      "dependency": "libgupnp-igd-1.6-dev:powerpcspe",
+      "producer_candidates": [
+        "gupnp-igd"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libplacebo",
+      "dependency": "liblcms2-dev:powerpcspe",
+      "producer_candidates": [
+        "lcms2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "lcms2"
+      ]
+    },
+    {
+      "consumer": "libsecret",
+      "dependency": "valac:powerpcspe (>= 0.17.2.12)",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "libvoikko",
+      "dependency": "hfst-ospell-dev:powerpcspe",
+      "producer_candidates": [
+        "hfst-ospell"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libwmf",
+      "dependency": "libgdk-pixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [
+        "gdk-pixbuf"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gdk-pixbuf"
+      ]
+    },
+    {
+      "consumer": "libxfce4ui",
+      "dependency": "gir1.2-gtk-3.0-dev:powerpcspe | gir1.2-gtk-3.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "lirc",
+      "dependency": "libftdi1-dev:powerpcspe",
+      "producer_candidates": [
+        "libftdi1"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libftdi1"
+      ]
+    },
+    {
+      "consumer": "mjpegtools",
+      "dependency": "libsdl1.2-dev:powerpcspe",
+      "producer_candidates": [
+        "sdl12-compat"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "sdl12-compat"
+      ]
+    },
+    {
+      "consumer": "modemmanager",
+      "dependency": "libmbim-glib-dev:powerpcspe (>= 1.32~)",
+      "producer_candidates": [
+        "libmbim"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "mpeg2dec",
+      "dependency": "libsdl1.2-dev:powerpcspe (>= 1.2.3)",
+      "producer_candidates": [
+        "sdl12-compat"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "sdl12-compat"
+      ]
+    },
+    {
+      "consumer": "nasm",
+      "dependency": "libfont-ttf-perl:powerpcspe",
+      "producer_candidates": [
+        "libfont-ttf-perl"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "openal-soft",
+      "dependency": "libpipewire-0.3-dev:powerpcspe",
+      "producer_candidates": [
+        "pipewire"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "pipewire"
+      ]
+    },
+    {
+      "consumer": "openexr",
+      "dependency": "python3-breathe:powerpcspe",
+      "producer_candidates": [
+        "breathe"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "openni2",
+      "dependency": "openjdk-21-jre-headless:powerpcspe",
+      "producer_candidates": [
+        "openjdk-21"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "openjdk-21"
+      ]
+    },
+    {
+      "consumer": "pocketsphinx",
+      "dependency": "libsphinxbase-dev:powerpcspe",
+      "producer_candidates": [
+        "sphinxbase"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "portaudio19",
+      "dependency": "libjack-dev:powerpcspe | libjack-dev:powerpcspe",
+      "producer_candidates": [
+        "jack-audio-connection-kit"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "jack-audio-connection-kit"
+      ]
+    },
+    {
+      "consumer": "pthreadpool",
+      "dependency": "libbenchmark-dev:powerpcspe",
+      "producer_candidates": [
+        "benchmark"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "qt6-svg",
+      "dependency": "qt6-base-dev:powerpcspe (>= 6.8~)",
+      "producer_candidates": [
+        "qt6-base"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "qt6-base"
+      ]
+    },
+    {
+      "consumer": "rubberband",
+      "dependency": "ladspa-sdk:powerpcspe",
+      "producer_candidates": [
+        "ladspa-sdk"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ladspa-sdk"
+      ]
+    },
+    {
+      "consumer": "rust-rav1e",
+      "dependency": "libstd-rust-dev:powerpcspe | libstd-rust-dev:powerpcspe",
+      "producer_candidates": [
+        "rustc"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "rustc"
+      ]
+    },
+    {
+      "consumer": "samba",
+      "dependency": "gcc-mingw-w64-i686-win32:powerpcspe",
+      "producer_candidates": [
+        "gcc-mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "snappy",
+      "dependency": "libbenchmark-dev:powerpcspe",
+      "producer_candidates": [
+        "benchmark"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "spandsp",
+      "dependency": "libfftw3-dev:powerpcspe",
+      "producer_candidates": [
+        "fftw3"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "fftw3"
+      ]
+    },
+    {
+      "consumer": "speech-dispatcher",
+      "dependency": "python3-xdg:powerpcspe",
+      "producer_candidates": [
+        "pyxdg"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "srt",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "suitesparse",
+      "dependency": "gfortran:powerpcspe",
+      "producer_candidates": [
+        "gcc-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gcc-defaults"
+      ]
+    },
+    {
+      "consumer": "tesseract",
+      "dependency": "libleptonica-dev:powerpcspe (>= 1.75.3)",
+      "producer_candidates": [
+        "leptonlib"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "wpebackend-fdo",
+      "dependency": "libwpe-1.0-dev:powerpcspe (>= 1.6.0)",
+      "producer_candidates": [
+        "libwpe"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "x264",
+      "dependency": "libavformat-dev:powerpcspe (>= 6:9)",
+      "producer_candidates": [
+        "ffmpeg"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "consumer": "x265",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "xfconf",
+      "dependency": "libxfce4util-dev:powerpcspe (>= 4.17.3)",
+      "producer_candidates": [
+        "libxfce4util"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "zbar",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "zeromq3",
+      "dependency": "libpgm-dev:powerpcspe (>= 5.2.122~dfsg)",
+      "producer_candidates": [
+        "libpgm"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "zita-resampler",
+      "dependency": "libsndfile1-dev:powerpcspe",
+      "producer_candidates": [
+        "libsndfile"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libsndfile"
+      ]
+    },
+    {
+      "consumer": "libcap2",
+      "dependency": "golang-any:powerpcspe",
+      "producer_candidates": [
+        "golang-defaults"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libjpeg-turbo",
+      "dependency": "openjdk-21-jre-headless:powerpcspe",
+      "producer_candidates": [
+        "openjdk-21"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "openjdk-21"
+      ]
+    },
+    {
+      "consumer": "apparmor",
+      "dependency": "apache2-dev:powerpcspe",
+      "producer_candidates": [
+        "apache2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "apache2"
+      ]
+    },
+    {
+      "consumer": "connman",
+      "dependency": "libbluetooth-dev:powerpcspe",
+      "producer_candidates": [
+        "bluez"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "bluez"
+      ]
+    },
+    {
+      "consumer": "krb5",
+      "dependency": "python3-cheetah:powerpcspe",
+      "producer_candidates": [
+        "cheetah"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "flex",
+      "dependency": "cm-super-minimal:powerpcspe",
+      "producer_candidates": [
+        "cm-super"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libgcrypt20",
+      "dependency": "mingw-w64:powerpcspe",
+      "producer_candidates": [
+        "mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libgpg-error",
+      "dependency": "mingw-w64:powerpcspe",
+      "producer_candidates": [
+        "mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "gtk4",
+      "dependency": "gir1.2-gdkpixbuf-2.0-dev:powerpcspe | gir1.2-gdkpixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libassuan",
+      "dependency": "mingw-w64:powerpcspe",
+      "producer_candidates": [
+        "mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libksba",
+      "dependency": "mingw-w64:powerpcspe",
+      "producer_candidates": [
+        "mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "nghttp2",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "npth",
+      "dependency": "mingw-w64:powerpcspe",
+      "producer_candidates": [
+        "mingw-w64"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "jansson",
+      "dependency": "python3-sphinx:powerpcspe (>= 1.0)",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "tpm2-tss",
+      "dependency": "libftdi1-dev:powerpcspe",
+      "producer_candidates": [
+        "libftdi1"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libftdi1"
+      ]
+    },
+    {
+      "consumer": "libreoffice",
+      "dependency": "junit4:powerpcspe",
+      "producer_candidates": [
+        "junit4"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "corosync",
+      "dependency": "libsnmp-dev:powerpcspe",
+      "producer_candidates": [
+        "net-snmp"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "net-snmp"
+      ]
+    },
+    {
+      "consumer": "dlm",
+      "dependency": "libcfg-dev:powerpcspe (>= 1.99)",
+      "producer_candidates": [
+        "corosync"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "corosync"
+      ]
+    },
+    {
+      "consumer": "libcbor",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libgd2",
+      "dependency": "libavif-dev:powerpcspe",
+      "producer_candidates": [
+        "libavif"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libavif"
+      ]
+    },
+    {
+      "consumer": "net-snmp",
+      "dependency": "libmariadb-dev-compat:powerpcspe",
+      "producer_candidates": [
+        "mariadb"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libftdi1",
+      "dependency": "libboost-test-dev:powerpcspe",
+      "producer_candidates": [
+        "boost-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost-defaults"
+      ]
+    },
+    {
+      "consumer": "boost-defaults",
+      "dependency": "libboost1.83-dev:powerpcspe (>= 1.83.0)",
+      "producer_candidates": [
+        "boost1.83"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost1.83"
+      ]
+    },
+    {
+      "consumer": "boost1.83",
+      "dependency": "mpi-default-dev:powerpcspe",
+      "producer_candidates": [
+        "mpi-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "mpi-defaults"
+      ]
+    },
+    {
+      "consumer": "libpwquality",
+      "dependency": "libcrack2-dev:powerpcspe",
+      "producer_candidates": [
+        "cracklib2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "abiword",
+      "dependency": "libboost-dev:powerpcspe",
+      "producer_candidates": [
+        "boost-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost-defaults"
+      ]
+    },
+    {
+      "consumer": "filezilla",
+      "dependency": "libboost-regex1.83-dev:powerpcspe",
+      "producer_candidates": [
+        "boost1.83"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost1.83"
+      ]
+    },
+    {
+      "consumer": "inkscape",
+      "dependency": "lib2geom-dev:powerpcspe (>= 1.3)",
+      "producer_candidates": [
+        "lib2geom"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "lib2geom"
+      ]
+    },
+    {
+      "consumer": "netsurf",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "lightdm",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "lightdm-gtk-greeter",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "accountsservice",
+      "dependency": "valac:powerpcspe",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "udisks2",
+      "dependency": "libblockdev-btrfs-dev:powerpcspe (>= 3.0)",
+      "producer_candidates": [
+        "libblockdev"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libblockdev"
+      ]
+    },
+    {
+      "consumer": "upower",
+      "dependency": "libimobiledevice-dev:powerpcspe (>= 0.9.7)",
+      "producer_candidates": [
+        "libimobiledevice"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "appstream",
+      "dependency": "gir1.2-gdkpixbuf-2.0-dev:powerpcspe | gir1.2-gdkpixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "ayatana-ido",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "dconf",
+      "dependency": "valac:powerpcspe (>= 0.18.0)",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "fprintd",
+      "dependency": "libfprint-2-dev:powerpcspe (>= 1:1.94.9)",
+      "producer_candidates": [
+        "libfprint"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libfprint"
+      ]
+    },
+    {
+      "consumer": "glibmm2.4",
+      "dependency": "libxml-parser-perl:powerpcspe",
+      "producer_candidates": [
+        "libxml-parser-perl"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "gnome-themes-extra",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "gpgme1.0",
+      "dependency": "qt6-base-dev:powerpcspe",
+      "producer_candidates": [
+        "qt6-base"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "qt6-base"
+      ]
+    },
+    {
+      "consumer": "graphite2",
+      "classification": "native-target-version-or-role-correction",
+      "reason": {
+        "conflict": {
+          "pkg1": {
+            "package": "python3",
+            "version": "3.13.5-1",
+            "architecture": "powerpcspe",
+            "unsat-conflict": "python3"
+          },
+          "pkg2": {
+            "package": "python3",
+            "version": "3.13.5-1",
+            "architecture": "amd64"
+          },
+          "depchain1": [
+            {
+              "depchain": [
+                {
+                  "package": "graphite2",
+                  "version": "1.3.14-2+deb13u1",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "python3-all:powerpcspe"
+                },
+                {
+                  "package": "python3-all",
+                  "version": "3.13.5-1",
+                  "architecture": "powerpcspe",
+                  "depends": "python3:powerpcspe (= 3.13.5-1)"
+                }
+              ]
+            }
+          ],
+          "depchain2": [
+            {
+              "depchain": [
+                {
+                  "package": "graphite2",
+                  "version": "1.3.14-2+deb13u1",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "python3:amd64"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "consumer": "groff",
+      "classification": "native-target-version-or-role-correction",
+      "reason": {
+        "conflict": {
+          "pkg1": {
+            "package": "libuchardet0",
+            "version": "0.0.8-1+b2",
+            "architecture": "amd64",
+            "unsat-conflict": "libuchardet0:powerpcspe (!= 0.0.8-1+b2)"
+          },
+          "pkg2": {
+            "package": "libuchardet0",
+            "version": "0.0.8-1",
+            "architecture": "powerpcspe"
+          },
+          "depchain1": [
+            {
+              "depchain": [
+                {
+                  "package": "groff",
+                  "version": "1.23.0-9",
+                  "architecture": "any",
+                  "type": "src",
+                  "depends": "debhelper-compat:powerpcspe (= 13) | debhelper-compat:powerpcspe (= 13)"
+                },
+                {
+                  "package": "debhelper",
+                  "version": "13.24.2",
+                  "architecture": "all",
+                  "depends": "man-db:amd64"
+                },
+                {
+                  "package": "man-db",
+                  "version": "2.13.1-1",
+                  "architecture": "powerpcspe",
+                  "depends": "groff-base:powerpcspe"
+                },
+                {
+                  "package": "groff-base",
+                  "version": "1.23.0-9",
+                  "architecture": "amd64",
+                  "depends": "libuchardet0:amd64 (>= 0.0.1)"
+                }
+              ]
+            }
+          ],
+          "depchain2": [
+            {
+              "depchain": [
+                {
+                  "package": "groff",
+                  "version": "1.23.0-9",
+                  "architecture": "any",
+                  "type": "src",
+                  "depends": "libuchardet-dev:powerpcspe"
+                },
+                {
+                  "package": "libuchardet-dev",
+                  "version": "0.0.8-1",
+                  "architecture": "powerpcspe",
+                  "depends": "libuchardet0:powerpcspe (= 0.0.8-1)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "consumer": "gtk+2.0",
+      "dependency": "libgdk-pixbuf-2.0-dev:powerpcspe",
+      "producer_candidates": [
+        "gdk-pixbuf"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gdk-pixbuf"
+      ]
+    },
+    {
+      "consumer": "json-glib",
+      "dependency": "python3-jinja2:powerpcspe",
+      "producer_candidates": [
+        "jinja2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "lerc",
+      "dependency": "dh-sequence-numpy3:powerpcspe | dh-sequence-numpy3:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libayatana-indicator",
+      "dependency": "libgtk-3-dev:powerpcspe (>= 2.91.3)",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "libblockdev",
+      "dependency": "libvolume-key-dev:powerpcspe",
+      "producer_candidates": [
+        "volume-key"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "volume-key"
+      ]
+    },
+    {
+      "consumer": "libfprint",
+      "dependency": "libgusb-doc:powerpcspe",
+      "producer_candidates": [
+        "libgusb"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libgusb"
+      ]
+    },
+    {
+      "consumer": "libgusb",
+      "dependency": "valac:powerpcspe",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "libproxy",
+      "dependency": "valac:powerpcspe",
+      "producer_candidates": [
+        "vala"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "vala"
+      ]
+    },
+    {
+      "consumer": "libsoup3",
+      "dependency": "apache2:powerpcspe",
+      "producer_candidates": [
+        "apache2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "apache2"
+      ]
+    },
+    {
+      "consumer": "libuv1",
+      "dependency": "sphinx:powerpcspe | sphinx:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libxml++2.6",
+      "dependency": "libglibmm-2.4-dev:powerpcspe (>= 2.44.0-2~)",
+      "producer_candidates": [
+        "glibmm2.4"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "glibmm2.4"
+      ]
+    },
+    {
+      "consumer": "packagekit",
+      "dependency": "libappstream-dev:powerpcspe (>= 0.16.0)",
+      "producer_candidates": [
+        "appstream"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "appstream"
+      ]
+    },
+    {
+      "consumer": "pinentry",
+      "dependency": "libgcr-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gcr"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "plymouth",
+      "dependency": "libgtk-3-dev:powerpcspe (>= 3.14.0)",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "rust-sequoia-sqv",
+      "dependency": "libstd-rust-dev:powerpcspe | libstd-rust-dev:powerpcspe",
+      "producer_candidates": [
+        "rustc"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "rustc"
+      ]
+    },
+    {
+      "consumer": "serd",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "sratom",
+      "dependency": "lv2-dev:powerpcspe (>= 1.16)",
+      "producer_candidates": [
+        "lv2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "volume-key",
+      "dependency": "libgpgme11-dev:powerpcspe | libgpgme11-dev:powerpcspe",
+      "producer_candidates": [],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "wireplumber",
+      "dependency": "python3-breathe:powerpcspe",
+      "producer_candidates": [
+        "breathe"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "xdg-desktop-portal",
+      "dependency": "furo:powerpcspe",
+      "producer_candidates": [
+        "furo"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "xdg-desktop-portal-gtk",
+      "dependency": "libgtk-3-dev:powerpcspe",
+      "producer_candidates": [
+        "gtk+3.0"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "consumer": "xserver-xorg-input-libinput",
+      "dependency": "libinput-dev:powerpcspe",
+      "producer_candidates": [
+        "libinput"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libinput"
+      ]
+    },
+    {
+      "consumer": "evolution-data-server",
+      "dependency": "libcanberra-gtk3-dev:powerpcspe (>= 0.25)",
+      "producer_candidates": [
+        "libcanberra"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libcanberra"
+      ]
+    },
+    {
+      "consumer": "fltk1.3",
+      "classification": "native-target-version-or-role-correction",
+      "reason": {
+        "conflict": {
+          "pkg1": {
+            "package": "libcairo2",
+            "version": "1.18.4-1+b1",
+            "architecture": "amd64",
+            "unsat-conflict": "libcairo2:powerpcspe (!= 1.18.4-1+b1)"
+          },
+          "pkg2": {
+            "package": "libcairo2",
+            "version": "1.18.4-1",
+            "architecture": "powerpcspe"
+          },
+          "depchain1": [
+            {
+              "depchain": [
+                {
+                  "package": "fltk1.3",
+                  "version": "1.3.11-2",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "texlive-latex-extra:powerpcspe"
+                },
+                {
+                  "package": "texlive-latex-extra",
+                  "version": "2024.20250309-2",
+                  "architecture": "all",
+                  "depends": "texlive-binaries:amd64 (>= 2024.20240313)"
+                },
+                {
+                  "package": "texlive-binaries",
+                  "version": "2024.20240313.70630+ds-6",
+                  "architecture": "amd64",
+                  "depends": "libcairo2:amd64 (>= 1.2.4)"
+                }
+              ]
+            }
+          ],
+          "depchain2": [
+            {
+              "depchain": [
+                {
+                  "package": "fltk1.3",
+                  "version": "1.3.11-2",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "libcairo2-dev:powerpcspe"
+                },
+                {
+                  "package": "libcairo2-dev",
+                  "version": "1.18.4-1",
+                  "architecture": "powerpcspe",
+                  "depends": "libcairo2:powerpcspe (= 1.18.4-1)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "consumer": "graphviz",
+      "dependency": "libgd-dev:powerpcspe",
+      "producer_candidates": [
+        "libgd2"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "libgd2"
+      ]
+    },
+    {
+      "consumer": "lib2geom",
+      "dependency": "libboost-dev:powerpcspe",
+      "producer_candidates": [
+        "boost-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "boost-defaults"
+      ]
+    },
+    {
+      "consumer": "mpich",
+      "dependency": "gfortran:powerpcspe",
+      "producer_candidates": [
+        "gcc-defaults"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "gcc-defaults"
+      ]
+    },
+    {
+      "consumer": "qtbase-opensource-src",
+      "dependency": "libmariadb-dev-compat:powerpcspe",
+      "producer_candidates": [
+        "mariadb"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "sdl12-compat",
+      "dependency": "libsdl2-dev:powerpcspe | libsdl2-dev:powerpcspe",
+      "producer_candidates": [
+        "libsdl2"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "subunit",
+      "classification": "native-target-version-or-role-correction",
+      "reason": {
+        "conflict": {
+          "pkg1": {
+            "package": "perl",
+            "version": "5.40.1-6+deb13u1",
+            "architecture": "powerpcspe",
+            "unsat-conflict": "perl"
+          },
+          "pkg2": {
+            "package": "perl",
+            "version": "5.40.1-6+deb13u1",
+            "architecture": "amd64"
+          },
+          "depchain1": [
+            {
+              "depchain": [
+                {
+                  "package": "subunit",
+                  "version": "1.4.2-3",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "perl:powerpcspe"
+                }
+              ]
+            }
+          ],
+          "depchain2": [
+            {
+              "depchain": [
+                {
+                  "package": "subunit",
+                  "version": "1.4.2-3",
+                  "architecture": "any,all",
+                  "type": "src",
+                  "depends": "autoconf:powerpcspe"
+                },
+                {
+                  "package": "autoconf",
+                  "version": "2.72-3.1",
+                  "architecture": "all",
+                  "depends": "perl:amd64 (> 5.005)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "consumer": "openjdk-21",
+      "dependency": "libtiff-dev:powerpcspe",
+      "producer_candidates": [
+        "tiff"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "tiff"
+      ]
+    },
+    {
+      "consumer": "systemd",
+      "dependency": "libtss2-dev:powerpcspe",
+      "producer_candidates": [
+        "tpm2-tss"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "tpm2-tss"
+      ]
+    },
+    {
+      "consumer": "audit",
+      "dependency": "golang-any:powerpcspe",
+      "producer_candidates": [
+        "golang-defaults"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "cyrus-sasl2",
+      "dependency": "python3-sphinx-rtd-theme:powerpcspe",
+      "producer_candidates": [
+        "sphinx-rtd-theme"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "python3.13",
+      "dependency": "python3-sphinx:powerpcspe",
+      "producer_candidates": [
+        "sphinx"
+      ],
+      "classification": "unresolved-producer-intake-or-architecture",
+      "selected_producers": []
+    },
+    {
+      "consumer": "libavif",
+      "dependency": "libaom-dev:powerpcspe (>= 3~)",
+      "producer_candidates": [
+        "aom"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "aom"
+      ]
+    },
+    {
+      "consumer": "lvm2",
+      "dependency": "python3-dbus:powerpcspe",
+      "producer_candidates": [
+        "dbus-python"
+      ],
+      "classification": "queued-producer-needs-build-or-index-review",
+      "selected_producers": [
+        "dbus-python"
+      ]
+    }
+  ],
+  "role_holds": [
+    {
+      "package": "gobject-introspection",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "python3-stdlib-extensions",
+      "issues": [
+        {
+          "dependency": "python3.13-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3.13-dev:native",
+          "target_library": "libpython3.13-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "dbus-python",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libpeas",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lxml",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "pygobject",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "cython",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "glade",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lirc",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "zbar",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "apparmor",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libseccomp",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lvm2",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libreoffice",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "boost1.83",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libpwquality",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "gpgme1.0",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libnvme",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "volume-key",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "graphviz",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    }
+  ],
+  "sources_without_audit": [],
+  "newly_metadata_ready_in_common_prior_scope": [],
+  "regressed_in_common_prior_scope": [],
+  "input_sha256": {
+    "cross": {
+      "receipt.json": "6cf892dc9db1e7e1b96cc8b8a976069e30eb9a9f47360a5c1fc9967d5f2687c8",
+      "build-requests.json": "873805fa128877fce984fe41ebee8d17b7f74de8a53bf690b713acd21af88bc7",
+      "dependency-report.json": "5b4dea97a6de90aa8a4f68218c82cef03f18af1069f4e94d6c084e3a2c8df1a1"
+    },
+    "data": {
+      "receipt.json": "869da8787159ef66d74b9e5de712b5e41b680afe7f2e9a027b5c12a90913cfef",
+      "build-requests.json": "0ca58a283d84ab76ba58970a2b91cc4f13d551826d71a8b99caea37dfcdd0574",
+      "dependency-report.json": "2cfe2458662adab904a3d96547bfe0c36a18b3909ac9a580e55aa471fe020887"
+    }
+  },
+  "incomplete_outputs": "Retained separately in worker receipts; metadata readiness does not discharge incomplete package sets",
+  "requested_apps_not_in_selected_plan": [
+    "ephoto",
+    "evince",
+    "file-roller",
+    "galculator",
+    "pavucontrol",
+    "thunar",
+    "zed"
+  ],
+  "accepted_target_source_sets_from_overnight": {
+    "a52dec": {
+      "version": "0.7.4-20",
+      "receipt_sha256": "56801a932ad94687d48931dd4124ffe2ea2eba8a2ca93428b8514ce0965a0cf3",
+      "binary_count": 3,
+      "payload_inspection_sha256": "873c71f95572bcba09e279b34f031cfc86854a13a7ceeb514e72e653fc7870db"
+    },
+    "aribb24": {
+      "version": "1.0.3-2.1",
+      "receipt_sha256": "e0ab03e19b4dd1414891c55573a5cb384cef186defca1f4a1199a0a0f9d5afb0",
+      "binary_count": 2,
+      "payload_inspection_sha256": "8423025b99c90c0e62a523a42b55cd3ab40727e9c9c8b3e12d6e6a1b22c4b9d3"
+    },
+    "aspell": {
+      "version": "0.60.8.1-4",
+      "receipt_sha256": "d6750772a780858b0311ea31c7e470a04e388dd763b2c574b6018d81ddd560d7",
+      "binary_count": 7,
+      "payload_inspection_sha256": "6b311cfaa3c229451ca3b0df07d7844785a13bf5b55a6e37fce838036922d6a4"
+    },
+    "double-conversion": {
+      "version": "3.3.1-1",
+      "receipt_sha256": "bcef8d7487540f4b997e3dcea18b779446eb49c87065c2af09efca4183c4344c",
+      "binary_count": 2,
+      "payload_inspection_sha256": "2596d182143d0376e5f79a73a2e55a87d71d8f257f8a54221d74324700c1e048"
+    },
+    "exempi": {
+      "version": "2.6.6-2",
+      "receipt_sha256": "31546162c4e7b2b58a1fac9f6327eb3e28cc2fb50ceb62dbdf821a710b3ba455",
+      "binary_count": 3,
+      "payload_inspection_sha256": "556c28ec9aeeda47a4e16f6c25b1b220e01e62cc1a58904a00019539a4c22dc6"
+    },
+    "faad2": {
+      "version": "2.11.2-1",
+      "receipt_sha256": "95aaf7165671b5171427ce2ef07618a438563a8df629d85eee0f2b2628734c7d",
+      "binary_count": 4,
+      "payload_inspection_sha256": "ea0d3d2af03818b11a96e0fe01ad330015dd177496d6c2974975ba6907435caa"
+    },
+    "game-music-emu": {
+      "version": "0.6.3-7",
+      "receipt_sha256": "780ae611154cca65bb218b9bb022d76424c085b0b9e02ad2cff57a5f14540d5b",
+      "binary_count": 2,
+      "payload_inspection_sha256": "9fa03e31bd2008b99e70dd8c57ef964abdfef8bfaf40b8314f05ed3c9d435412"
+    },
+    "graphene": {
+      "version": "1.10.8-5",
+      "receipt_sha256": "24bbd797f9a39c28be30d595196b0e5a1bb401074bfe2033d626bf839c834131",
+      "binary_count": 6,
+      "payload_inspection_sha256": "89ac6420eec61d37913239f364b64a8e031ec31f77a319e7c26bfa5d7cf5841e"
+    },
+    "hunspell": {
+      "version": "1.7.2+really1.7.2-10",
+      "receipt_sha256": "09873fa8bab5e8955fc998a274ce7891b87cb31a499a815729e7a710e5acb1ab",
+      "binary_count": 6,
+      "payload_inspection_sha256": "2a213500a3296d7118e441d9e6c8514338eb144d5f192ef7b0f8d7b3a6e0f8da"
+    },
+    "libavtp": {
+      "version": "0.2.0-2",
+      "receipt_sha256": "077c1a47eb5a93a4e0221f1ef20a13cf31dea601c9c4f530a1719ac39d4abe86",
+      "binary_count": 2,
+      "payload_inspection_sha256": "547ffb228c96ec0f222f1ff19f3bc66b4f809b2aed4dc93166853f8023586465"
+    },
+    "libcdio": {
+      "version": "2.2.0-4.1~deb13u1",
+      "receipt_sha256": "7b4a0e61c31d5bea991188168410b7a12b70eff6959af4878964afb5a6181223",
+      "binary_count": 12,
+      "payload_inspection_sha256": "ca954dd67fab58a679feb115713b5ef344b23be1e5e9a28f7c49f602f5d2bc8f"
+    },
+    "libdc1394": {
+      "version": "2.2.6-5",
+      "receipt_sha256": "9bf26024751df1c557767ecdc78121e9f9c4f76f1ecbc92981801de10050ecb9",
+      "binary_count": 4,
+      "payload_inspection_sha256": "064225695afa8f9a07d3c9eba82857cf0dced26e957da7a40bb75987b44f406f"
+    },
+    "libdca": {
+      "version": "0.0.7-2",
+      "receipt_sha256": "0ed67ccb27baa2e611cd453393fdfe347aef8aaa4e7ba7384a5559962e90ea1c",
+      "binary_count": 4,
+      "payload_inspection_sha256": "3d35d1fd26f909e6d84fed8aea24800b7fb31107e03ccbde76adc1823cfc00d2"
+    },
+    "libdvdread": {
+      "version": "6.1.3-2",
+      "receipt_sha256": "b0b7c139af9ada4951af49724ec1db7fcb1fb0334aa52edc63763512f6f249d6",
+      "binary_count": 2,
+      "payload_inspection_sha256": "900620866589203184dcc48256d1826b66e96a1a5d6081848573630c896e4711"
+    },
+    "libfreeaptx": {
+      "version": "0.2.2-1",
+      "receipt_sha256": "16621f6f98c0512921aa910299d9e8e0f1f894a9110173a04532c86ca9c201ce",
+      "binary_count": 4,
+      "payload_inspection_sha256": "445c42738df8b520d1795f384edbdfefcfcfb070aa1c7984374fa82bb7c1f75d"
+    },
+    "libgsm": {
+      "version": "1.0.22-1",
+      "receipt_sha256": "64b07e4d65bf591dca0174f579efc7e7471c1e09a68f06e893271a143fd85639",
+      "binary_count": 3,
+      "payload_inspection_sha256": "707fefa72deefd71b1f0948cd411fe72488fcc913712b7af27cdc9f30904da6b"
+    },
+    "liblc3": {
+      "version": "1.1.3+dfsg-1",
+      "receipt_sha256": "e1d2bff8eac18098ec15bdcc1e7dd1114c603689eb3d815e8243dbc1add9942f",
+      "binary_count": 4,
+      "payload_inspection_sha256": "b899e4378b66b1c54a854ecbf4a65c0ce1ba3a463d33c6d819aa0956b9d9888f"
+    },
+    "libltc": {
+      "version": "1.3.2-1",
+      "receipt_sha256": "46a2f0fe3098953e0f19ebb0b644a5ca1ab87683f7ba208962a05d11c4040f3e",
+      "binary_count": 3,
+      "payload_inspection_sha256": "f40d591c95cecef6d7df46b4ec4ac8ac41f40cbc1902647f8a5516b588e6eb45"
+    },
+    "libmodplug": {
+      "version": "1:0.8.9.0-3",
+      "receipt_sha256": "5b7fe1964a21b2cad0df19fdef7ad424d8821ef11a8e69ffd22bf27ab243c58e",
+      "binary_count": 2,
+      "payload_inspection_sha256": "ed5286a8d22cfe6480f6e61b67caccf2b4c29bc45881ae05fc9d49de4ddc332b"
+    },
+    "librabbitmq": {
+      "version": "0.15.0-1+deb13u2",
+      "receipt_sha256": "90b5cafbb2c61a158423ace15436f2ea9f192006c6fdf80803d7101d7caccfca",
+      "binary_count": 4,
+      "payload_inspection_sha256": "a30a1bd287a7d7cc5929136636999aa5629bb59a95058d64328866625a067e6f"
+    },
+    "librist": {
+      "version": "0.2.11+dfsg-1",
+      "receipt_sha256": "ac41cfde3d9b317783fa3fec8576189b3ac48a9d42cb18181a9f45515670e27a",
+      "binary_count": 4,
+      "payload_inspection_sha256": "265a57fe4b03f1df8ad171790da51913be85f73aa3b072309f0e0d48e19574a4"
+    },
+    "libsidplay": {
+      "version": "1.36.60-1",
+      "receipt_sha256": "ab521498ebbbbca07a06bb7f190099648047cd732c4bd07ace51359d3afabf90",
+      "binary_count": 2,
+      "payload_inspection_sha256": "32cde3c2df2c3c77764498063f50eb196371b2800b41301c6c09c8bd9f30a4d8"
+    },
+    "libsoxr": {
+      "version": "0.1.3-4",
+      "receipt_sha256": "3df2f9eac4047eba39f5a828beedfe90912d1785fe0742893a44f4f8621cd920",
+      "binary_count": 3,
+      "payload_inspection_sha256": "f6992bb689d2387e925550b044c897e6e298464fa7d5981cc73f02b3abe2914f"
+    },
+    "libspiro": {
+      "version": "1:20240903-1",
+      "receipt_sha256": "ab8bd0904d5ee8bd531916639a908881a05540ac40fbbc9dbd6f093477040520",
+      "binary_count": 2,
+      "payload_inspection_sha256": "96f98bf5a688d646418f69b94c9e01348bb9c6c4f387db276d6e2780464acba8"
+    },
+    "libsrtp2": {
+      "version": "2.7.0-3",
+      "receipt_sha256": "10e103ac47f45a42ff8076d97b03ab18eee8874a2a7382013da50f1dbb18ce37",
+      "binary_count": 3,
+      "payload_inspection_sha256": "cb55c814727cd39928a9b7e0c804392c49b38a361ea021e814b39f2c718fd546"
+    },
+    "libxnvctrl": {
+      "version": "535.171.04-1",
+      "receipt_sha256": "68d5cd236b15b403ebd1c70c105c67a71d29a6c5a990624a80dd882cf40593c0",
+      "binary_count": 2,
+      "payload_inspection_sha256": "684d3de9123ff2414ca42bf74cea5ea50fce237094d9d6e20e23c31f2a10f510"
+    },
+    "libxslt": {
+      "version": "1.1.35-1.2+deb13u3",
+      "receipt_sha256": "62b77d0d758ccd028773dc12b05b812cc6d5016c450895815d4806288897c7ee",
+      "binary_count": 4,
+      "payload_inspection_sha256": "8c197b30bf4708fb17e3fc1d803c64ed7a16ec8ad94d422c3f44a63e74770eae"
+    },
+    "maxflow": {
+      "version": "3.0.5-4",
+      "receipt_sha256": "cb5c0f74cb714c467531cf4ca3a457caef100a3731f4735174a0f52319c453f0",
+      "binary_count": 2,
+      "payload_inspection_sha256": "712916c034c13a9876545874dfe9d84f01de7423abe90827aa8539f26a3a627c"
+    },
+    "neon27": {
+      "version": "0.34.2-1",
+      "receipt_sha256": "48a16fba4bf25c93c51062a2462db5dc4e89fb8de83a5343ea5eac0707dc8158",
+      "binary_count": 4,
+      "payload_inspection_sha256": "3f3259824d9331d6ac43b3138de9ae9fd777dfee1e8d4b096ef043fa0cc1103f"
+    },
+    "ocl-icd": {
+      "version": "2.3.3-1",
+      "receipt_sha256": "9b4e7748ff1b410c0e06b346d30c8ab7034d845842efc1efebe04f5d9d09eff4",
+      "binary_count": 3,
+      "payload_inspection_sha256": "06f3c20a57bdbfcb33b51b2a7c96e0695fd5fd0ea2862c7d698f01c455f06e18"
+    },
+    "openh264": {
+      "version": "2.6.0+dfsg-2",
+      "receipt_sha256": "43bee016c44786f03bdc434e1a3fe3f70c1748628bafa03f3f4b779043b3f3c0",
+      "binary_count": 2,
+      "payload_inspection_sha256": "983c605c733f467f6b5a6201d37a26cedddfb90105f3bb3fa61eb294fde588ab"
+    },
+    "sbc": {
+      "version": "2.1-1",
+      "receipt_sha256": "dfb189270f5731dbc5f490301152bedd7ac67ddf4dd900475bb94b72c6732ad9",
+      "binary_count": 4,
+      "payload_inspection_sha256": "aafb0af2bafe6ee257b164a7c6edaa6996d1ab5d5b5c327db9aa3b8dfcf549df"
+    },
+    "shine": {
+      "version": "3.1.1-2",
+      "receipt_sha256": "c413bf67f2f6dbcf4095676b339ba2b54521d3f81d0e3a4e088f44ddf7b28e82",
+      "binary_count": 3,
+      "payload_inspection_sha256": "802e95559f21292c61b3ab85984e287270044ab78acf1dc5be28a0126212a936"
+    },
+    "soundtouch": {
+      "version": "2.4.0+ds-1",
+      "receipt_sha256": "fe796e573b90ad650b294df5e6d65f63ceaa246765e838031b0ae55c70244188",
+      "binary_count": 4,
+      "payload_inspection_sha256": "f2dbf3274c6304ab665524c0cc9ace74c2f3c6ab9b8dc78e9e02349ab6101154"
+    },
+    "spirv-tools": {
+      "version": "2025.1~rc1-1",
+      "receipt_sha256": "b327ec84720190319199b7b987bb5414cc6c1eb5349482bd9dc4e5f81db4cc1b",
+      "binary_count": 2,
+      "payload_inspection_sha256": "0d07d7ef5a261b52f108a2d9bc60a48fba7befdc0018ae7e27c06e8ac5cc6cfd"
+    },
+    "tree": {
+      "version": "2.2.1-1",
+      "receipt_sha256": "ae932a0192d548a170a8275bb01fd96b0c52a0557ba35fb46894522b97da8389",
+      "binary_count": 1,
+      "payload_inspection_sha256": "a9ba96e87dc514afc37614069e6c57fadb9cb982e74bcd579aad37e317aa532b"
+    },
+    "vo-aacenc": {
+      "version": "0.1.3-3",
+      "receipt_sha256": "55a344cdaecffa55080eb8cf96bb888d4c6af153c4529897144a74d43cbca50b",
+      "binary_count": 2,
+      "payload_inspection_sha256": "8abdd3866e0dac3a39668f9776d25ec368aefd9bb24cc9c0c61135f4c67cea1f"
+    },
+    "vo-amrwbenc": {
+      "version": "0.1.3-2",
+      "receipt_sha256": "28c756ad8266a506a33cfacb04665a5d3523252802271629b2bb005e2581e6be",
+      "binary_count": 2,
+      "payload_inspection_sha256": "6920d01945e682a28810085b3457baf371205fa5a20c1dc6090c7e76e0a811c9"
+    },
+    "wildmidi": {
+      "version": "0.4.3-1",
+      "receipt_sha256": "2d70b90e623c6ede8f395be3156d66d28ac417bae30b3fa3528491925950ab01",
+      "binary_count": 4,
+      "payload_inspection_sha256": "498baab23bb457c741f976e46bebf1f893ff596b3bcce532897b501183ea0147"
+    },
+    "xfce4-dev-tools": {
+      "version": "4.20.0-2",
+      "receipt_sha256": "e15598bc83a369d9ade7ff28e0efe1fa5e24ce0c60b3c5edd5ab07b8d7041bb3",
+      "binary_count": 1,
+      "payload_inspection_sha256": "5e52d459ea1e6c5b47a0d029ad93f5ac8445a61086c62dec52700a5d819b9e05"
+    },
+    "xvidcore": {
+      "version": "2:1.3.7-1",
+      "receipt_sha256": "2b96fdb3fa6a1f16156e5a88dc779be28e06eddae6b8052e81325c52a41bb8d9",
+      "binary_count": 2,
+      "payload_inspection_sha256": "4b38443f2224657b2b25f94eabcf0343b8f24863412cf2b9b85e430fbe0d4ace"
+    },
+    "zimg": {
+      "version": "3.0.5+ds1-1",
+      "receipt_sha256": "8ed926d67fe2c38b0d13664b26d5d42f4c8ff177be441cd7b42a13ba10a70612",
+      "binary_count": 2,
+      "payload_inspection_sha256": "34e4e57c4c555469e25ff86d11f3b68c96837ad6357265be28a02a049c4944d8"
+    },
+    "zita-alsa-pcmi": {
+      "version": "0.6.1-1.1",
+      "receipt_sha256": "ae1dc7e2eb45fbf3d4f08a009b430d2c3e7deee0c6a06f6eae1b844ab9d46176",
+      "binary_count": 4,
+      "payload_inspection_sha256": "6e7c3e98a685186ba41c7fcd6289c4470f11453d415edf493c4f354769f4e76f"
+    },
+    "zvbi": {
+      "version": "0.2.44-1",
+      "receipt_sha256": "0091d2f92165c1adc4ca5f0a2707329cc036d2ca992aba86594ab43fc36410e3",
+      "binary_count": 7,
+      "payload_inspection_sha256": "bc45128a6b68d9f9264cf9201a5add762f3bea1fbd8113770109b8c9d2af0ddb"
+    },
+    "glslang": {
+      "version": "15.1.0+1.4.309.0-1",
+      "receipt_sha256": "00b993e4cdac52ca4cd22c82b083e0cd474dd05294635a3da40edce875fa6352",
+      "binary_count": 3,
+      "payload_inspection_sha256": "5b87e97594bf9438b643a855b125a81e772514088c613fb30be246893289b06c"
+    },
+    "libcdio-paranoia": {
+      "version": "10.2+2.0.2-1",
+      "receipt_sha256": "88e27f844ef445be34642073b603677c4e1d077977d7901d8b9826a7f23101f6",
+      "binary_count": 5,
+      "payload_inspection_sha256": "8c1e87b32068ce537d3b53be46d8111124b4ca6e0787ad6f469cfb621acaa697"
+    },
+    "libdvdnav": {
+      "version": "6.1.1-3",
+      "receipt_sha256": "160ee0d923c8ac0d6c2dbc2c64bcd469733eab5d779d0d04d814662315fde926",
+      "binary_count": 3,
+      "payload_inspection_sha256": "a2e8efcd2a5514f9dd52ad384d23d598f2537be43fc40653e1bedfba4f048745"
+    },
+    "adduser": {
+      "version": "3.152",
+      "receipt_sha256": "cd504fca5ec7fcb254259a084a69264135bc2a6f154adfb0e5c93cc736367a5c",
+      "binary_count": 1,
+      "payload_inspection_sha256": "d19bc9f30bfb9835d6bb71cd0d870804ca13a970839658b0b132a206f09c80b2"
+    },
+    "debian-archive-keyring": {
+      "version": "2025.1",
+      "receipt_sha256": "9f4a583ac35b8b38bcdaa9a9ffdbbca239e4d973ed8b69884b01f6e1210de6ae",
+      "binary_count": 1,
+      "payload_inspection_sha256": "f7469b7a0a63dc1e2d90c270407b2dd8185c421497b17033a59ae85d5901e5e9"
+    },
+    "media-types": {
+      "version": "13.0.0",
+      "receipt_sha256": "282c6da10d3d8df4d060504c2f500f1765865b64828d3a983a6d93356d591597",
+      "binary_count": 1,
+      "payload_inspection_sha256": "dfe17a6ae63ca0e9ce64c73308fe2dc61614dd6aa579681783cbd67afb5fb761"
+    },
+    "tzdata": {
+      "version": "2026c-0+deb13u1",
+      "receipt_sha256": "df45c633c864d06581e6dd979b9504f54392b187f84378bc72e9ed9cc0a5e064",
+      "binary_count": 2,
+      "payload_inspection_sha256": "ffbff414bcb0899d4956b1b61640d211e08b1275912053f0dabe7f263a034cdb"
+    },
+    "ca-certificates": {
+      "version": "20250419+deb13u1",
+      "receipt_sha256": "57546b107a088c4d981f10e4804c60480db622a67bec3962738ff170ba18d6ed",
+      "binary_count": 1,
+      "payload_inspection_sha256": "73ffa27761264abbad9cef08ecff583e29155d61e20d2c5fcecef7d327dffc3a"
+    },
+    "xkeyboard-config": {
+      "version": "2.42-1",
+      "receipt_sha256": "f650e97b4065a537a11e7c4ecd039d299f7ee30cbbfa14459e3dd236c72234a1",
+      "binary_count": 1,
+      "payload_inspection_sha256": "0bbfb6012ed137425a2d34a725a676be316c2c6dc1afbb9c272eec88c6e55ca3"
+    },
+    "fonts-dejavu": {
+      "version": "2.37-8",
+      "receipt_sha256": "182f124f7cae0ec9e7400031fb085df54a5f533713beecf26e941043700b74bd",
+      "binary_count": 5,
+      "payload_inspection_sha256": "9c4feaf30e241b8879f9c10715ed836f64aca415055af779eab9e423e37f51b2"
+    },
+    "xorgproto": {
+      "version": "2024.1-1+spe1",
+      "receipt_sha256": "810dac83ee591bf48336ceedcd026092083a7da86343cd7d97bb019d749daf5d",
+      "binary_count": 17,
+      "payload_inspection_sha256": "e7f0ca167f5267f0825bf0317aead17954600cb159a04808da61c7385d5f012f"
+    },
+    "xtrans": {
+      "version": "1.4.0-1",
+      "receipt_sha256": "14036047ddf7ecb69d6244ae132da5937fa4529a05b5892c4e21d010e08fd424",
+      "binary_count": 1,
+      "payload_inspection_sha256": "b1f7250284dcddc330504b6cfbaa2e360b72a98dc7d9d0b6ff5932428614b035"
+    },
+    "xcb-proto": {
+      "version": "1.17.0-1",
+      "receipt_sha256": "7a9bbca53b4fbc75cc929dd5e7835fefdf7f60e947caa9ddb3f47474819cf564",
+      "binary_count": 2,
+      "payload_inspection_sha256": "3a0acfb7bb9378cfa7f75a9709cb4ca20868359ea616a84601f80dc342a6a827"
+    },
+    "publicsuffix": {
+      "version": "20250328.1952-0.1",
+      "receipt_sha256": "60c8e8523b94286bcce5425710405adee3a3d0295cc304d914686fb93560c384",
+      "binary_count": 1,
+      "payload_inspection_sha256": "86b20c5f10807ab9571dfe4de43175931b38482571ba6b408bab2cccaa2ba1f9"
+    },
+    "console-setup": {
+      "version": "1.242~deb13u1",
+      "receipt_sha256": "b48116b6ec11d2baf3c5c62afab2e0ef7b9e7a85552f5d1ac09a89b63293307d",
+      "binary_count": 5,
+      "payload_inspection_sha256": "9dd06b28d496d2167e3098188216c7308118d62c488e4926fa5183926ac84e54"
+    },
+    "mate-submodules": {
+      "version": "0.0~git20230830.4074560-1",
+      "receipt_sha256": "e195a410dafc9cb8d73069efac859fb5fa0df46d139a2d39e60e9cc5dfc97d20",
+      "binary_count": 1,
+      "payload_inspection_sha256": "af674404f55ac63d7f7b13134986d1cd0b4ead87fb571b8dc30a4573f4dd0299"
+    },
+    "java-common": {
+      "version": "0.76+spe1",
+      "receipt_sha256": "d5d00a427dee36485a51e1ee011bc48ab58968dcb16402936c60cfb0336179fd",
+      "binary_count": 6,
+      "payload_inspection_sha256": "8b191a1b9060a2a106adb2129d60e606e1fa1ae7cb2726079fe92c4d18ef956b"
+    },
+    "x11vnc": {
+      "version": "0.9.17-1",
+      "receipt_sha256": "dafc74412a1dc32b0ad5c2d6a8a37b3354c6f111a6a6e72e78856fa12411914f",
+      "binary_count": 1,
+      "payload_inspection_sha256": "83bc20da1c234c295a359b270b0fabc59ae1f071bbd00c805cf4e78bb974c89a"
+    },
+    "z3": {
+      "version": "4.13.3-1+spe1",
+      "receipt_sha256": "d7d9d312dffa9751fb8ffd28347063dec0decfcaa55bc81a4aaff0fc7e4a28c2",
+      "binary_count": 6,
+      "payload_inspection_sha256": "a8fdaf370a34b48b307174c886995323f0a427903ca29fbc3de0500622853098"
+    }
+  },
+  "new_complete_native_source_sets": {
+    "z3": "4.13.3-1+spe1"
+  },
+  "new_complete_target_source_sets_this_review": [],
+  "incomplete_output_tracking": {
+    "new_compilations_in_this_review": false,
+    "prior_accepted_sets": 63,
+    "prior_accepted_sets_require_complete_package_set": true,
+    "unassessed_historical_receipts_are_not_declared_complete": true
+  },
+  "catalog_counts": {
+    "cross": {
+      "sources": 590,
+      "groups": 7215,
+      "missing_inventory_groups": 1564,
+      "sources_without_current_request": []
+    },
+    "data": {
+      "sources": 38,
+      "groups": 163,
+      "missing_inventory_groups": 0,
+      "sources_without_current_request": []
+    }
+  },
+  "ready_before_role_hold_count": 411,
+  "solver_ready_but_role_held": [
+    "gobject-introspection",
+    "libnvme",
+    "libseccomp",
+    "python3-stdlib-extensions"
+  ],
+  "dispatch_qualification": "Not granted: source failures, architecture/capability gates and incomplete output debt require separate review. Solver-ready includes previously completed sources."
+}

@@ -1,0 +1,5 @@
+alpine-spin-wallpapers (20260919+tabor1) unstable; urgency=medium
+
+  * Package the pinned AlpinEifyd SVG wallpapers for Debian/Tabor.
+
+ -- Tabor Linux Forge <builds@auzietek.com>  Thu, 19 Nov 2026 09:00:00 -0800

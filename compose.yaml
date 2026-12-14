@@ -1,0 +1,22 @@
+services:
+  factory:
+    build:
+      context: .
+      dockerfile: docker/debian/Dockerfile
+      args:
+        DEBIAN_IMAGE: ${TABOR_DEBIAN_IMAGE:-debian:trixie-slim}
+        SNAPSHOT: ${TABOR_DEBIAN_SNAPSHOT:-20261102T220000Z}
+    image: tabor-linux-forge:local
+    user: root
+    entrypoint: ["python3", "/usr/local/bin/tabor-factory"]
+    environment:
+      TABOR_DEBIAN_SNAPSHOT: ${TABOR_DEBIAN_SNAPSHOT:-20261102T220000Z}
+    volumes:
+      - ${TABOR_WORK_DIR:-./work/factory}:/work
+      - ${TABOR_TARGETS_FILE:-./factory/targets.txt}:/config/targets.txt:ro
+      - ${TABOR_SPE_REPO:-./work/inputs/spe}:/inputs/spe:ro
+      - ${TABOR_SDK_REPO:-./work/inputs/sdk}:/inputs/sdk:ro
+      - ${TABOR_AUDIT_DIR:-./work/inputs/audit}:/inputs/audit:ro
+      - ${TABOR_EXPORT_DIR:-./work/inputs/export}:/inputs/export:ro
+    cpus: 2
+    mem_limit: 4g

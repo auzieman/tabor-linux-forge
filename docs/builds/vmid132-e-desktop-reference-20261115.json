@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "reference": "Proxmox guest 132 (Debian amd64), queried with qm guest exec 132 -- dpkg-query -W on 2026-11-15",
+  "purpose": "Installed package/version reference for porting the E desktop to A1222; these amd64 binaries are not target artifacts.",
+  "packages": [
+    {
+      "package": "dbus-x11",
+      "version": "1.16.2-2"
+    },
+    {
+      "package": "enlightenment",
+      "version": "0.27.1-1"
+    },
+    {
+      "package": "enlightenment-data",
+      "version": "0.27.1-1"
+    },
+    {
+      "package": "libecore-audio1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-bin",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-con1t64",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-drm2-1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-evas1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-fb1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-file1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-imf1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-input1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-ipc1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-wl2-1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore-x1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libecore1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libector1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libedje-bin",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libedje1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libeet1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libeeze1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libefreet-bin",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libefreet1a",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libeina1t64",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libeio1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libelementary-bin",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libelementary-data",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libelementary1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libelput1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libembryo-bin",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libembryo1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libemotion1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas-loaders",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas1",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas1-engines-drm",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas1-engines-fb",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas1-engines-wayland",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "libevas1-engines-x",
+      "version": "1.28.1-1"
+    },
+    {
+      "package": "terminology",
+      "version": "1.14.0-1"
+    },
+    {
+      "package": "terminology-data",
+      "version": "1.14.0-1"
+    },
+    {
+      "package": "xinit",
+      "version": "1.4.2-1"
+    },
+    {
+      "package": "xserver-xorg-core",
+      "version": "2:21.1.16-1.3+deb13u3"
+    }
+  ]
+}

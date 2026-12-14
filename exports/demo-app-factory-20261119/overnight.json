@@ -1,0 +1,166 @@
+{
+  "status": "queued-after-active-pass-not-all-compiling",
+  "run_id": "overnight-mass-20261119-004",
+  "predecessor": "demo-preflight-complete-20261119-008",
+  "selected_sources": 628,
+  "independent_only_sources": [
+    "debconf",
+    "adduser",
+    "debian-archive-keyring",
+    "media-types",
+    "tzdata",
+    "ca-certificates",
+    "xkeyboard-config",
+    "fonts-dejavu",
+    "xorgproto",
+    "xtrans",
+    "xcb-proto",
+    "publicsuffix",
+    "console-setup",
+    "adwaita-icon-theme",
+    "hicolor-icon-theme",
+    "xfonts-base",
+    "xfonts-encodings",
+    "alsa-topology-conf",
+    "alsa-ucm-conf",
+    "desktop-base",
+    "fonts-android",
+    "fonts-quicksand",
+    "fonts-urw-base35",
+    "iso-codes",
+    "linux-base",
+    "lsb",
+    "pci.ids",
+    "poppler-data",
+    "sgml-base",
+    "usb.ids",
+    "xfonts-100dpi",
+    "xfonts-75dpi",
+    "xfonts-scalable",
+    "xml-core",
+    "xorg-docs",
+    "javatools",
+    "mako",
+    "mate-submodules"
+  ],
+  "concurrency": 10,
+  "jobs_per_source": 4,
+  "worker_memory_gib": 8,
+  "aggregate_worker_memory_limit_gib": 80,
+  "held_by_cache_or_architecture": [
+    {
+      "package": "acpi-support",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "all",
+        "i386",
+        "amd64",
+        "ia64"
+      ]
+    },
+    {
+      "package": "dmidecode",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "any-amd64",
+        "any-i386",
+        "arm64",
+        "armhf",
+        "ia64",
+        "riscv64",
+        "loong64"
+      ]
+    },
+    {
+      "package": "libunwind",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "amd64",
+        "arm64",
+        "armel",
+        "armhf",
+        "hppa",
+        "i386",
+        "ia64",
+        "loong64",
+        "mips",
+        "mips64",
+        "mips64el",
+        "mipsel",
+        "powerpc",
+        "ppc64",
+        "ppc64el",
+        "riscv64",
+        "s390x",
+        "sh4"
+      ]
+    },
+    {
+      "package": "xserver-xorg-video-intel",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "amd64",
+        "i386",
+        "kfreebsd-amd64",
+        "kfreebsd-i386",
+        "x32"
+      ]
+    },
+    {
+      "package": "xserver-xorg-video-vesa",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "any-amd64",
+        "any-i386",
+        "hurd-any",
+        "kfreebsd-any"
+      ]
+    },
+    {
+      "package": "xserver-xorg-video-vmware",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "any-amd64",
+        "any-i386"
+      ]
+    },
+    {
+      "package": "chromium",
+      "reason": "source Architecture excludes powerpcspe",
+      "architectures": [
+        "i386",
+        "amd64",
+        "arm64",
+        "armhf",
+        "loong64",
+        "ppc64el",
+        "all"
+      ]
+    }
+  ],
+  "qualification_holds": [
+    "glibc",
+    "gcc-14",
+    "llvm-toolchain-22",
+    "rustc-web"
+  ],
+  "existing_scope_holds": [
+    "apache2",
+    "apr",
+    "gem2deb",
+    "ruby3.3",
+    "sphinx",
+    "systemtap"
+  ],
+  "plan_sha256": "72d3322777167dee4db7080fad9930d221bf5a198845cfb3ca2fc58c324491c8",
+  "failure_policy": "Continue independent ready work; hold unchanged failures; re-audit consumers after accepted producers; no automatic publication",
+  "external_qualification": {
+    "z3": "Patched full-output dependency audit passed; separate bounded build running"
+  },
+  "new_port_candidates": [
+    "openjdk-21 using Zero",
+    "java-common default Java 21 mapping"
+  ],
+  "progress_policy": "After accepted binary or virtual-provider outputs, reopen affected dependency-install/coinstallation failures for a fresh Debian audit; preserve each attempt and report latest results; stop when no ready progress remains",
+  "metadata_controller_memory_gib": 4
+}

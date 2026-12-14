@@ -1,0 +1,110 @@
+{
+  "scope": "Read-only Debian 8 powerpcspe image and retained source packaging compared with authenticated Trixie recipes",
+  "installed_session": "mate",
+  "legacy_package_architecture": "powerpcspe",
+  "legacy_gtk_major": 2,
+  "legacy_marco_theme": "Menta",
+  "legacy_xorg": {
+    "driver": "radeon",
+    "ColorTiling2D": false
+  },
+  "current_target": "P1022/e500v2 SPE; GTK3; Polaris RX550 with modesetting/amdgpu",
+  "do_not_transplant": [
+    "radeon Device driver onto Polaris",
+    "GTK2 ABI flags onto GTK3 without review"
+  ],
+  "packages": [
+    {
+      "source": "marco",
+      "legacy_version": "1.8.2+dfsg1-6",
+      "legacy_dsc_sha256": "fa696c0b6c1417fa5b44116b2964a1049a3924144bb24f4a88326638a4fa1130",
+      "legacy_packaging_checked_against_dsc": true,
+      "legacy_dsc_signature_verified": false,
+      "legacy_patch_series": [
+        "0001_use-zenity-instead-of-mate-dialogs.patch",
+        "0002_update-keybindings-files-with-new-name.patch",
+        "0003_no-shadows-to-ARGB-windows.patch",
+        "0004_dont-switch-workspace-when-switching-to-sticky-window.patch",
+        "0005_fix-resizing-csd-windows.patch",
+        "0006_correct-name-for-missing-icon.patch",
+        "0007_correct-name-for-missing-icon-in-preview-widget.patch",
+        "2001_omit-gfdl-licensed-theme-documentation.patch"
+      ],
+      "legacy_rules": "#!/usr/bin/make -f\n\nPKD   = $(word 1,$(abspath $(dir $(MAKEFILE_LIST))))\nPKG   = $(word 2,$(shell dpkg-parsechangelog -l$(PKD)/changelog | grep ^Source))\nUVER  = $(shell dpkg-parsechangelog -l$(PKD)/changelog | perl -ne 'print $$1 if m{^Version:\\s+(?:\\d+:)?(\\d.*)(?:\\-\\d+.*)};')\nDTYPE = +dfsg1\nVER  ?= $(subst $(DTYPE),,$(UVER))\n\nDHFLAGS=--parallel\n\n%:\n\tdh $@ $(DHFLAGS)\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la\n\tdh_install --fail-missing\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var \\\n\t\t--libexecdir=/usr/lib/mate-window-manager \\\n\t\t--disable-static \\\n\t\t--enable-startup-notification=yes \\\n\t\t--disable-scrollkeeper\n\noverride_dh_strip:\n\tdh_strip -pmarco --dbg-package=marco-dbg\n\tdh_strip -plibmarco-private0 --dbg-package=libmarco-private0-dbg\n\nget-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))\n\t@\n\n$(PKG)_$(VER)$(DTYPE).orig.tar.xz:\n\t@echo \"# Downloading...\"\n\tuscan --noconf --verbose --rename --destdir=$(CURDIR) --check-dirname-level=0 --force-download --download-version $(VER) $(PKD)\n\t$(if $(wildcard $(PKG)-$(VER)),$(error $(PKG)-$(VER) exist, aborting..))\n\t@echo \"# Extracting...\"\n\tmkdir $(PKG)-$(VER) \\\n\t    && tar -xf $(PKG)_$(VER).orig.tar.* --directory $(PKG)-$(VER) --strip-components 1 \\\n\t    || $(RM) -r $(PKG)-$(VER)\n\t@echo \"# Cleaning-up...\"\n\tcd $(PKG)-$(VER) \\\n\t    && $(RM) -r -v \\\n\t        doc/creating_themes\n\t$(RM) -v $(PKG)_$(VER).orig.tar.*\n\t@echo \"# Packing...\"\n\tfind -L \"$(PKG)-$(VER)\" -xdev -type f -print | sort \\\n\t    | XZ_OPT=\"-6v\" tar -caf \"$(PKG)_$(VER)$(DTYPE).orig.tar.xz\" -T- --owner=root --group=root --mode=a+rX \\\n\t    && $(RM) -r \"$(PKG)-$(VER)\"\n",
+      "current_packaging": "marco_1.26.2-4.1.debian.tar.xz",
+      "current_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nexport DEB_BUILD_MAINT_OPTIONS = hardening=+all\nDPKG_EXPORT_BUILDFLAGS = 1\ninclude /usr/share/dpkg/buildflags.mk\n\n%:\n\tdh $@ $(DHFLAGS) --without autoreconf\n\noverride_dh_missing:\n\tdh_missing --fail-missing\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la\n\tdh_install\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--enable-verbose-mode \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var \\\n\t\t--libexecdir=/usr/lib/mate-window-manager \\\n\t\t--disable-static \\\n\t\t--enable-startup-notification=yes\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "legacy_explicit_spe_flags": [],
+      "current_explicit_spe_flags": [],
+      "current_argb_shadow_check": "Do not add shadows to ARGB windows */\n  if (cw->mode == WINDOW_ARGB) {\n    meta_verbose (\"Window has no shadow as it is ARGB\\n\");\n    return FALSE;\n  }\n\n  /* Never put a shadow around shaped windows */\n  if (cw->shaped) {\n    meta_verbose (\"Window has no shadow as it is shaped\\n\");\n    return FALSE;"
+    },
+    {
+      "source": "mate-desktop",
+      "legacy_version": "1.8.1+dfsg1-3",
+      "legacy_dsc_sha256": "0c2c8f6abd694eac87e12ed13e6c03a07ca1e688c1d60d44c938ea2e04eb9d30",
+      "legacy_packaging_checked_against_dsc": true,
+      "legacy_dsc_signature_verified": false,
+      "legacy_patch_series": [
+        "0001_fix-pkexec-calls-in-desktop-launcher.patch",
+        "2001_omit-gfdl-licensed-user-guide.patch"
+      ],
+      "legacy_rules": "#!/usr/bin/make -f\n\nPKD   = $(word 1,$(abspath $(dir $(MAKEFILE_LIST))))\nPKG   = $(word 2,$(shell dpkg-parsechangelog -l$(PKD)/changelog | grep ^Source))\nUVER  = $(shell dpkg-parsechangelog -l$(PKD)/changelog | perl -ne 'print $$1 if m{^Version:\\s+(?:\\d+:)?(\\d.*)(?:\\-\\d+.*)};')\nDTYPE = +dfsg1\nVER  ?= $(subst $(DTYPE),,$(UVER))\n\nDHFLAGS=--parallel\n\n%:\n\tdh $@ $(DHFLAGS) --with python2\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la \n\trm -rf debian/tmp/usr/share/omf/\n\tdh_install --fail-missing\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--disable-static \\\n\t\t--disable-schemas-compile \\\n\t\t--enable-gtk-doc\n\noverride_dh_strip:\n\tdh_strip -pmate-desktop --dbg-package=mate-desktop-dbg\n\tdh_strip -plibmate-desktop-2-17 --dbg-package=libmate-desktop-2-17-dbg\n\nget-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))\n\t@\n\n$(PKG)_$(VER)$(DTYPE).orig.tar.xz:\n\t@echo \"# Downloading...\"\n\tuscan --noconf --verbose --rename --destdir=$(CURDIR) --check-dirname-level=0 --force-download --download-version $(VER) $(PKD)\n\t$(if $(wildcard $(PKG)-$(VER)),$(error $(PKG)-$(VER) exist, aborting..))\n\t@echo \"# Extracting...\"\n\tmkdir $(PKG)-$(VER) \\\n\t    && tar -xf $(PKG)_$(VER).orig.tar.* --directory $(PKG)-$(VER) --strip-components 1 \\\n\t    || $(RM) -r $(PKG)-$(VER)\n\t@echo \"# Cleaning-up...\"\n\tcd $(PKG)-$(VER) \\\n\t    && $(RM) -r -v \\\n\t        desktop-docs \\\n\t        user-guide\n\t$(RM) -v $(PKG)_$(VER).orig.tar.*\n\t@echo \"# Packing...\"\n\tfind -L \"$(PKG)-$(VER)\" -xdev -type f -print | sort \\\n\t    | XZ_OPT=\"-6v\" tar -caf \"$(PKG)_$(VER)$(DTYPE).orig.tar.xz\" -T- --owner=root --group=root --mode=a+rX \\\n\t    && $(RM) -r \"$(PKG)-$(VER)\"\n",
+      "current_packaging": "mate-desktop_1.26.2-1.2.debian.tar.xz",
+      "current_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nexport DEB_BUILD_MAINT_OPTIONS = hardening=+all\nDPKG_EXPORT_BUILDFLAGS = 1\ninclude /usr/share/dpkg/buildflags.mk\n\n%:\n\tdh $@ $(DHFLAGS) --with gir --without autoreconf\n\noverride_dh_missing:\n\tdh_missing --fail-missing\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la\n\tmkdir -p debian/tmp/usr/share/doc/libmate-desktop-doc/\n\tmv debian/tmp/usr/share/gtk-doc/html/mate-desktop debian/tmp/usr/share/doc/libmate-desktop-doc/html\n\tdh_install\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--disable-static \\\n\t\t--disable-schemas-compile \\\n\t\t--enable-gtk-doc\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "legacy_explicit_spe_flags": [],
+      "current_explicit_spe_flags": []
+    },
+    {
+      "source": "mate-panel",
+      "legacy_version": "1.8.1+dfsg1-3",
+      "legacy_dsc_sha256": "e3a138fc3078d70bcbe2e0571e3232e4963a29cb71fadf09f8873c964a142718",
+      "legacy_packaging_checked_against_dsc": true,
+      "legacy_dsc_signature_verified": false,
+      "legacy_patch_series": [
+        "0001_update-marco-wm-name.patch",
+        "2001_omit-gfdl-licensed-help-files.patch"
+      ],
+      "legacy_rules": "#!/usr/bin/make -f\n\nPKD   = $(word 1,$(abspath $(dir $(MAKEFILE_LIST))))\nPKG   = $(word 2,$(shell dpkg-parsechangelog -l$(PKD)/changelog | grep ^Source))\nUVER  = $(shell dpkg-parsechangelog -l$(PKD)/changelog | perl -ne 'print $$1 if m{^Version:\\s+(?:\\d+:)?(\\d.*)(?:\\-\\d+.*)};')\nDTYPE = +dfsg1\nVER  ?= $(subst $(DTYPE),,$(UVER))\n\nDHFLAGS=--parallel\n\n%:\n\tdh $@ --with python2 $(DHFLAGS)\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la\n\trm -f debian/tmp/usr/share/MateConf/gsettings/mate-panel.convert\n\tdh_install --fail-missing\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var \\\n\t\t--libexecdir=/usr/lib/mate-panel \\\n\t\t--disable-scrollkeeper \\\n\t\t--disable-static \\\n\t\t--enable-introspection \\\n\t\t--enable-gtk-doc\n\noverride_dh_strip:\n\tdh_strip -pmate-panel --dbg-package=mate-panel-dbg\n\tdh_strip -plibmate-panel-applet-4-1 --dbg-package=libmate-panel-applet-dbg\n\n\nget-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))\n\t@\n\n$(PKG)_$(VER)$(DTYPE).orig.tar.xz:\n\t@echo \"# Downloading...\"\n\tuscan --noconf --verbose --rename --destdir=$(CURDIR) --check-dirname-level=0 --force-download --download-version $(VER) $(PKD)\n\t$(if $(wildcard $(PKG)-$(VER)),$(error $(PKG)-$(VER) exist, aborting..))\n\t@echo \"# Extracting...\"\n\tmkdir $(PKG)-$(VER) \\\n\t    && tar -xf $(PKG)_$(VER).orig.tar.* --directory $(PKG)-$(VER) --strip-components 1 \\\n\t    || $(RM) -r $(PKG)-$(VER)\n\t@echo \"# Cleaning-up...\"\n\tcd $(PKG)-$(VER) \\\n\t    && find . -depth -type d -name 'windows' -exec $(RM) -r {} \\; -printf 'removed %p\\n' \\\n\t    && $(RM) -r -v \\\n\t        help/ \\\n\t\tCOPYING-DOCS\n\t$(RM) -v $(PKG)_$(VER).orig.tar.*\n\t@echo \"# Packing...\"\n\tfind -L \"$(PKG)-$(VER)\" -xdev -type f -print | sort \\\n\t    | XZ_OPT=\"-6v\" tar -caf \"$(PKG)_$(VER)$(DTYPE).orig.tar.xz\" -T- --owner=root --group=root --mode=a+rX \\\n\t    && $(RM) -r \"$(PKG)-$(VER)\"\n",
+      "current_packaging": "mate-panel_1.27.1-4.1.debian.tar.xz",
+      "current_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nexport DEB_BUILD_MAINT_OPTIONS = hardening=+all\nDPKG_EXPORT_BUILDFLAGS = 1\ninclude /usr/share/dpkg/buildflags.mk\n\n%:\n\tdh $@ $(DHFLAGS) --without autoreconf\n\noverride_dh_missing:\n\tdh_missing --fail-missing\n\noverride_dh_install:\n\trm -f debian/tmp/usr/lib/*/*.la\n\tmkdir -p debian/tmp/usr/share/doc/libmate-panel-applet-doc/\n\tmv debian/tmp/usr/share/gtk-doc/html/mate-panel-applet debian/tmp/usr/share/doc/libmate-panel-applet-doc/html\n\tdh_install\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_configure:\n\t# we need libegg from mate-submodules\n\tcd mate-panel/mate-submodules/; tar xvJf /usr/src/mate-submodules-source.tar.xz\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var \\\n\t\t--libexecdir=/usr/libexec/mate-panel \\\n\t\t--disable-static \\\n\t\t--enable-introspection \\\n\t\t--enable-gtk-doc\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "legacy_explicit_spe_flags": [],
+      "current_explicit_spe_flags": []
+    },
+    {
+      "source": "mate-session-manager",
+      "legacy_version": "1.8.1-8",
+      "legacy_dsc_sha256": "d18bc6ec7272cd747c99f16011a1ed6f4e650f33021e1783eb022b11c90f8c00",
+      "legacy_packaging_checked_against_dsc": true,
+      "legacy_dsc_signature_verified": false,
+      "legacy_patch_series": [
+        "0001_msmgnome-Allow-users-to-disable-one-or-both-compatib.patch",
+        "0002_msmgnome-Allow-users-to-disable-one-or-both-compatib.patch",
+        "0003_set-XDG-CURRENT-DESKTOP-if-empty.patch",
+        "0004_no-crash-if-no-req-apps-found.patch",
+        "1001_hypen-used-as-minus-sign-man-page-fix.patch"
+      ],
+      "legacy_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nDEB_HOST_ARCH_OS ?= $(shell dpkg-architecture -qDEB_HOST_ARCH_OS)\nifeq (kfreebsd,$(DEB_HOST_ARCH_OS))\n\tSYSTEMD_OPTS := \"--without-systemd\"\nelse\n\tSYSTEMD_OPTS := \"\"\nendif\n\n%:\n\tdh $@ $(DHFLAGS)\n\noverride_dh_install:\n\tdh_install --fail-missing\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_test:\n\tDEB_BUILD_OPTIONS=nocheck dh_auto_test\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var/lib \\\n\t\t--libexecdir=/usr/lib \\\n\t\t--disable-introspection \\\n\t\t--with-gtk=2.0\n\t\t--with-gtk=2.0 \\\n\t\t$(SYSTEMD_OPTS)\n\noverride_dh_strip:\n\tdh_strip --dbg-package=mate-session-manager-dbg\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "current_packaging": "mate-session-manager_1.26.1-2.debian.tar.xz",
+      "current_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nexport DEB_BUILD_MAINT_OPTIONS = hardening=+all\nDPKG_EXPORT_BUILDFLAGS = 1\ninclude /usr/share/dpkg/buildflags.mk\n\nDEB_HOST_ARCH_OS ?= $(shell dpkg-architecture -qDEB_HOST_ARCH_OS)\nifeq (kfreebsd,$(DEB_HOST_ARCH_OS))\n\tSYSTEMD_OPTS := \"--without-systemd\"\nelse\n\tSYSTEMD_OPTS := \"\"\nendif\n\n%:\n\tdh $@ $(DHFLAGS) --without autoreconf\n\noverride_dh_missing:\n\tdh_missing --fail-missing\n\noverride_dh_install:\n\tdh_install\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\noverride_dh_auto_test:\n\tDEB_BUILD_OPTIONS=nocheck dh_auto_test\n\noverride_dh_auto_configure:\n\t# we need libegg from mate-submodules\n\tcd mate-submodules/; tar xvJf /usr/src/mate-submodules-source.tar.xz\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--localstatedir=/var/lib \\\n\t\t--libexecdir=/usr/libexec \\\n\t\t$(SYSTEMD_OPTS)\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "legacy_explicit_spe_flags": [],
+      "current_explicit_spe_flags": []
+    },
+    {
+      "source": "caja",
+      "legacy_version": "1.8.2-3",
+      "legacy_dsc_sha256": "0bd12e704c0821456e80d890b9cfa8fece3d6019f18800b7dd56d5380c16286f",
+      "legacy_packaging_checked_against_dsc": true,
+      "legacy_dsc_signature_verified": false,
+      "legacy_patch_series": [
+        "0001_fix-desktop-icon-size.patch",
+        "0002_dont-start-desktop-outside-of-MATE-sessions.patch",
+        "0003_fix-crash-in-places-sidebar.patch"
+      ],
+      "legacy_rules": "#!/usr/bin/make -f\n\nPKD   = $(abspath $(dir $(MAKEFILE_LIST)))\nPKG   = $(word 2,$(shell dpkg-parsechangelog -l$(PKD)/changelog | grep ^Source))\nUVER  = $(shell dpkg-parsechangelog -l$(PKD)/changelog | perl -ne 'print $$1 if m{^Version:\\s+(?:\\d+:)?(\\d.*)(?:\\-\\d+.*)};')\nDTYPE =\nVER  ?= $(subst $(DTYPE),,$(UVER))\n\nDHFLAGS=--parallel\n\n%:\n\tdh $@ $(DHFLAGS)\n\noverride_dh_install:\n\trm -fv debian/tmp/usr/lib/*/*.la\n\trm -rfv debian/tmp/usr/share/omf/\n\trm -rfv debian/tmp/usr/share/help/\n\trm -rfv debian/tmp/usr/share/MateConf/\n\tdh_install --fail-missing\n\noverride_dh_auto_configure:\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--libexecdir=/usr/lib/caja \\\n\t\t--includedir=/usr/include/$(dpkg-architecture -qDEB_BUILD_MULTIARCH) \\\n\t\t--disable-update-mimedb \\\n\t\t--disable-static \\\n\t\t--localstatedir=/var \\\n\t\t--enable-unique \\\n\t\t--enable-introspection\n\noverride_dh_auto_test:\n\tDEB_BUILD_OPTIONS=nocheck dh_auto_test\n\noverride_dh_strip:\n\tdh_strip -pcaja --dbg-package=caja-dbg\n\tdh_strip -plibcaja-extension1 --dbg-package=libcaja-extension1-dbg\n\nget-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))\n\t@\n\n$(PKG)_$(VER)$(DTYPE).orig.tar.xz:\n\t@echo \"# Downloading...\"\n\tuscan --noconf --verbose --rename --destdir=$(CURDIR) --check-dirname-level=0 --force-download --download-version $(VER) $(PKD)\n",
+      "current_packaging": "caja_1.26.4-1.debian.tar.xz",
+      "current_rules": "#!/usr/bin/make -f\n\nDHFLAGS=--parallel\n\nexport DEB_BUILD_MAINT_OPTIONS = hardening=+all\nDPKG_EXPORT_BUILDFLAGS = 1\ninclude /usr/share/dpkg/buildflags.mk\n\n%:\n\tdh $@ $(DHFLAGS) --with gir --without autoreconf\n\noverride_dh_missing:\n\tdh_missing --fail-missing\n\noverride_dh_install:\n\trm -fv debian/tmp/usr/lib/*/*.la\n\trm -rfv debian/tmp/usr/share/omf/\n\trm -rfv debian/tmp/usr/share/help/\n\tmkdir -p debian/tmp/usr/share/doc/libcaja-extension-doc/\n\tmv debian/tmp/usr/share/gtk-doc/html/libcaja-extension debian/tmp/usr/share/doc/libcaja-extension-doc/html\n\tdh_install\n\noverride_dh_auto_configure:\n\t# we need libegg from mate-submodules\n\tcd mate-submodules/; tar xvJf /usr/src/mate-submodules-source.tar.xz\n\t# upstream tarball is without configure. autogen.sh will create it\n\tNOCONFIGURE=1 ./autogen.sh\n\tdh_auto_configure $(DHFLAGS) -- \\\n\t\t--disable-silent-rules \\\n\t\t--libexecdir=/usr/lib/caja \\\n\t\t--includedir=/usr/include/$(dpkg-architecture -qDEB_BUILD_MULTIARCH) \\\n\t\t--disable-update-mimedb \\\n\t\t--disable-static \\\n\t\t--localstatedir=/var \\\n\t\t--enable-introspection \\\n\t\t--enable-gtk-doc\n\noverride_dh_auto_test:\n\tDEB_BUILD_OPTIONS=nocheck dh_auto_test\n\noverride_dh_installchangelogs:\n\tdh_installchangelogs NEWS\n\nget-orig-source:\n\tuscan --noconf --force-download --rename --download-current-version --destdir=..\n",
+      "legacy_explicit_spe_flags": [],
+      "current_explicit_spe_flags": []
+    }
+  ],
+  "interpretation": "The installed binaries establish powerpcspe use. These five Debian rule files do not contain explicit SPE CPU flags; compiler/ABI settings must be checked in the toolchain and actual build output. Marco already contains the legacy ARGB shadow fix, so do not reapply it."
+}

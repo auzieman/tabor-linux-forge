@@ -1,0 +1,16 @@
+[Unit]
+Description=Tabor Enlightenment desktop session as tabor
+After=systemd-user-sessions.service
+Conflicts=tabor-x-session.service tabor-e-test.service
+
+[Service]
+Type=simple
+Environment=HOME=/root
+ExecStart=/usr/bin/xinit /usr/local/libexec/tabor-e-client -- /usr/bin/Xorg :0 vt2 -nolisten tcp
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=graphical.target

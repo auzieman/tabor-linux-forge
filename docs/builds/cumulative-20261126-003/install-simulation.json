@@ -1,0 +1,38 @@
+{
+ "x11-apps": {
+  "installable": true,
+  "new_packages": 6
+ },
+ "mousepad": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ },
+ "galculator": {
+  "installable": true,
+  "new_packages": 0
+ },
+ "geany": {
+  "installable": true,
+  "new_packages": 2
+ },
+ "firefox-esr": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ },
+ "libreoffice-writer": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ },
+ "gimp": {
+  "installable": false,
+  "blockers": [
+   "not published yet"
+  ]
+ }
+}

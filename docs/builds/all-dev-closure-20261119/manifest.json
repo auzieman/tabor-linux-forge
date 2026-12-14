@@ -1,0 +1,3523 @@
+{
+  "schema": 1,
+  "purpose": "all pinned candidate sources for development-package dependency closure; builds not yet accepted",
+  "source_inventory_count": 506,
+  "selected_source_count": 500,
+  "excluded_source_count": 6,
+  "excluded_by_scope": {
+    "apache2": "Not selected for the desktop image; appears through AppArmor Apache-module build requirements. Review the base library bootstrap before adding a target web server build.",
+    "apr": "Apache-module chain; not an independently selected base desktop library.",
+    "gem2deb": "Ruby packaging helper; review native role instead of automatically porting a Ruby toolchain.",
+    "sphinx": "Native documentation helper is already provisioned; no further target documentation-tool port is selected.",
+    "systemtap": "Do not build a target tracing suite automatically; establish any required SDK/header-only output first.",
+    "ruby3.3": "No selected desktop runtime requires Ruby at this stage; base C libraries use their supported bootstrap profiles when necessary."
+  },
+  "toolchain_plan": "profiles/sbuild/all-pinned-dev-closure-20261119.json",
+  "toolchain_plan_sha256": "0d5ec1e78e4a145755b6e71ae123b33c6e899a2a8efe7488a99ec88705c8c02d",
+  "toolchain_builder_sha256": "6553e6bd89e0163bd6749e259f9fe717187cadf12447ce39f298237bf33c528b",
+  "toolchain_scope_sha256": "b67911382d56d8fe5c371301b5a7bf1a254424eefca9f90706804090f52d8a8f",
+  "worker_limit": 2,
+  "per_package_build_jobs": 2,
+  "sources": [
+    {
+      "source": "libmd",
+      "version": "1.1.0-2",
+      "dsc_sha256": "46cc951cd6d71bbfeff4522de66f968fb92601ec4cc622b07f6ac0a2a36ac5f0",
+      "source_lock": "profiles/package-tools.lock.json",
+      "source_lock_sha256": "7671e45fc022ea2d5442de40485f5ac2372443cae5c0cd7a47344b63db188114"
+    },
+    {
+      "source": "attr",
+      "version": "1:2.5.2-3",
+      "dsc_sha256": "c2ae3e15db059029030ddf4fdac179d8f90d423f2310a6ef8c745ba28ac18b0a",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "dash",
+      "version": "0.5.12-12",
+      "dsc_sha256": "589efc4d87a4ae4745c273bdb33198d7c4f28a71736a8ece81d3677cf9c6e5ce",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "glibc",
+      "version": "2.41-12+deb13u4",
+      "dsc_sha256": "0915324aa646bb99abfaa9aa6ecb734b30babd28454a3e51f3152912370fbd3e",
+      "source_lock": "profiles/debian-trixie.lock.json",
+      "source_lock_sha256": "5306c9cdbc27ba73f024a60ed28c3f34e57f9a2ad94ad01b7234f371fbe181d9"
+    },
+    {
+      "source": "libcap-ng",
+      "version": "0.8.5-4",
+      "dsc_sha256": "a5745b7d68a11068ae5beddcc7fbc94cd87dd81cb2d7495e7d48610603be3526",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "libsepol",
+      "version": "3.8.1-1",
+      "dsc_sha256": "0351ffc8c3f66918c9e4ecae9244ae2af27857d8795e424e384ddda794718c34",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "pcre2",
+      "version": "10.46-1~deb13u3",
+      "dsc_sha256": "5f317534eff1e33f0a5690a866ba2f2c9399c60ce9b74c89039d4de372420c5c",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "libselinux",
+      "version": "3.8.1-1",
+      "dsc_sha256": "e430b782a396e266f86c32fa779efadebfd40e6a0d10ddbd786fc47905f723b9",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "audit",
+      "version": "1:4.0.2-2+deb13u1",
+      "dsc_sha256": "f72198219d4a50967e328a143c9c0a7ba981c8f3790b2880465b8a80ac33850e",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "libcap2",
+      "version": "1:2.75-10+deb13u1",
+      "dsc_sha256": "cb6af220de216655ec55bb1f5abf3fa8f03e82c9956f120b313056e895c02ea6",
+      "source_lock": "profiles/bootstrap-libraries.lock.json",
+      "source_lock_sha256": "eba7c83a0328bfed4724676627ec65079248789e31c194bd5f225a99941b3255"
+    },
+    {
+      "source": "gzip",
+      "version": "1.13-1+deb13u1",
+      "dsc_sha256": "0c25763da4f7242fbe7e9185b69bcb3f986011b04446b66a84c52bbdf731d308",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "base-files",
+      "version": "13.8+deb13u7",
+      "dsc_sha256": "6240b5a02fc32bd6d925bb7776e00c467e80d930f8cf3c4a20c299ce692dc7e4",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "debianutils",
+      "version": "5.23.2",
+      "dsc_sha256": "471b65deec232bb033f3e3e06d5bf64dac0ced474c6fd61d41538f3f3de876f8",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "diffutils",
+      "version": "1:3.10-4",
+      "dsc_sha256": "087b414ddfc92161a30186926bc4b4ac02c7cba589b0323561cacd54c8b48392",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "findutils",
+      "version": "4.10.0-3",
+      "dsc_sha256": "fa6b67056d9e5b4d8edbfc8ab95ac15ac769b140284426973f6a1ef07a4594ec",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "grep",
+      "version": "3.11-4",
+      "dsc_sha256": "dd6f8eb933bc05446e483f7792c8bf0a1aba9d498e65c6ccafe64e9bf27ac054",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "sed",
+      "version": "4.9-2+deb13u1",
+      "dsc_sha256": "9fcc5dffe5e712b4631757c057228ae57919aec1cca1c91a80e76719167f443b",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "mawk",
+      "version": "1.3.4.20250131-1",
+      "dsc_sha256": "147dd01670e2ebf61f3c78470e0025b87d14e69c7ba9cfafd54da32a355dea84",
+      "source_lock": "profiles/boot-essential-sources.lock.json",
+      "source_lock_sha256": "2af0ba904aa8a866e3bd83ad11d1c5af05c9e8e8c392bb16a2990a5ceee593a9"
+    },
+    {
+      "source": "dpkg",
+      "version": "1.22.22",
+      "dsc_sha256": "fc481d9b87cd4416cd55673cc1fa716b57480a6b23253ac0d87c1abbfad4c964",
+      "source_lock": "profiles/package-tools.lock.json",
+      "source_lock_sha256": "7671e45fc022ea2d5442de40485f5ac2372443cae5c0cd7a47344b63db188114"
+    },
+    {
+      "source": "base-passwd",
+      "version": "3.6.7",
+      "dsc_sha256": "23dafe71f85d7595d9e20efba17729c1c975a33bd469cf09bfad9e96b1f542f3",
+      "source_lock": "profiles/boot-install-sources.lock.json",
+      "source_lock_sha256": "3c342941d27f2cdba6b2c121a57d09891a3b9c7f239c56c342384bc02e0052de"
+    },
+    {
+      "source": "init-system-helpers",
+      "version": "1.69~deb13u1",
+      "dsc_sha256": "873082d72727267b6207e38df47e3002aeb0ed554f876db17c7bbfeb26174ee6",
+      "source_lock": "profiles/boot-install-sources.lock.json",
+      "source_lock_sha256": "3c342941d27f2cdba6b2c121a57d09891a3b9c7f239c56c342384bc02e0052de"
+    },
+    {
+      "source": "debconf",
+      "version": "1.5.91",
+      "dsc_sha256": "1aa3ceaef24ef533cfffe7f9ca750c6325dbaea86a7abca77cb4439ceae930d8",
+      "source_lock": "profiles/boot-install-sources.lock.json",
+      "source_lock_sha256": "3c342941d27f2cdba6b2c121a57d09891a3b9c7f239c56c342384bc02e0052de"
+    },
+    {
+      "source": "acl",
+      "version": "2.3.2-2",
+      "dsc_sha256": "1f42130ccb5442fe2db2aee1dcc03c51a31512dd2519a38e8fc9270c5abbc807",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "tar",
+      "version": "1.35+dfsg-3.1",
+      "dsc_sha256": "5bb58d4966d94c99a9f1b182676089ecc05058d62fdb927f5c07539d9cda4077",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "bash",
+      "version": "5.2.37-2",
+      "dsc_sha256": "7e5f6d5a26093e812f8841d5cf3245054102e86986017d8edd859417b03707f9",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "coreutils",
+      "version": "9.7-3",
+      "dsc_sha256": "c3a207e3aaad165765c7a6fab89045f5fd20035fea6830b9f9ebbb92ebfbff89",
+      "source_lock": "profiles/essential-sources.lock.json",
+      "source_lock_sha256": "e13341e61790ea86e049dd67836cc3bef8611d712f226c9a180e658a8924a852"
+    },
+    {
+      "source": "adduser",
+      "version": "3.152",
+      "dsc_sha256": "5ad23648a879d006e7a57d351720d4cbbbe3fb5e274ea52beb4f619896b9d520",
+      "source_lock": "profiles/core-data-sources.lock.json",
+      "source_lock_sha256": "c79d9b226a3ec81a910016e63a02facd6779a906a6e32b85b520bd3aee3e950b"
+    },
+    {
+      "source": "debian-archive-keyring",
+      "version": "2025.1",
+      "dsc_sha256": "09604bd8d4562a1e942e5d1a19a6b82447cbdeb2e7c7f0df7c32a2503647ea47",
+      "source_lock": "profiles/core-data-sources.lock.json",
+      "source_lock_sha256": "c79d9b226a3ec81a910016e63a02facd6779a906a6e32b85b520bd3aee3e950b"
+    },
+    {
+      "source": "media-types",
+      "version": "13.0.0",
+      "dsc_sha256": "a664c287e8d358da16bae998374c546cf0eaf3e0416f7059a56818eefe018546",
+      "source_lock": "profiles/core-data-sources.lock.json",
+      "source_lock_sha256": "c79d9b226a3ec81a910016e63a02facd6779a906a6e32b85b520bd3aee3e950b"
+    },
+    {
+      "source": "tzdata",
+      "version": "2026c-0+deb13u1",
+      "dsc_sha256": "b18d6eddfb23971bacbf569a2641cda837002a813d8e8940d8792ea7ba8e2d4e",
+      "source_lock": "profiles/core-data-sources.lock.json",
+      "source_lock_sha256": "c79d9b226a3ec81a910016e63a02facd6779a906a6e32b85b520bd3aee3e950b"
+    },
+    {
+      "source": "ca-certificates",
+      "version": "20250419+deb13u1",
+      "dsc_sha256": "347487e99c0b9f09150c8d78ad03e3552545c3904d5e0d7f731ef2ef79d484d4",
+      "source_lock": "profiles/core-data-sources.lock.json",
+      "source_lock_sha256": "c79d9b226a3ec81a910016e63a02facd6779a906a6e32b85b520bd3aee3e950b"
+    },
+    {
+      "source": "zlib",
+      "version": "1:1.3.dfsg+really1.3.1-1",
+      "dsc_sha256": "ede2791e29c1d3b422f9208bdd7edf040c20445ea1e7453a72037576e64fa197",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libpng1.6",
+      "version": "1.6.48-1+deb13u6",
+      "dsc_sha256": "6eb8e2cb5d3fdaf0b2381058906d0003c1667295eb4b965c9c653336e61872ae",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "pixman",
+      "version": "0.44.0-3",
+      "dsc_sha256": "b05388a6cb71550a2ed425e9689b09b1dc458fa06d842f87328ede5e0eb7345f",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "efl",
+      "version": "1.28.1-1",
+      "dsc_sha256": "0267b68b6e8869c904794a494d7dc9efddf0f0e98caac965b7f8b71a9ef1c34c",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "e17",
+      "version": "0.27.1-1",
+      "dsc_sha256": "83bd59f1b539709d48738d318d63e8d792f7eed1ec17e4978c341923797814ae",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "terminology",
+      "version": "1.14.0-1",
+      "dsc_sha256": "3929364f22b4baed2002b692937ee9bde4a88a4ce05e511e92c374051ec2ac26",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libdrm",
+      "version": "2.4.124-2",
+      "dsc_sha256": "0eed1a7c8557fc6e1637a882753e406685f43d2174fa12c060f3e7c741a12144",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "mesa",
+      "version": "25.0.7-2+deb13u1",
+      "dsc_sha256": "c3605bc68cd140db19523c1b80ecd4aa1d77d5b528f15902995ef9ddbbc8f07e",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libpciaccess",
+      "version": "0.17-3",
+      "dsc_sha256": "b85bc2f12e4566e6471597c2cdc376bc8d0f403f4b56505d02dc937ac210f475",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libevdev",
+      "version": "1.13.4+dfsg-1",
+      "dsc_sha256": "d77bb6b1d21cdd8a503c141d7bbde9a4dfb8cc5a7003c63678b85e0d0bf4ef51",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xserver-xorg-input-evdev",
+      "version": "1:2.11.0-1",
+      "dsc_sha256": "81768d9df51329d8264ab3d4d79886994d3125c799e0bda2cd531a4205c326b1",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xinit",
+      "version": "1.4.2-1",
+      "dsc_sha256": "f15ed7fe18ef590855b738ff8f2b5b004e08247c4eec0190d588594d9ed1dc1f",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xorg-server",
+      "version": "2:21.1.16-1.3+deb13u4",
+      "dsc_sha256": "ef0e04fe6c415f94d8a90b5305974427825865e76ed61154005565be8602a2ef",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "mtdev",
+      "version": "1.1.7-1",
+      "dsc_sha256": "d32b72a4fdb9662ff84b4727a24f5adf8d2d00face15b7d1836e1adec137890a",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxcrypt",
+      "version": "1:4.4.38-1",
+      "dsc_sha256": "feba1874a84616791c1c17f9a290c9e97562b2904b3b0200edc82a2db54f3f07",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "openssh",
+      "version": "1:10.0p1-7+deb13u4",
+      "dsc_sha256": "73fed3fd77d60925ed342bcb0afd3c037e4ea0d39333107bf617aa90f859910f",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "expat",
+      "version": "2.9.0-1~deb13u1",
+      "dsc_sha256": "09fe168e2186a2672e077d9fda02287b51fa08f73914fcc425b3307b503df8ff",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "freetype",
+      "version": "2.13.3+dfsg-1+deb13u1",
+      "dsc_sha256": "8aa6e936f4b8ce5b1ac530d3c1bc7c5c36e6432ef81385c29ce649a3ed79e8cd",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "fontconfig",
+      "version": "2.15.0-2.3",
+      "dsc_sha256": "d5c3b910e470fdd00048813863f2e25e330c61b5cb3c795edf30cb3c52a657d0",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libjpeg-turbo",
+      "version": "1:2.1.5-4",
+      "dsc_sha256": "26cbf22aa3b3e327df072513f14a5ddfb4a7b9a3d78c46a5dccfd711c13ac743",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "fribidi",
+      "version": "1.0.16-1",
+      "dsc_sha256": "10f003abcad934adde409c94f2780ec9638517dc1cc495b2a1df03a13c1d4315",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "harfbuzz",
+      "version": "10.2.0-1+deb13u1",
+      "dsc_sha256": "bdc0f2aa593d42e09a35c1469d2cb9580f0b15bcae4e3a8c4b8ed586c4fb1032",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "openssl",
+      "version": "3.5.7-1~deb13u3",
+      "dsc_sha256": "9cdb0d9daf0773ca5c0f3f5ea1fc59b1106a99e005a5c048948b826e8d3b47e1",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "curl",
+      "version": "8.14.1-2+deb13u7",
+      "dsc_sha256": "a559b829ff852b2ee1ac0e448b5d9c18e0f94875bc820d037609d4d807ac6f57",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "dbus",
+      "version": "1.16.2-2",
+      "dsc_sha256": "4bc35ba286891589d8ed9368da3d81db2a4d387144919850e4ea8e9ae2cf0364",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "lua5.1",
+      "version": "5.1.5-11",
+      "dsc_sha256": "e892023e902f4649b4acc9b06bcc12f9121a180d0607ab775ba9521393fae079",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxkbcommon",
+      "version": "1.7.0-2",
+      "dsc_sha256": "f513da93558121b17d0f980d4b24419e5463c6d880c03b31275221c6e83223e8",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxkbfile",
+      "version": "1:1.1.0-1",
+      "dsc_sha256": "d389523e40c07beb98d214e9aa417dac4c89a285b3a9873b1e7fa88d6c60857a",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libfontenc",
+      "version": "1:1.1.8-1",
+      "dsc_sha256": "fc070572b06923aa72dae3fc0e6db16906eb38ac7765100abf567efe2caa404f",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxfont",
+      "version": "1:2.0.6-1+deb13u1",
+      "dsc_sha256": "25d131fff652df5f70d16da165ba7f79d360cb52ce5773faa07216036817e7c8",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxcvt",
+      "version": "0.1.3-1",
+      "dsc_sha256": "0c0bbf943291d35d925b99b98f61c786db4f23c25abfb77dce213c0cc019b67a",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxshmfence",
+      "version": "1.3.3-1",
+      "dsc_sha256": "a0a5c9fb10a27f84ef2280bfa5885e01e1dbe8f68ff9236bb6f22c7abb2c4ad0",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xkeyboard-config",
+      "version": "2.42-1",
+      "dsc_sha256": "7e0f095d049f95ff465dd6a4ded9ce34cc75b245533a67469e5dd53a9f672308",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "x11-xkb-utils",
+      "version": "7.7+9",
+      "dsc_sha256": "80a85d5923a565f0d4515a840fdc548f441896f893d50ed8e0e1003bcbc4cb25",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libvncserver",
+      "version": "0.9.15+dfsg-1+deb13u2",
+      "dsc_sha256": "3750c3660ad9fd9eaad32d8a4a5a62748687388044397142351a58af8f1f4580",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "x11vnc",
+      "version": "0.9.17-1",
+      "dsc_sha256": "8ed30829efe3f02d1c36964d0b38847f9d41d805d28e2ab486781a77a7894a77",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "fonts-dejavu",
+      "version": "2.37-8",
+      "dsc_sha256": "219f7f8fba98827caaa296520730171ec230d3090ed8b6d663edb66839b48847",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libsndfile",
+      "version": "1.2.2-2+deb13u1",
+      "dsc_sha256": "17e76a64e2dc4d53955cb0729d505ac2d77fab7f139f796d08b858becd88e572",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "giflib",
+      "version": "5.2.2-1+deb13u1",
+      "dsc_sha256": "358f5578a56ffa5b9441a50166d648e68a108edbedbb774cc296a15dd55c9fd0",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xorgproto",
+      "version": "2024.1-1",
+      "dsc_sha256": "56c08773592f3cf529bc087449de421aac0645b5c43fad41387b856b5e29fab7",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xtrans",
+      "version": "1.4.0-1",
+      "dsc_sha256": "dd74ab9199e8f45215b566a9317cac7953bf063ce6893c185eccaf0fb4d84d8f",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libpthread-stubs",
+      "version": "0.5-1",
+      "dsc_sha256": "e53eb38acae4f62c2b980a0b3bb88beabb7cc7291c694ab545c152d298234df9",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxau",
+      "version": "1:1.0.11-1",
+      "dsc_sha256": "6058ab58b243ae2b175eee067b868f37b74cd4e8cc40b90607ce6d9ee99c50f9",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxdmcp",
+      "version": "1:1.1.5-1",
+      "dsc_sha256": "d4a124405528eba3cf8794cc4fb8c4339ad74e79dd916fc0565b3a30c9fc1fe3",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xcb-proto",
+      "version": "1.17.0-1",
+      "dsc_sha256": "73223228a476dbb056b6b839e1dcfd7de39c59ad2fa4d9858186dfcb4a1124f0",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxcb",
+      "version": "1.17.0-2",
+      "dsc_sha256": "b2728d156f79d2e757e7378cfcefca52bd570739d2efffa87e1aaeaf4f21de3a",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libx11",
+      "version": "2:1.8.12-1",
+      "dsc_sha256": "745fb04a4b0f8942183f6ac84ebd9e2dae1416c37f90abeaacabb57dc11286f5",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxext",
+      "version": "2:1.3.4-1",
+      "dsc_sha256": "25024f57d955739c6b858822bf93ec3c71400b56fc0d666826f440e3661fd7c0",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxrender",
+      "version": "1:0.9.12-1",
+      "dsc_sha256": "2980c127d296455f4e9bcaf5ba114284fa0735ce3ef5b613dbe99d854bc87ca3",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxfixes",
+      "version": "1:6.0.0-2",
+      "dsc_sha256": "d1958d4b89d749c7d05df7d6ec2215bf11527f9ae914c0f2da48672c6165c65e",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxdamage",
+      "version": "1:1.1.6-1",
+      "dsc_sha256": "3e8a0869abf7ed410d23c8f59df898b1f472a420b260412b388af485e9b87f63",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxcomposite",
+      "version": "1:0.4.6-1",
+      "dsc_sha256": "b9b50efa78e28a24a1c6838b9f7cd43b8e1b5fd2fe660d4a4d76c0a9489d8ceb",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxi",
+      "version": "2:1.8.2-1",
+      "dsc_sha256": "06669e65a5a382b97c6c1bf886dca7b6da0ebbcda17862243e53fee700195bb8",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxinerama",
+      "version": "2:1.1.4-3",
+      "dsc_sha256": "5fe68b94d4cbc4be1ba37bbf676fbece3920b2c59a33cc94c4e4c7a140958edd",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxcursor",
+      "version": "1:1.2.3-1",
+      "dsc_sha256": "4b6e8fc0a324a53acc6eff84944b60416cba376a84031d1ace463f21ea7b596c",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxrandr",
+      "version": "2:1.5.4-1",
+      "dsc_sha256": "791dfa8b5864c6e67a2f2ed08690154aec38866702eafed4bd5470725bb0f545",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxtst",
+      "version": "2:1.2.5-1",
+      "dsc_sha256": "31d3770c5888a2dd22c48f1f110c5932d487466850b5edd38a8a6319ec357c8a",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "libxss",
+      "version": "1:1.2.3-1",
+      "dsc_sha256": "783dbcd49a0934d994693af676ee98734dad070ab2434a6afe831c2de0ecca1d",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xcb-util",
+      "version": "0.4.1-1",
+      "dsc_sha256": "fb2daff4f1f72efeef1a07ae34ecdec0d74aabc7039ee77afcbd5aa4ec31d7b8",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xcb-util-image",
+      "version": "0.4.0-2",
+      "dsc_sha256": "6a01c919e437b18ecd00c02c7ed1a5b0ff85cd0e3f7effd89ac8226a3fa5e299",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "xcb-util-keysyms",
+      "version": "0.4.1-1",
+      "dsc_sha256": "3b828ef483cd8dbfedd446d9b876be81f20d18ff468e906be3133506dd4a4eff",
+      "source_lock": "profiles/expanded-sources.lock.json",
+      "source_lock_sha256": "b130d06d65df1d741e92b385a9796054f3022702e9fe98d240366860edcec100"
+    },
+    {
+      "source": "bzip2",
+      "version": "1.0.8-6",
+      "dsc_sha256": "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "xz-utils",
+      "version": "5.8.1-1+deb13u2",
+      "dsc_sha256": "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "libzstd",
+      "version": "1.5.7+dfsg-1",
+      "dsc_sha256": "8f6ab97fa772d921334e50fa5756a0951e23c718dc913e43a228f28c1a23adf9",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "ncurses",
+      "version": "6.5+20250216-2",
+      "dsc_sha256": "00539cc2bc6bb84be1b8a8a5decf606682e14b6f39b76b9aa090e65d2c2d4580",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "gmp",
+      "version": "2:6.3.0+dfsg-3",
+      "dsc_sha256": "f7b64af28f52b7346bb8581e01d3c19daf769639345f234f8ae1e29c42171443",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "systemd",
+      "version": "257.13-1~deb13u1",
+      "dsc_sha256": "1b3405d671a82d1e20c9d99f52d4336aafe8543b28d04e91b7f1f586d3a667c7",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "pam",
+      "version": "1.7.0-5",
+      "dsc_sha256": "5c127aa18c7cb52ec9ee91fa2099453b3a851bcc0088e79045384a2a508b341c",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "cdebconf",
+      "version": "0.280",
+      "dsc_sha256": "36cdaa45fca445d2164fbdd81faad9918d748fa703678d8af237354d5744b1d1",
+      "source_lock": "profiles/core-dependency-sources.lock.json",
+      "source_lock_sha256": "1486b7c9f4b389587b69032d8a13daed5676711b64789e19887b98ac799f2bad"
+    },
+    {
+      "source": "pkgconf",
+      "version": "1.8.1-4",
+      "dsc_sha256": "782a764448d1ecf39f80c7a1747c28fcbde1800b615eee6a46639a17e58b62f9",
+      "source_lock": "profiles/build-dependency-sources.lock.json",
+      "source_lock_sha256": "4d48176a77b1d0f2ecd89d816c4301d5ce8ad92742faa3fc2cc0ca6e570001d8"
+    },
+    {
+      "source": "gpm",
+      "version": "1.20.7-11",
+      "dsc_sha256": "bf525d4e3aacaa375b29f2a1888c7d23c912e9133f6b0b016ea1a98cedb0ae71",
+      "source_lock": "profiles/terminal-compression-sources.lock.json",
+      "source_lock_sha256": "4c93f782059d958899c4fc4cd6be472ac644c772023dca59666558691a25e8b0"
+    },
+    {
+      "source": "lz4",
+      "version": "1.10.0-4",
+      "dsc_sha256": "394c635aa75a21cd5896680e48821c05336645072ae866b2717d53f36b9ba851",
+      "source_lock": "profiles/terminal-compression-sources.lock.json",
+      "source_lock_sha256": "4c93f782059d958899c4fc4cd6be472ac644c772023dca59666558691a25e8b0"
+    },
+    {
+      "source": "xxhash",
+      "version": "0.8.3-2",
+      "dsc_sha256": "9d1f7aaace7871fbdb8775d756c6eaca84e6ad5d8e9c6ac465b7e0adc06ff90c",
+      "source_lock": "profiles/hash-sources.lock.json",
+      "source_lock_sha256": "0596488b709020e8f985e8340e5c1950d8f4c4b368f19c8646abf86d9fe53589"
+    },
+    {
+      "source": "libbsd",
+      "version": "0.12.2-2",
+      "dsc_sha256": "01eb1d0c896096f9038213f5f00376ecfd1c0d1def21b7042f28ae070e4837e3",
+      "source_lock": "profiles/cumulative-prerequisite-sources.lock.json",
+      "source_lock_sha256": "ac7e9cfe0b8604bc5541f61e5aa40ad5d2432001db48205116237474ef805acf"
+    },
+    {
+      "source": "readline",
+      "version": "8.2-6",
+      "dsc_sha256": "6f94c7144d6b6b1ff88aaebd81480e87f8773b7638031782aac12ef93ffd2e71",
+      "source_lock": "profiles/cumulative-prerequisite-sources.lock.json",
+      "source_lock_sha256": "ac7e9cfe0b8604bc5541f61e5aa40ad5d2432001db48205116237474ef805acf"
+    },
+    {
+      "source": "libffi",
+      "version": "3.4.8-2",
+      "dsc_sha256": "4424defe3f37c0084f062e03330b2ba3d3f927367c33be455cfacf7f85a78161",
+      "source_lock": "profiles/cumulative-prerequisite-sources.lock.json",
+      "source_lock_sha256": "ac7e9cfe0b8604bc5541f61e5aa40ad5d2432001db48205116237474ef805acf"
+    },
+    {
+      "source": "brotli",
+      "version": "1.1.0-2+deb13u1",
+      "dsc_sha256": "64a1cd7422150e5c639d9892d6ffa837438b341f521e68ac4e75f6ef4eca49a2",
+      "source_lock": "profiles/cumulative-prerequisite-sources.lock.json",
+      "source_lock_sha256": "ac7e9cfe0b8604bc5541f61e5aa40ad5d2432001db48205116237474ef805acf"
+    },
+    {
+      "source": "alsa-lib",
+      "version": "1.2.14-1+deb13u1",
+      "dsc_sha256": "45f15d45b0329394de2e59c85052d0ac084e4e0ac215346ac5299a09432f515e",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "apparmor",
+      "version": "4.1.0-1",
+      "dsc_sha256": "db02d7e4a32280d01ee91aaf5b38f31a9b12f3ebf187c74ccd5f903dbde32b50",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "avahi",
+      "version": "0.8-16",
+      "dsc_sha256": "a8c9a5e3bde8b314b6a2feb385f25fb658bc77960d5f1ed27bc9e159f8691a0a",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "bluez",
+      "version": "5.82-1.1",
+      "dsc_sha256": "a452a7352488e55a09eb8d8d8ba883db1bf93df1d06a13b0804bf908fe2099ad",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "connman",
+      "version": "1.44-3",
+      "dsc_sha256": "cff83def2c5f8076c00de2334f1cf3f5e5697281139409d1344778abcb52c8e6",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "db-defaults",
+      "version": "5.3.4",
+      "dsc_sha256": "0709e552cc31edcad465fc057bb04fcfd9f0467637125374bed81432fb922bef",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "e2fsprogs",
+      "version": "1.47.2-3",
+      "dsc_sha256": "860abb653ecbe01a11bb7e41c9e09a45e83847bffa585f7a3d3c0f9401c9d4bb",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "elfutils",
+      "version": "0.192-4",
+      "dsc_sha256": "37d101658c45a25afc15d2053a1378df2381dadbb368e262ede2cea79241779f",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "fuse3",
+      "version": "3.17.2-3",
+      "dsc_sha256": "1339847e7e6512f31d61cf1fe4598341c4b8aa43ea6dc546914b21f96f29deb3",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "gcc-14",
+      "version": "14.2.0-19",
+      "dsc_sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "gcc-defaults",
+      "version": "1.220",
+      "dsc_sha256": "abfa2d362033435385e733f97d0cace1fbc917fd4160c81cc89abac38d3cdc37",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "glib2.0",
+      "version": "2.84.4-3~deb13u5",
+      "dsc_sha256": "2587beb2f5b90511d0c88a7595c1d3b3ea7a5b7e6582713ecae3713864012858",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "gnutls28",
+      "version": "3.8.9-3+deb13u4",
+      "dsc_sha256": "f1153e91212bdf60acf66cb62713ad4ed577f2e85f578a04df31a5619624c1e1",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "gobject-introspection",
+      "version": "1.84.0-1",
+      "dsc_sha256": "cf33962fbdb12b9562889b181ea1054b33dbcb11514c1873feab9e8bfabdd686",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "java-common",
+      "version": "0.76",
+      "dsc_sha256": "f5760144187b30940c9090934d4f0616e9e80a0cf1fa1ebdd3636d984c194a25",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "krb5",
+      "version": "1.21.3-5+deb13u1",
+      "dsc_sha256": "d17d2840bc97fea2c2375245569ca67838a2b557ee083c6cbe42b129a317212c",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libarchive",
+      "version": "3.7.4-4+deb13u1",
+      "dsc_sha256": "0579aa62c9b547a520fd3af48382b1b071c75dde75643c5063fc5f5dcb80545b",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libice",
+      "version": "2:1.1.1-1",
+      "dsc_sha256": "88722aa66d7f1807d1b0d3ae5bc62f8f06424dc5e970b1c73a0ea2fdf171f0b8",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libidn2",
+      "version": "2.3.8-2",
+      "dsc_sha256": "af3327227dbbf12fff281f71b7feb90371d2dbe597f3129e38b93c3faadcea61",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libonig",
+      "version": "6.9.9-1",
+      "dsc_sha256": "c20de5d65f043340e776db59d6cfd1599a9e5260f853e48cef9149e13c4bfe06",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libsm",
+      "version": "2:1.2.6-1",
+      "dsc_sha256": "d0ab34a54b145ea728242638b878d05f84bcb71feabf075c5e9510cc608aab93",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libtool",
+      "version": "2.5.4-4",
+      "dsc_sha256": "37d98d7c45d1c12c0b7bd55fb6a90fa05aff8aa9ab2bbd9617ce7a6233b1965e",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libunistring",
+      "version": "1.3-2",
+      "dsc_sha256": "0c09938cace7fbbf36c73af8bc2243fd2f70d3fe336539e8d4c10d0e61742571",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libxaw",
+      "version": "2:1.0.16-1",
+      "dsc_sha256": "34a9959c4edbc51aa53e2a4253837347c096306ad5fa2c0b25e53c6f9f24d7c2",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "libxt",
+      "version": "1:1.2.1-1.2",
+      "dsc_sha256": "780be4cf9b0b90757758691dc8196d85322b30a599c36fb8fe368b7060c7b774",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "python3-defaults",
+      "version": "3.13.5-1",
+      "dsc_sha256": "206e2f527ca126e46f007b3dd668ae9d35a03c7653bee137a03161df33063d2c",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "ruby-defaults",
+      "version": "1:3.3",
+      "dsc_sha256": "a8267649f18b2e06912483d973c8977ae428e5ceb5c6d743b64e37355e516ed6",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "slang2",
+      "version": "2.3.3-5",
+      "dsc_sha256": "794817e0287e6270527cac0904e2f5ba1097e85c17f8ca5d64b43f80265e5f60",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "util-linux",
+      "version": "2.41.5-0+deb13u1",
+      "dsc_sha256": "43e9b2cbebd10fdc598c4ad10217c8202c28de53af6eafc892c8e9b5cbf3a3a5",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "wayland",
+      "version": "1.23.1-3",
+      "dsc_sha256": "03b4da461e507338731b86183e989e0e9c3fa28f34d8739f0b30d8dd9b88bce8",
+      "source_lock": "profiles/port-dependency-sources.lock.json",
+      "source_lock_sha256": "c5488a2d7e50d6dd0522715ce240ed6ca0b60d6f727ad1cf89208940af3f4e19"
+    },
+    {
+      "source": "db5.3",
+      "version": "5.3.28+dfsg2-9",
+      "dsc_sha256": "045f392c75dffc9d4f3bd44978b90ca8d45b935cf0ae4202bf79a760f2ce07b1",
+      "source_lock": "profiles/port-dependency-sources-002.lock.json",
+      "source_lock_sha256": "7d00897ad1d19b3dfe85d837db1a4340ba274e72b41a088b49d77adb115f16c4"
+    },
+    {
+      "source": "newt",
+      "version": "0.52.25-1",
+      "dsc_sha256": "ba252653a3bc7ef6557303c728cdb1cf327956f89b7dbe6577bf0fb9343fe5db",
+      "source_lock": "profiles/port-dependency-sources-002.lock.json",
+      "source_lock_sha256": "7d00897ad1d19b3dfe85d837db1a4340ba274e72b41a088b49d77adb115f16c4"
+    },
+    {
+      "source": "p11-kit",
+      "version": "0.25.5-3",
+      "dsc_sha256": "65e21a68dd942741bba82f5bf20901f616b64de91a976d92a54a0cb314896544",
+      "source_lock": "profiles/port-dependency-sources-002.lock.json",
+      "source_lock_sha256": "7d00897ad1d19b3dfe85d837db1a4340ba274e72b41a088b49d77adb115f16c4"
+    },
+    {
+      "source": "popt",
+      "version": "1.19+dfsg-2",
+      "dsc_sha256": "4968f80f8674718cb43ce3b175f2e1d410790546e964724596613ecbc3952155",
+      "source_lock": "profiles/port-dependency-sources-002.lock.json",
+      "source_lock_sha256": "7d00897ad1d19b3dfe85d837db1a4340ba274e72b41a088b49d77adb115f16c4"
+    },
+    {
+      "source": "tcltk-defaults",
+      "version": "8.6.16",
+      "dsc_sha256": "7a71ebca0d29bcc7336d46e576d718fd1aa2dbb45a67043c60d6e3bfd381b61a",
+      "source_lock": "profiles/port-dependency-sources-002.lock.json",
+      "source_lock_sha256": "7d00897ad1d19b3dfe85d837db1a4340ba274e72b41a088b49d77adb115f16c4"
+    },
+    {
+      "source": "sqlite3",
+      "version": "3.46.1-7+deb13u2",
+      "dsc_sha256": "46e1eec171e11108fc436e45309b635b601029726b6ffd3bf435bb474e511638",
+      "source_lock": "profiles/base-library-sources.lock.json",
+      "source_lock_sha256": "92836803cb09656e43b0a754c2b321c1347532bee7cc7049ebd149b264107858"
+    },
+    {
+      "source": "icu",
+      "version": "76.1-4",
+      "dsc_sha256": "2587ef23962b42a074ceab2f0407058f8e3fca0e6edd5d7c0bc1df6c683724a6",
+      "source_lock": "profiles/sqlite-build-dependencies.lock.json",
+      "source_lock_sha256": "85c4782306e8569ed8e148468f97cdd6130674b41e6bfb4bef0b6e589f8d6a2a"
+    },
+    {
+      "source": "tcl8.6",
+      "version": "8.6.16+dfsg-1",
+      "dsc_sha256": "684b346f5012d23350f66916eaba4682cdd8e38dac5788543538a2857dab20ac",
+      "source_lock": "profiles/sqlite-build-dependencies.lock.json",
+      "source_lock_sha256": "85c4782306e8569ed8e148468f97cdd6130674b41e6bfb4bef0b6e589f8d6a2a"
+    },
+    {
+      "source": "libtasn1-6",
+      "version": "4.20.0-2+deb13u1",
+      "dsc_sha256": "3f8b0e7ddd5325278b1164f260e45e785e5907309d76b703c8716d068f9cd7e9",
+      "source_lock": "profiles/shared-base-sources-001.lock.json",
+      "source_lock_sha256": "6cb7cb8fe07520d1322a3692bcf0ec6a4548033d7a00f8992a8c9502fb05aa6d"
+    },
+    {
+      "source": "libxml2",
+      "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+      "dsc_sha256": "04b1da890535b11e3db231f39114ee09e643badceff79441d749d0ca78efaaa5",
+      "source_lock": "profiles/shared-base-sources-001.lock.json",
+      "source_lock_sha256": "6cb7cb8fe07520d1322a3692bcf0ec6a4548033d7a00f8992a8c9502fb05aa6d"
+    },
+    {
+      "source": "flex",
+      "version": "2.6.4-8.2",
+      "dsc_sha256": "5c77d8dda81631d43361e6cf29f5901bcaf0c20935f0a2c9a21bffa7a8666e22",
+      "source_lock": "profiles/shared-base-sources-002.lock.json",
+      "source_lock_sha256": "5c46c996fdd989112a28722e01901848b895c38ca76a41223eaa980ab4b7609f"
+    },
+    {
+      "source": "nettle",
+      "version": "3.10.1-1",
+      "dsc_sha256": "7b440850ce04b341363f3f5e23dfb9f96ebf7d52e0ef7ba2d07120c90ca61b3c",
+      "source_lock": "profiles/desktop-prerequisite-sources.lock.json",
+      "source_lock_sha256": "9b51a1832b6c6b024f33818aaa898b0589e83985ebd898dfe7811439bb402eee"
+    },
+    {
+      "source": "unbound",
+      "version": "1.26.2-0+deb13u1",
+      "dsc_sha256": "d0de2b0ac0bc2f0448e6a5b80f45b69236c9124f8ac09182f1b95bf02a97385b",
+      "source_lock": "profiles/desktop-prerequisite-sources.lock.json",
+      "source_lock_sha256": "9b51a1832b6c6b024f33818aaa898b0589e83985ebd898dfe7811439bb402eee"
+    },
+    {
+      "source": "json-c",
+      "version": "0.18+ds-1",
+      "dsc_sha256": "30f35cab8f920a6481e5fb8e58e789c59dd92945b82a2bcb9cf640a6e6e88594",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "keyutils",
+      "version": "1.6.3-6",
+      "dsc_sha256": "e63869474c390d5d5bdee8492f7b2f4d6034ff10d8190da18593620c0f35fbf8",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libevent",
+      "version": "2.1.13-stable-1~deb13u1",
+      "dsc_sha256": "3b463c05c4c3a59bffadb1aebbede846b182a96ecaf0f25a0d248e69315c17bc",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libtextwrap",
+      "version": "0.1-17",
+      "dsc_sha256": "9a3d1bbb09eb234ef9b1a112cba3524b25a47a2bdb2774f7ee271a65b34c7bdb",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libgcrypt20",
+      "version": "1.11.0-7+deb13u1",
+      "dsc_sha256": "727fae4a95bafe8b2094f75d880d3c63f8066865cb552422492cafd675887c80",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "architecture-properties",
+      "version": "0.2.6",
+      "dsc_sha256": "a20b7a40268b8e8cd904ad9c95568c91b7a3ff12612accbb90c8286fd44f11b3",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "cyrus-sasl2",
+      "version": "2.1.28+dfsg1-9",
+      "dsc_sha256": "179cda376ee9f9a54098f902174299dd183ae78c703f72b86bd4c3297db4c153",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "iptables",
+      "version": "1.8.11-2",
+      "dsc_sha256": "c58e202f7a61a8a86aec499cacc443fb1ff4cdfa781a1c3641616e38f3e1f32c",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "kmod",
+      "version": "34.2-2",
+      "dsc_sha256": "a36884eceaccc3647b5181233282578548d1f1fc39bfb5c1d4459982fb52505a",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libdebian-installer",
+      "version": "0.125",
+      "dsc_sha256": "db0b3e5a28ad7770fb7be02dcd482306875601639506538a48302c0cba5efab5",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libgpg-error",
+      "version": "1.51-4",
+      "dsc_sha256": "fecb803e22016cbf46b7c0a0d5c23f8a45a2f70fa10d3b3b67b10be917987410",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libmnl",
+      "version": "1.0.5-3",
+      "dsc_sha256": "a9449e856f44552d40dc91957416f1f21d4996de0736182655b2111fcd0b05b3",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libnetfilter-conntrack",
+      "version": "1.1.0-1",
+      "dsc_sha256": "4441e11c1a599a2ea1ac26740ab20b1558f7f7b431304d29516dfcbe4f3358f3",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libnfnetlink",
+      "version": "1.0.2-3",
+      "dsc_sha256": "8e7c88352275339f45469a901634af2ca2a4b7f8fdecdaec53dcc1437d259b88",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libnftnl",
+      "version": "1.2.9-1",
+      "dsc_sha256": "579fe22c431ab4add875e177193fd3fbe34ce856e24c901f278e4937a459bc34",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "lzo2",
+      "version": "2.10-3",
+      "dsc_sha256": "d3efa3ce5107bafda50ca2769e4ad896a34f7ed0b70600c1d986d6937898786c",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "openldap",
+      "version": "2.6.10+dfsg-1",
+      "dsc_sha256": "05cdd431ef995904f094f4464ca78d5d3b2abdbe4eefacd72446ff8443a2ffac",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "python3.13",
+      "version": "3.13.5-2+deb13u5",
+      "dsc_sha256": "4be84e20fb902354fa86955e2fbea6e8bdbd158f54833423488308a9b3532662",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "blt",
+      "version": "2.5.3+dfsg-8",
+      "dsc_sha256": "321ebb2e8fb73635d2db13534ea66deced2bee232c0ff345801bdc0b9bbbe02c",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "gdbm",
+      "version": "1.24-2",
+      "dsc_sha256": "28acecf1cf00240942833c04079a02bb4c199a48faa1f4ca90f0ea9b79dc5841",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libnsl",
+      "version": "1.3.0-3",
+      "dsc_sha256": "32ef29339eb7aa7aa8a150d4c71592475fdefc0cc45509b517f470dbdd88b371",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libtirpc",
+      "version": "1.3.6+ds-1",
+      "dsc_sha256": "737f9f15b21f8ea4226a2aa8c18c956e69e6eb3546c4c8ec9f5194380e2cd4e6",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "tk8.6",
+      "version": "8.6.16-1",
+      "dsc_sha256": "963a9428610a4bbcd0b7d51bbc3eb6a6ba4aa0fe194e0da62a8b0a39ccb262a5",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libev",
+      "version": "1:4.33-2.1",
+      "dsc_sha256": "65749703ffc449d859513590622d40080e7fbe6c02495fc3f12522f5d2844d14",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libverto",
+      "version": "0.3.1-1.2",
+      "dsc_sha256": "1f20d35f663800e97eb2c4897ddfaed52f3ff7d85cb86fc60956a021d4de7dad",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libxmu",
+      "version": "2:1.1.3-3",
+      "dsc_sha256": "d9dfadd0a6be92f88b1151c695e5799f889a39047176f80a91fcba24333cd063",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "lmdb",
+      "version": "0.9.31-1",
+      "dsc_sha256": "76262c17115458e3ab423cc7eeb7d16cee46d5ca76a660a8f2bdbab93473457b",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "xft",
+      "version": "2.3.6-1",
+      "dsc_sha256": "252220495bd12fac30d8f1b1994916beaed9c5149138dcc62e230fee17339530",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libdaemon",
+      "version": "0.14-7.1",
+      "dsc_sha256": "1c50dc83331dc81204e11cfe038c67575ea75dfc9fb2c13cfad2acd39b6f30e9",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libxpm",
+      "version": "1:3.5.17-1+deb13u1",
+      "dsc_sha256": "e3ed2471da6237a3f885e1ee2ee4ba9cfeac230b5d1988d325e2180b20bbd365",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "libxxf86vm",
+      "version": "1:1.1.4-1",
+      "dsc_sha256": "5a3aded030a415b0d6c201d2b9d3af36f241dc981f10052fd4c2b56d59597838",
+      "source_lock": "profiles/closure-prerequisite-sources.lock.json",
+      "source_lock_sha256": "c42a60b15d8e94438e59c19f5d26c92546827470692331eeb33f9b25e4453e07"
+    },
+    {
+      "source": "gtk+3.0",
+      "version": "3.24.49-3",
+      "dsc_sha256": "513599dc090f48106d1e2fc4d570c4d6e682e52e0ce6c059ea0218f624d48e22",
+      "source_lock": "profiles/workstation-gtk-sources-20261111.lock.json",
+      "source_lock_sha256": "e16699c69172ab6b11cfbc044b18fd3e2b3f0fc83ddc83327cc21e0f8a8d1059"
+    },
+    {
+      "source": "gtk4",
+      "version": "4.18.6+ds-2",
+      "dsc_sha256": "70015e54c6fa38687b45d6a3e1f49e1566d1d41c33ed58400cd310532d66f3e9",
+      "source_lock": "profiles/workstation-gtk-sources-20261111.lock.json",
+      "source_lock_sha256": "e16699c69172ab6b11cfbc044b18fd3e2b3f0fc83ddc83327cc21e0f8a8d1059"
+    },
+    {
+      "source": "apt",
+      "version": "3.0.3",
+      "dsc_sha256": "ccf1666e5b268d76bf62aafb22db089a2fdae9c17d1d1c446546b3621768add7",
+      "source_lock": "profiles/apt-ssh-sources-20261111.lock.json",
+      "source_lock_sha256": "67ca191a2ec03aad092c798476c5d35e637cd991eb29d6c22654066182fd35e2"
+    },
+    {
+      "source": "gnupg2",
+      "version": "2.4.7-21+deb13u1",
+      "dsc_sha256": "30a96cd2d26a57f6796507bf8f083825734d4081e3c5f922d2b99bb2bf671212",
+      "source_lock": "profiles/apt-ssh-sources-20261111.lock.json",
+      "source_lock_sha256": "67ca191a2ec03aad092c798476c5d35e637cd991eb29d6c22654066182fd35e2"
+    },
+    {
+      "source": "c-ares",
+      "version": "1.34.5-1+deb13u1",
+      "dsc_sha256": "8848358552603070f98f37679a9361b4da8405b841bbf59d002556571670f7f1",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "libassuan",
+      "version": "3.0.2-2",
+      "dsc_sha256": "4c6b68814cef421d1768628b401a62176c579dc8e1e3026348d7ec159943f0c7",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "libksba",
+      "version": "1.6.7-2",
+      "dsc_sha256": "47f8b314c6b74fdcfb42390327dc0441c6ba6bfdb4511ca12e2b4478fc452e1c",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "libpsl",
+      "version": "0.21.2-1.1",
+      "dsc_sha256": "b9b5496ca2bffb827cb0b2d997469908a2b7a7475c20a11c02f9dcd1ed2a0cc9",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "libssh2",
+      "version": "1.11.1-1+deb13u2",
+      "dsc_sha256": "f584c22bccd948a432cc56f64adb896af2cb26d9b38bcaac13cdc7907e766599",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "libusb-1.0",
+      "version": "2:1.0.28-1",
+      "dsc_sha256": "be92b66ffc1784d592a78bf4ae1c5f5776fd3cd96ebbc677341cc71956d3611b",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "lm-sensors",
+      "version": "1:3.6.2-2",
+      "dsc_sha256": "a086af761b4918ad23436c9b0e54aedf7be922df3bf339bbaa5bc5072f8b4f31",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "nghttp2",
+      "version": "1.64.0-1.1+deb13u1",
+      "dsc_sha256": "11f4603a9f417bc3d195be36cb462bb9df0657f52b72dd9276453a31bc0227c7",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "nghttp3",
+      "version": "1.8.0-1",
+      "dsc_sha256": "ffc623e78be62361a82f0a2e7b9a19ff0bcdfc371b8bcc1842039499a12adba2",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "ngtcp2",
+      "version": "1.11.0-1+deb13u1",
+      "dsc_sha256": "f14f724e9031e0565be0d75b8bb3b693887f5111e1901ed32401eb860e3ac004",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "npth",
+      "version": "1.8-3",
+      "dsc_sha256": "4d447cdfdc0034465181f7285ae7d52f4e1b7ca9a60f4fec4effae556d6d5c46",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "publicsuffix",
+      "version": "20250328.1952-0.1",
+      "dsc_sha256": "98a55e1962af969d2aa8584a620e766c98c8cd571e89ba217f58ca2ed873e33b",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "tcp-wrappers",
+      "version": "7.6.q-36",
+      "dsc_sha256": "baefdf5420748c58b9239508d0baf4a04dc6728fb92496af7a55c36578a6b58d",
+      "source_lock": "profiles/broad-core-sources-20261111.lock.json",
+      "source_lock_sha256": "0565d8aa47b0891253892196b95d0c4f9ba18c5c77b1af82566f183f4352f342"
+    },
+    {
+      "source": "cunit",
+      "version": "2.1-3-dfsg-2.7",
+      "dsc_sha256": "590b3de7f0844759c24dff9ddc775d753aefb2b723b94a6a8d05bfc0459acd4c",
+      "source_lock": "profiles/boot-media-sources-20261111.lock.json",
+      "source_lock_sha256": "4cdf2818893f04e7fb3b78a4239e6369590457e725a08dd517371581498132b6"
+    },
+    {
+      "source": "jansson",
+      "version": "2.14-2",
+      "dsc_sha256": "6296ddd9c0a022bd1b70074aefb171cfcdf5694a04ffd32b35fd66097621af87",
+      "source_lock": "profiles/boot-media-sources-20261111.lock.json",
+      "source_lock_sha256": "4cdf2818893f04e7fb3b78a4239e6369590457e725a08dd517371581498132b6"
+    },
+    {
+      "source": "libseccomp",
+      "version": "2.6.0-2",
+      "dsc_sha256": "d05f94536558d34fa339326c6f958a3357b51efac8234470b5d97b69472db765",
+      "source_lock": "profiles/boot-media-sources-20261111.lock.json",
+      "source_lock_sha256": "4cdf2818893f04e7fb3b78a4239e6369590457e725a08dd517371581498132b6"
+    },
+    {
+      "source": "libva",
+      "version": "2.22.0-3",
+      "dsc_sha256": "f639e39036a02358c32af3c993bcbc81505c5b2f8dde7ae9e7436e29d7bb4275",
+      "source_lock": "profiles/boot-media-sources-20261111.lock.json",
+      "source_lock_sha256": "4cdf2818893f04e7fb3b78a4239e6369590457e725a08dd517371581498132b6"
+    },
+    {
+      "source": "tpm2-tss",
+      "version": "4.1.3-1.2",
+      "dsc_sha256": "84d79c94764446b6c7ff8d32ec739642646f6e9ddb98976c9b5609f06479c5fa",
+      "source_lock": "profiles/boot-media-sources-20261111.lock.json",
+      "source_lock_sha256": "4cdf2818893f04e7fb3b78a4239e6369590457e725a08dd517371581498132b6"
+    },
+    {
+      "source": "cryptsetup",
+      "version": "2:2.7.5-2",
+      "dsc_sha256": "58a5f218191fe32900102760250741bed4e4f058ca915eb91f5f9a48a16562d7",
+      "source_lock": "profiles/desktop-blocker-sources-20261113.lock.json",
+      "source_lock_sha256": "7f0dbb07a45057a6182c021efd7ea2c212a6847ed645393626269cd5e5053f59"
+    },
+    {
+      "source": "libedit",
+      "version": "3.1-20250104-1",
+      "dsc_sha256": "1faea2073588dc3310133fb2dca5b9b6d3e759ae8653c2afefa1c802085cf544",
+      "source_lock": "profiles/desktop-blocker-sources-20261113.lock.json",
+      "source_lock_sha256": "7f0dbb07a45057a6182c021efd7ea2c212a6847ed645393626269cd5e5053f59"
+    },
+    {
+      "source": "libssh",
+      "version": "0.11.5-0+deb13u1",
+      "dsc_sha256": "8aeaec786998691f4a2a320ae66943d3fa324882465d2a91f62658a13cd7bcff",
+      "source_lock": "profiles/desktop-blocker-sources-20261113.lock.json",
+      "source_lock_sha256": "7f0dbb07a45057a6182c021efd7ea2c212a6847ed645393626269cd5e5053f59"
+    },
+    {
+      "source": "lvm2",
+      "version": "2.03.31-2",
+      "dsc_sha256": "4630a8fd42a075c8a23e6e07cd3c49f5d9467d39dcd55efc2ebf1406f7d1ffca",
+      "source_lock": "profiles/desktop-blocker-sources-20261113.lock.json",
+      "source_lock_sha256": "7f0dbb07a45057a6182c021efd7ea2c212a6847ed645393626269cd5e5053f59"
+    },
+    {
+      "source": "libaio",
+      "version": "0.3.113-8",
+      "dsc_sha256": "b88a7d63a7268b6baeb4bf3ccab9075883f8fd5b7db8971c76e14fe71b69f1ee",
+      "source_lock": "profiles/desktop-blocker-sources-20261113.lock.json",
+      "source_lock_sha256": "7f0dbb07a45057a6182c021efd7ea2c212a6847ed645393626269cd5e5053f59"
+    },
+    {
+      "source": "dhcpcd",
+      "version": "1:10.1.0-11+deb13u4",
+      "dsc_sha256": "edaa500d0e87729811ef6fcb3c989310f04a666317fec223d214f53b3a5e6798",
+      "source_lock": "profiles/base-image-seeds-20261113.lock.json",
+      "source_lock_sha256": "97bef31a4c8b6d6c33e2ca0f63d26ff4bafd2d488388e8b1bd09e1eb3eafdaf2"
+    },
+    {
+      "source": "ifupdown",
+      "version": "0.8.44+deb13u1",
+      "dsc_sha256": "347be988ae69206a2e2fddbdda32b92696759d929391cd1704ea4f7f50804e6a",
+      "source_lock": "profiles/base-image-seeds-20261113.lock.json",
+      "source_lock_sha256": "97bef31a4c8b6d6c33e2ca0f63d26ff4bafd2d488388e8b1bd09e1eb3eafdaf2"
+    },
+    {
+      "source": "iproute2",
+      "version": "6.15.0-1",
+      "dsc_sha256": "2558690474d6cdda5e2c4022b520935623ddd41fbf8e936315e3f4314f6f21dd",
+      "source_lock": "profiles/base-image-seeds-20261113.lock.json",
+      "source_lock_sha256": "97bef31a4c8b6d6c33e2ca0f63d26ff4bafd2d488388e8b1bd09e1eb3eafdaf2"
+    },
+    {
+      "source": "less",
+      "version": "668-1",
+      "dsc_sha256": "84c63a051999d30deab36131d98345d4277105dadfd5d7c63ffea6a631f498f1",
+      "source_lock": "profiles/base-image-seeds-20261113.lock.json",
+      "source_lock_sha256": "97bef31a4c8b6d6c33e2ca0f63d26ff4bafd2d488388e8b1bd09e1eb3eafdaf2"
+    },
+    {
+      "source": "nano",
+      "version": "8.4-1+deb13u1",
+      "dsc_sha256": "1d78da46bdda24af2a4d5ac2617f003a631ae685efbaca828a59c00ebcf1febf",
+      "source_lock": "profiles/base-image-seeds-20261113.lock.json",
+      "source_lock_sha256": "97bef31a4c8b6d6c33e2ca0f63d26ff4bafd2d488388e8b1bd09e1eb3eafdaf2"
+    },
+    {
+      "source": "geany",
+      "version": "2.0-2",
+      "dsc_sha256": "c846053e821d2dd6507fe5a6adc9f6ea6822ff8a8a301c4819a681c0896b3644",
+      "source_lock": "profiles/workstation-app-sources-20261113.lock.json",
+      "source_lock_sha256": "4be94e08a3ab439e261fd592977f34a1f49369c7e59d2493821c8fac7e0aad5e"
+    },
+    {
+      "source": "gimp",
+      "version": "3.0.4-3+deb13u11",
+      "dsc_sha256": "d4db578048a46b520dfe8dec836e5d16d302a70b1852ebc6193c5f41f6974710",
+      "source_lock": "profiles/workstation-app-sources-20261113.lock.json",
+      "source_lock_sha256": "4be94e08a3ab439e261fd592977f34a1f49369c7e59d2493821c8fac7e0aad5e"
+    },
+    {
+      "source": "libreoffice",
+      "version": "4:25.2.3-2+deb13u8",
+      "dsc_sha256": "c4ee4d5f312e14abd3219291e3ff68e905c74fc99e9abbbac2d6857fe8af5b00",
+      "source_lock": "profiles/workstation-app-sources-20261113.lock.json",
+      "source_lock_sha256": "4be94e08a3ab439e261fd592977f34a1f49369c7e59d2493821c8fac7e0aad5e"
+    },
+    {
+      "source": "corosync",
+      "version": "3.1.9-2+deb13u1",
+      "dsc_sha256": "2548699634f9d6e00c0f891e511757a7b226372b9a91dbd1d6faecc6625ff31e",
+      "source_lock": "profiles/lvm-dependency-sources-20261113.lock.json",
+      "source_lock_sha256": "02ef2c9f83eb94fb489b042c44182fc45636056c968f733d6fb34833ae10d006"
+    },
+    {
+      "source": "dlm",
+      "version": "4.3.0-3",
+      "dsc_sha256": "a3ffee05024aaa4817a746ca5f5efa537956cf4dcbfbd3539493f6515f826a34",
+      "source_lock": "profiles/lvm-dependency-sources-20261113.lock.json",
+      "source_lock_sha256": "02ef2c9f83eb94fb489b042c44182fc45636056c968f733d6fb34833ae10d006"
+    },
+    {
+      "source": "sanlock",
+      "version": "3.9.5-1",
+      "dsc_sha256": "4f1125cddc6caeeae7738720157630521b09a5d6fac5b3a5355a0db8aeaa7a5b",
+      "source_lock": "profiles/lvm-dependency-sources-20261113.lock.json",
+      "source_lock_sha256": "02ef2c9f83eb94fb489b042c44182fc45636056c968f733d6fb34833ae10d006"
+    },
+    {
+      "source": "cmocka",
+      "version": "1.1.7-3",
+      "dsc_sha256": "0930cdbf9eb15b6743176637e64526cdb87a2b31da530b5057918d526c859041",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "libfido2",
+      "version": "1.15.0-1",
+      "dsc_sha256": "eb792b5b55bfd5421ce9abb30797317767b9b3e5884a071ab31e16a39ba21aba",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "linux-atm",
+      "version": "1:2.5.1-7",
+      "dsc_sha256": "b9a9f8d2d9d0bbe0ae64ced04d935f0b923cc68b987a122e5e4904a2b504126a",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "valgrind-if-available",
+      "version": "3.18.1-1-1",
+      "dsc_sha256": "7d8079f81c1b7decd5893bae4861622ccd4736228f971f8e8bb81f63362e882d",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "libcbor",
+      "version": "0.10.2-2",
+      "dsc_sha256": "45d6e3f92a54584c5a19ea861095d04415d1eb380658a0e6ee61f690f378cba3",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "libgd2",
+      "version": "2.3.3-14~deb13u1",
+      "dsc_sha256": "2ca4f21d945a8ceb2be5396e6a2ce28dda8eb4ddb6690a097cbb9a51b570375b",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "perl",
+      "version": "5.40.1-6+deb13u1",
+      "dsc_sha256": "92d1cfb32167d77fada7284f1c291de72f93eb896f5cfd58247d020182b403a8",
+      "source_lock": "profiles/netinstall-producer-sources-20261113.lock.json",
+      "source_lock_sha256": "96fb92009a9737fcfd7682c5d5831d54de6fcdab86e0146e3c50d875f9855004"
+    },
+    {
+      "source": "libavif",
+      "version": "1.2.1-1.2",
+      "dsc_sha256": "90de5e1ccac297407723cae5444b949ce71d50abc9ec435aae50aec72fc364bf",
+      "source_lock": "profiles/base-producer-sources-20261114.lock.json",
+      "source_lock_sha256": "930f87d06ea18a2c5974a231608ad3a0a604aac5f78250f90fce60ff57a17348"
+    },
+    {
+      "source": "wtmpdb",
+      "version": "0.73.0-3+deb13u1",
+      "dsc_sha256": "fee4cb945c1ca7ab4fae769bc0545bbb93e3dd2b3725a3a129b5d38dabbfd036",
+      "source_lock": "profiles/base-producer-sources-20261114.lock.json",
+      "source_lock_sha256": "930f87d06ea18a2c5974a231608ad3a0a604aac5f78250f90fce60ff57a17348"
+    },
+    {
+      "source": "aom",
+      "version": "3.12.1-1+deb13u1",
+      "dsc_sha256": "796b09717499ced9d82820fad950a31532d7c193a2a764617df05c9aa68090cb",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "cjson",
+      "version": "1.7.18-3.1+deb13u1",
+      "dsc_sha256": "57b560dc195f857987986588ba2eb05f5f30d409c8dc715decfb582d5e56ecbf",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "dav1d",
+      "version": "1.5.1-1",
+      "dsc_sha256": "a418ee8fdc8003feee1ba19391eac250e3ef03106c995c8e25b8a42b56de18cf",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "gdk-pixbuf",
+      "version": "2.42.12+dfsg-4+deb13u1",
+      "dsc_sha256": "2c9ece90468e0273717906b4d57111639be478d300bb41656189366152c429ad",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "libwebp",
+      "version": "1.5.0-0.1",
+      "dsc_sha256": "2e7be6f202ebfaac738278bebc10b151768aef60857e63734018ced4d59b9c9a",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "libyuv",
+      "version": "0.0.1904.20250204-1",
+      "dsc_sha256": "63cc16597d2c4bba626e7cc8a45a29c39df8a2c9f6e2e7801926b600e507a593",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "svt-av1",
+      "version": "2.3.0+dfsg-1",
+      "dsc_sha256": "c113f4882ebc41220cd5cfe676834326e1f7ab8a6132026821c5079ffe751301",
+      "source_lock": "profiles/base-codec-sources-20261114.lock.json",
+      "source_lock_sha256": "d395b5c7aafeaa2186a2c7f8942ff4c1e65221e7db101a0c955d4f6863966f14"
+    },
+    {
+      "source": "libbpf",
+      "version": "1.5.0-3",
+      "dsc_sha256": "b8fdd3a9c58a13d13e9da0927062f1237303db3a804207e423ec4335119d3245",
+      "source_lock": "profiles/base-network-sources-20261114.lock.json",
+      "source_lock_sha256": "2ed11047cf9a348804bfdb790f0959440ef3cb3ea20decf7383556fed46eefab"
+    },
+    {
+      "source": "kronosnet",
+      "version": "1.31-1",
+      "dsc_sha256": "f3ca8c3fccdd960442300788376cabb8e6df34c79e428c233f0926ba1f9852f0",
+      "source_lock": "profiles/storage-producer-sources-20261114.lock.json",
+      "source_lock_sha256": "12c1b2948e8afa38fbc92ba7bc74fd78a79f285faf40202ed3a57d60f09bf400"
+    },
+    {
+      "source": "libnl3",
+      "version": "3.7.0-2",
+      "dsc_sha256": "5287128322f6236a8bcd272ab4f532cf0ad06fb9c99c9420e670977053e6d3cf",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "libqb",
+      "version": "2.0.8-2",
+      "dsc_sha256": "37af6935051f0152ebb9588823554bdc54e4bdcb2212d21939a1b0404ede1c7d",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "libstatgrab",
+      "version": "0.92.1-1.2",
+      "dsc_sha256": "62eed38345fbdc0da57efdab2f769d63d1be7da53b5737026361298e10d80268",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "lksctp-tools",
+      "version": "1.0.21+dfsg-1",
+      "dsc_sha256": "df42ef944372360fd29dacda95bc28600d8247b6441c88fb7b1bd3c18ff664df",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "net-snmp",
+      "version": "5.9.4+dfsg-2+deb13u1",
+      "dsc_sha256": "652fd8b6b5c1d9ef777026b773b4d101db65f0033c0de1e70c1e1a1860963dca",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "nspr",
+      "version": "2:4.36-1",
+      "dsc_sha256": "0654be27e3cbe2ccc704b293effc12d05c6bbcb2c3da90de5c5ebf53734e6064",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "nss",
+      "version": "2:3.110-1+deb13u5",
+      "dsc_sha256": "8697f210395a33ee009fc58e5461bde5e9b5dc0f901e75ae347b9ca4dc0126bd",
+      "source_lock": "profiles/storage-prerequisites-sources-20261114.lock.json",
+      "source_lock_sha256": "ad12b2452b7895458aaaec2e65335665a70126a8e6ca925b20b1798a6809043a"
+    },
+    {
+      "source": "jemalloc",
+      "version": "5.3.0-3",
+      "dsc_sha256": "e83aab73c22240f9600c1265fd3120649f2da95fc8196c8f5c254355aafad183",
+      "source_lock": "profiles/base-http-sources-20261114.lock.json",
+      "source_lock_sha256": "bf9834521ef227dae2cc5b32da0a53057de9fc0bf935f08f2a71db9d2dd95475"
+    },
+    {
+      "source": "rtmpdump",
+      "version": "2.4+20151223.gitfa8646d.1-2",
+      "dsc_sha256": "a296819cd2ab5880b67ad963ef0867cb10e462f4403e52565aa863eb05bb1370",
+      "source_lock": "profiles/base-http-sources-20261114.lock.json",
+      "source_lock_sha256": "bf9834521ef227dae2cc5b32da0a53057de9fc0bf935f08f2a71db9d2dd95475"
+    },
+    {
+      "source": "shadow",
+      "version": "1:4.17.4-2",
+      "dsc_sha256": "920de0d3be5303f2c0511d5531c1815abc258b15af8f9c511c8aa6d8e1a91a86",
+      "source_lock": "profiles/base-account-sources-20261114.lock.json",
+      "source_lock_sha256": "e3ed1426b3a5e479e0e952acc629ab5008852ec195fdc0b6c73f70197227908c"
+    },
+    {
+      "source": "libmicrohttpd",
+      "version": "1.0.1-4",
+      "dsc_sha256": "4c5ee2a49beb5b9b667fa6816acdc99f3fb0686b6abdfbe1303e304128cff055",
+      "source_lock": "profiles/base-final-sources-20261114.lock.json",
+      "source_lock_sha256": "f10e5719d10d906c0e709f5c87325af4d335b094442714e6b0d9b21777f8787e"
+    },
+    {
+      "source": "libsemanage",
+      "version": "3.8.1-1",
+      "dsc_sha256": "b22bfc4ab2cd47fac46cc9e45d418bb30eb540c3e5c1052d6c669f53e180e4e5",
+      "source_lock": "profiles/base-final-sources-20261114.lock.json",
+      "source_lock_sha256": "f10e5719d10d906c0e709f5c87325af4d335b094442714e6b0d9b21777f8787e"
+    },
+    {
+      "source": "libftdi1",
+      "version": "1.5-10",
+      "dsc_sha256": "a376d978df87cdda8b7583a3ab0fae1c241402a8bf83b6566a8e29174dc3a5bb",
+      "source_lock": "profiles/base-services-sources-20261114.lock.json",
+      "source_lock_sha256": "73829ad35d99a8e114be1c706592ec110ee2891d5ed82e1fc70fb720002888bc"
+    },
+    {
+      "source": "policykit-1",
+      "version": "126-2",
+      "dsc_sha256": "70d429b75e180af1cb69f452d3b42fd641c746eeed17686e1fe4075df6cee325",
+      "source_lock": "profiles/base-polkit-sources-20261114.lock.json",
+      "source_lock_sha256": "6e525cf48bbc14f09bacc2012b34c9e9f52f82e07c6c9f2d046fb21036dd8f42"
+    },
+    {
+      "source": "boost-defaults",
+      "version": "1.83.0.2",
+      "dsc_sha256": "709f383ca42eafc9f5b0f0fd5adf89641f241c7bf5157f7e31feba0b78d32345",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "boost1.83",
+      "version": "1.83.0-4.2",
+      "dsc_sha256": "35e2ba9d7d5b0e4d49b4a5813f0f2d9852755f970c72861b6df41a1d331185ce",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "ding-libs",
+      "version": "0.6.2-3",
+      "dsc_sha256": "7384d99dcf6c5a0e06b63ff367aae5576eae6fc253a9adcf6bb792b8a012cfd5",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "duktape",
+      "version": "2.7.0-2",
+      "dsc_sha256": "929e540895cf8711c922fccc9b2e6cb4c6cf07ccff7ceea1fdf673f82002f726",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "libconfuse",
+      "version": "3.3-4",
+      "dsc_sha256": "14ae1d53138bddf1635a0a47f790f94660b9be8370de597fc0bcea91ac801fa1",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "libpwquality",
+      "version": "1.4.5-5",
+      "dsc_sha256": "53132866fd3636e7ac49a8e8aadcb2cac936484329c4225c7fee92e4084018dd",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "libtpms",
+      "version": "0.9.2-3.2",
+      "dsc_sha256": "d4522e2d850117e8813c99bd992c606073bf764d3efe76ed7db30c150bd30051",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "qrencode",
+      "version": "4.1.1-2",
+      "dsc_sha256": "cb1ebd09c6e1eb0d93f5344aecaa8c518760ab388890f8588070faff49e2d260",
+      "source_lock": "profiles/base-closure-sources-20261114.lock.json",
+      "source_lock_sha256": "55ee2de64d5644946afc2fb2084a7078304258e98c6a93a159c7aec1e2c2396d"
+    },
+    {
+      "source": "uthash",
+      "version": "2.3.0-2",
+      "dsc_sha256": "800e745e51ab0d9d35af1833e8b5f5f7096d3b8d23fac414adbe1506474ccd60",
+      "source_lock": "profiles/base-uthash-sources-20261114.lock.json",
+      "source_lock_sha256": "4a412f5fb092e1b0d518ae771df403fc893cb820890b9897080d7400dcc8ab66"
+    },
+    {
+      "source": "gst-plugins-base1.0",
+      "version": "1.26.2-1+deb13u2",
+      "dsc_sha256": "a63ad42c76dbd9aa1c51adcf964657cbe22882f59edecb1d5278fc24b3447b9e",
+      "source_lock": "profiles/desktop-provider-sources-20261115.lock.json",
+      "source_lock_sha256": "45b2ae75f85ae0e4cd9fdee8291d0aa82dedaf6d64ff36f41e128180428654cf"
+    },
+    {
+      "source": "libglvnd",
+      "version": "1.7.0-1",
+      "dsc_sha256": "285d789904aa75ea21654bf845dba854ab37727f24c1a2f51326c6e6e5d95cab",
+      "source_lock": "profiles/xorg-glvnd-sources-20261115.lock.json",
+      "source_lock_sha256": "0c1ce4c86c68f4d0b495361bb8af18879b1beb47acc50487a5097734347fd85c"
+    },
+    {
+      "source": "libvdpau",
+      "version": "1.5-3",
+      "dsc_sha256": "11aacd6add414640221750a28c38e5a2370343c2ad41bd9b04c2f57927e78ceb",
+      "source_lock": "profiles/desktop-next-providers-20261115.lock.json",
+      "source_lock_sha256": "a554f5b8e505711406c572447411bffc4540f7285cec7c8885186ed94d14addb"
+    },
+    {
+      "source": "libxres",
+      "version": "2:1.2.1-1",
+      "dsc_sha256": "79cd6d2c8cccaa4dbb78ac318cbb2eca8b55d3e0cc5c26639d673ac26f749b69",
+      "source_lock": "profiles/desktop-next-providers-20261115.lock.json",
+      "source_lock_sha256": "a554f5b8e505711406c572447411bffc4540f7285cec7c8885186ed94d14addb"
+    },
+    {
+      "source": "libxv",
+      "version": "2:1.0.11-1.1",
+      "dsc_sha256": "27a0931a2d5de783bf975d0c67a52ab6bb036ce85e07943f24fcd05233e14468",
+      "source_lock": "profiles/xorg-libxv-sources-20261115.lock.json",
+      "source_lock_sha256": "12f4a7c7263da92f946d24ad57833ddff879fb5e818c07dbd625f748e3025eb0"
+    },
+    {
+      "source": "libepoxy",
+      "version": "1.5.10-2",
+      "dsc_sha256": "e17c2688adb989257d239d39392495e43b645863f68ef83c58b4f4f3b8a706c7",
+      "source_lock": "profiles/xorg-next-sources-20261115.lock.json",
+      "source_lock_sha256": "6b2ce10cd17c70833d086517b4618bd98aad19a93c5bfe4b6a859e91e5a22cbd"
+    },
+    {
+      "source": "xcb-util-renderutil",
+      "version": "0.3.10-1",
+      "dsc_sha256": "057a2d5c2c0a5589d4b3f21f977e21151eefbe496aa7a721eea82da9ea5b93fa",
+      "source_lock": "profiles/xorg-next-sources-20261115.lock.json",
+      "source_lock_sha256": "6b2ce10cd17c70833d086517b4618bd98aad19a93c5bfe4b6a859e91e5a22cbd"
+    },
+    {
+      "source": "xcb-util-wm",
+      "version": "0.4.2-1",
+      "dsc_sha256": "632041375761ba93f665eb0eb90c2e9d2dfe0c2d864c8d54fa35f42d89a02059",
+      "source_lock": "profiles/xorg-next-sources-20261115.lock.json",
+      "source_lock_sha256": "6b2ce10cd17c70833d086517b4618bd98aad19a93c5bfe4b6a859e91e5a22cbd"
+    },
+    {
+      "source": "abiword",
+      "version": "3.0.6~dfsg-1",
+      "dsc_sha256": "89a2b07c9c6e461ef07ef1071587efb0f1fec0c58216432682c3b5791b3945e6",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "audacious",
+      "version": "4.4.2-1",
+      "dsc_sha256": "7e2fab96960608120b7e7e0968314bda1b19d02ad7767bd700051a8a937fd0ae",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "filezilla",
+      "version": "3.68.1-1",
+      "dsc_sha256": "0191dc2ab7483bc0adb6f01676bdba679450c9c2c0c469c55aab11c1713b31bc",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "inkscape",
+      "version": "1.4-6",
+      "dsc_sha256": "deddaca444f0ac928cbdfbc958ba162a66ad0f3c6d033ca968f6b4768ce6f844",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "mousepad",
+      "version": "0.6.3-1",
+      "dsc_sha256": "5b5272231301cc0bc8d56b1358ebe2aad8b9d8009328b3e7fbf46d25b212d98b",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "mpv",
+      "version": "0.40.0-3+deb13u1",
+      "dsc_sha256": "79ea7f38023e6070afb8003fd253be66087fdb471323fb55737157dfb575f1db",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "netsurf",
+      "version": "3.11-2",
+      "dsc_sha256": "290a38059c866d7d9b05815c745f7a997dbf9231e85fc41721a67d210d174e10",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "vlc",
+      "version": "3.0.24-0+deb13u1",
+      "dsc_sha256": "7e78d5c6ee50d174b7d246c283499fe95e02e7f7ce7f5d708342e9bce8e6c502",
+      "source_lock": "profiles/workstation-app-next-sources-20261115.lock.json",
+      "source_lock_sha256": "19c093f804ea6e6846b4f32c019e9030e8214814f6fc9e80764cf7e1b9def539"
+    },
+    {
+      "source": "xauth",
+      "version": "1:1.1.2-1.1",
+      "dsc_sha256": "042ec790bd830c17bf1fe195d292f4eed29f0e095db1fb4e5156008ddda2ddd1",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "xorg",
+      "version": "1:7.7+24+deb13u1",
+      "dsc_sha256": "9774f8e48f9883d6ac7e907bc58c7f9b8e4899f8f16a0749d9e65951c0fbe9da",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "console-setup",
+      "version": "1.242~deb13u1",
+      "dsc_sha256": "9d4f73f0b8c3f584a6b88b86aab69195f87d6dd47780d81ef7d6c295f16f12a4",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "xterm",
+      "version": "398-1",
+      "dsc_sha256": "5102708bb041f987af014568440dcb02bdfd64007675ea12dc920861ba5e759f",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "lightdm",
+      "version": "1.32.0-6",
+      "dsc_sha256": "9fbe97d7c2c62aea809f49b9df7c7f3ff14fa71f551b767fb9daa4cea6143d21",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "lightdm-gtk-greeter",
+      "version": "2.0.9-1",
+      "dsc_sha256": "5c288d3602a8ff11c738521ffdd54b02f354c4f7438ed3882048a552bf899f89",
+      "source_lock": "profiles/x-smoke-login-sources-20261115.lock.json",
+      "source_lock_sha256": "c7e760093a96afdafabc4e8e71edd2970c7c03d2244655de8b82d6eac967a222"
+    },
+    {
+      "source": "libexif",
+      "version": "0.6.25-1+deb13u1",
+      "dsc_sha256": "807f8e0e2da5182d824808aa5a22e24c032be58ed951b23539d1c2aebb86b319",
+      "source_lock": "profiles/e17-libexif-sources-20261116.lock.json",
+      "source_lock_sha256": "06be86ab22d357e98f42490853a40f6e302166060ca918045d618b358b2bc76d"
+    },
+    {
+      "source": "gstreamer1.0",
+      "version": "1.26.2-2",
+      "dsc_sha256": "93718f934a5f131bd505479a4e473e0212cc1424dadd2c2cf6917afd4de3e8c2",
+      "source_lock": "profiles/gstreamer-spe-sources.lock.json",
+      "source_lock_sha256": "65109895e281ac656e068f501a6c0e7d6300cbec3314791aca3c40c75268ece4"
+    },
+    {
+      "source": "accountsservice",
+      "version": "23.13.9-7",
+      "dsc_sha256": "61853c03c59228a7c4c389a7d03187dccaa8566059443ab574a3f48df32f7c41",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "adwaita-icon-theme",
+      "version": "48.1-1",
+      "dsc_sha256": "789af49ac4b5fa0dd874cd594e13c513a9538b2ac71fa146d882a733783c6b40",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "desktop-file-utils",
+      "version": "0.28-1",
+      "dsc_sha256": "347f540f87a9e1ec1850697e3572ea90836408b857dce60c37f79a84ab85b585",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "hicolor-icon-theme",
+      "version": "0.18-2",
+      "dsc_sha256": "8d8c91162fa2557d55ffd34f3df7f8c4946c9db641c206c64c1488df407445a6",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "mesa-demos",
+      "version": "9.0.0-2",
+      "dsc_sha256": "2dfd8c4625aa5b689f529faaeb4e20dafb114ac31db0f2e02e2150cbeb1ed971",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "shared-mime-info",
+      "version": "2.4-5",
+      "dsc_sha256": "daadcf9aadf96cb45875856d8046f692d1e563bda5687150d993f9deba274a39",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "udisks2",
+      "version": "2.10.1-12.1+deb13u2",
+      "dsc_sha256": "0685260ff2015b170f46b5ec4098b08ea841aade13d4a3221ab0a6c58367c922",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "upower",
+      "version": "1.90.9-1",
+      "dsc_sha256": "137b9aa0a4de272a0099374318f53fb2b463af90d3819f7a221fa17701a09ba1",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "x11-apps",
+      "version": "7.7+11",
+      "dsc_sha256": "6b9e2f5abff3b27de3396e4c36bc8360c680758a6f75a7d18950f5170ce972fc",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "x11-session-utils",
+      "version": "7.7+6",
+      "dsc_sha256": "ba75fb1511101732e2650f5c0fec1e3de091a10fc745aa967f8731e9e23a3954",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "x11-utils",
+      "version": "7.7+7",
+      "dsc_sha256": "3e1b8afba0fd99da0d413424d9a19ea289b8bbb38aa2615be8c9cadaa480c583",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "x11-xserver-utils",
+      "version": "7.7+11",
+      "dsc_sha256": "590ea30ffcea56c2ec377221a17450afeba7792ef2979a958f2f98536fe2bc80",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "xdg-user-dirs",
+      "version": "0.18-2",
+      "dsc_sha256": "c85f578ebe4e511480442ebf5619dccbe6b3a310af6f45670df862b96f6e4589",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "xfonts-base",
+      "version": "1:1.0.5+nmu1",
+      "dsc_sha256": "375c7a7b5e905a9964fe6aa22789aeb51f61560ea419b00a94efe508fe38f7fd",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "xfonts-encodings",
+      "version": "1:1.0.4-2.2",
+      "dsc_sha256": "2a57d9948ee61a0e36b60f61d616c59ec1b60e8f6f5ba315b5e624a76c8125c7",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "xfonts-utils",
+      "version": "1:7.7+7",
+      "dsc_sha256": "d5ea1560ce8f9f7876b5ffdde369d6102c61d622c1936371186a710b3fa6d33f",
+      "source_lock": "profiles/vm132-gap-sources-20261116.lock.json",
+      "source_lock_sha256": "aac3af8bf1d4636287e45342804607f1f2fb21709595b1a019cf193b51f16ac8"
+    },
+    {
+      "source": "aalib",
+      "version": "1.4p5-51.1",
+      "dsc_sha256": "f4c63901ad54b05d088a2bf7e637f7c032330b0b96a71272954afd811300dbbe",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "abseil",
+      "version": "20240722.0-4",
+      "dsc_sha256": "d127496fe53d7dd0e6770c6eb3f873187fcb76e67fee68c4c8da745b41b7bbc6",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "acpi-support",
+      "version": "0.143-5.2",
+      "dsc_sha256": "ef3eaedf8dc246f034b4afe14515ff8fa5ad5ac8317409bb3544f68b140c1eca",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "acpid",
+      "version": "1:2.0.34-1",
+      "dsc_sha256": "b8608289f87d48654be926ae0f36537af416a52103e51164dd32907184930ca4",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "alsa-topology-conf",
+      "version": "1.2.5.1-3",
+      "dsc_sha256": "098213a41f84dd46b55d62b8ebbad1a480aee7cae3aa4ac529838b083efb0542",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "alsa-ucm-conf",
+      "version": "1.2.14-1",
+      "dsc_sha256": "783236576e0323efef1d4735a8ee4d11e6adc90d9486066b3ada18034b76b258",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "alsa-utils",
+      "version": "1.2.14-1",
+      "dsc_sha256": "abd675903c0ab4c6e644b81193d6809cf8574899cbebf7063fc69856ef17bf58",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "appstream",
+      "version": "1.0.5-1",
+      "dsc_sha256": "93eab530a5ba96770cae19b93665173b21ce95afd16e5fe30312f269da77d6ba",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "at-spi2-core",
+      "version": "2.56.2-1+deb13u2",
+      "dsc_sha256": "fdc29076f15571f77ca8cad9b8a342d620f4886488db32fa3da4a590ad60628e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "ayatana-ido",
+      "version": "0.10.4-1",
+      "dsc_sha256": "7311e2ac79bbcfdd3737d349327c16871ee33b52b2d84023d03d729885e36e71",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "bc",
+      "version": "1.07.1-4",
+      "dsc_sha256": "bd9acd6ac43d7729c02e6d362b1d5601c1733ad4fa6ac64d8b317d98135a4f5b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "bubblewrap",
+      "version": "0.12.0-1~deb13u1",
+      "dsc_sha256": "1abef77e6c35ce6c48c8969d31bffcc7a589bfd8e8fea9284fd8d77750f01d39",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "busybox",
+      "version": "1:1.37.0-6",
+      "dsc_sha256": "3ba2c096eef0c391f744f093edbe0df7b21ab118652487cc076818e92cb57e8e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "cairo",
+      "version": "1.18.4-1",
+      "dsc_sha256": "717ca0717208ae5ef1ab354e47328867ee7038fe65fb75e0ce366139b34bf67f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "cdparanoia",
+      "version": "3.10.2+debian-14",
+      "dsc_sha256": "f2951add0ce99062b212114f9ba3cb8279f9fc08c6028786da75e9956dc2f863",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "colord",
+      "version": "1.4.7-3",
+      "dsc_sha256": "80d005279312c761e7da63b232b7593dfc60d9bb938ca9eb0746ec54481a3dec",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "cups",
+      "version": "2.4.10-3+deb13u2",
+      "dsc_sha256": "6b02f892cf0e5538fa587322366c5cb8ad47f055021ce78d42675b9ecbe3bfdc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "dconf",
+      "version": "0.40.0-5",
+      "dsc_sha256": "73d3c42e395e59e36129f13d8fa5d98f44815ba6c4bef4653dd8a01b3a34fc5d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "ddcutil",
+      "version": "2.2.0-2",
+      "dsc_sha256": "b03d1b8dc5f4582f7a19536ddc7af6dd38930517e6b6312274f536185ab8d0ff",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "desktop-base",
+      "version": "13.0.4",
+      "dsc_sha256": "ef027b9c8b4e62a5f22fd69b53fbfd012d8d257b960557ba248faf19dd3fe095",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "dmidecode",
+      "version": "3.6-2",
+      "dsc_sha256": "2912770eea835b0d24c8c660bf6414730f5459304d86f0e2ae3f106bb2f4ce47",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "dosfstools",
+      "version": "4.2-1.2",
+      "dsc_sha256": "35625324d497b9d21a6862e83eaf37b585576e92d2664ed870431d6e34d7a45f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "exfatprogs",
+      "version": "1.2.9-1+deb13u1",
+      "dsc_sha256": "d3884d675b5f191f2414b46738b64022204c2395c55480510465480299660791",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "fftw3",
+      "version": "3.3.10-2",
+      "dsc_sha256": "58bdea9754119c591f95e373c1c85ff2b6861383b20bf3bb1e81af9c76a51d71",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "flac",
+      "version": "1.5.0+ds-2",
+      "dsc_sha256": "6104c7d69c96e7c8410248d9533bf70df71efd8365966b114c12e9e5cead041a",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "fonts-android",
+      "version": "1:8.1.0r7-1~1.gbp36536b",
+      "dsc_sha256": "b87a30851b73a223622d64562b6f2488bf9f03bd164f93dc4f19330cbce19201",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "fonts-quicksand",
+      "version": "0.2016-2.1",
+      "dsc_sha256": "a5cc4d8e2e1900f0e626d4ad0bbe46e1ae167072327877e1e11052afbe6986dc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "fonts-urw-base35",
+      "version": "20200910-8",
+      "dsc_sha256": "54e700670e335495c702efbda1033681f25848e6d4bb46d47c1c93afb3113aae",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "fprintd",
+      "version": "1.94.5-2",
+      "dsc_sha256": "1009c796d6ae8c6a2b7e800dd1631e1a3fc715502326a1425f08801ae433b321",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "ghostscript",
+      "version": "10.05.1~dfsg-1+deb13u3",
+      "dsc_sha256": "c1f0541ac18bc890d296934a26a23825d3ca17b15e27c786eadd2570e4cc0c98",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "glib-networking",
+      "version": "2.80.1-1",
+      "dsc_sha256": "b8adc94d16559ac892143af5242d42d3aba0bf9f956cffd414490cc34965ef9d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "glibmm2.4",
+      "version": "2.66.8-1",
+      "dsc_sha256": "bd437c52ff5b864ea054f2b00c6851040027cadd224dc5599a934f29123dd20d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "gnome-themes-extra",
+      "version": "3.28-4",
+      "dsc_sha256": "20c56ba8bf6578c3b09d992de0713801e11e502249f8cd0e56106ec667a1896f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "gpgme1.0",
+      "version": "1.24.2-3",
+      "dsc_sha256": "822672941458bfd0953527b53899fd88e38f84b16220bbade2bab598f8435d46",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "graphite2",
+      "version": "1.3.14-2+deb13u1",
+      "dsc_sha256": "13cc102b088bfcb7c1130313c7ef48b781b388fe43c5c302d5fb67cb423eef7b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "groff",
+      "version": "1.23.0-9",
+      "dsc_sha256": "39be343d80e71993c75b4f3d0b899c61e510b8acb198c0fb0698d10ae1c5e2a7",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "gsettings-desktop-schemas",
+      "version": "48.0-1",
+      "dsc_sha256": "72116816100b8abdf6d619886dd31280a97a175969354f620b230b2089603fa5",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "gst-plugins-good1.0",
+      "version": "1.26.2-1+deb13u2",
+      "dsc_sha256": "0bfeebc432fb07e0cf3647c301c900697ea4ff13776fe6da85a0693e2f110ca3",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "gtk+2.0",
+      "version": "2.24.33-7",
+      "dsc_sha256": "16bfd1e7d7740c2bf4548a5422dc8e24dde168aa2ba6d537ecc8f3f14373c3c9",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "highway",
+      "version": "1.2.0-2",
+      "dsc_sha256": "dbb82d12fe7a8a7cae6970d5ccc74d0854ce405dfaab3a7f0d1345cfe351dcd4",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "ijs",
+      "version": "0.35-15.2",
+      "dsc_sha256": "e2f197fbed9558e4065dca77b9b53e0bef791550ac7fb336cbc7e37698b7e526",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "isl",
+      "version": "0.27-1",
+      "dsc_sha256": "35ceb67dbb1b4098431b184e342143c2bd94c4a41ebfb3a983e3be31440b0453",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "iso-codes",
+      "version": "4.18.0-1",
+      "dsc_sha256": "8241bbf62a99f5986a2b64a5c29f8f8ca2d1ba08d26457917cc1393197319a49",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "jbig2dec",
+      "version": "0.20-1+deb13u1",
+      "dsc_sha256": "ab80643a90f118ff818cda5185aae4cc794e502e0f564d543227b23997847ffc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "jbigkit",
+      "version": "2.1-6.1",
+      "dsc_sha256": "8dea586c47cb4b2436f77fd33ef4a702b9da936d74de8332a72a8ddbe8124e09",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "jpeg-xl",
+      "version": "0.11.2-0.1~deb13u3",
+      "dsc_sha256": "08099aa4ebf1530cd9bccda1161059b232cb8f3a415830070655f548752d7127",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "json-glib",
+      "version": "1.10.6+ds-2",
+      "dsc_sha256": "31cc8dd538e91f55708e19d787f9e5ec7f3f08020b47e012ab66d7cdbe9a8fa4",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lame",
+      "version": "3.100-6",
+      "dsc_sha256": "6a402771625fa80785a2b904697ba9c7e74a1ee4fa536354e9e88f08e2a4073b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lcms2",
+      "version": "2.16-2+deb13u2",
+      "dsc_sha256": "8ff22453843eed5ef7bfb76b4cb2cfe490613337cb197141db658e5195ead9fc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lerc",
+      "version": "4.0.0+ds-5",
+      "dsc_sha256": "84de8dac3dd5f5edc005c5c02be58c1f549f9365ad4147c138c85e07d624cc12",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libasyncns",
+      "version": "0.8-6",
+      "dsc_sha256": "d6a3cccafadceda0bd1542c6325c6238ec34a8ff85276d6f2e5914e282c67dc6",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libatasmart",
+      "version": "0.19-5",
+      "dsc_sha256": "ace388aa59c5b25ca373625130aa4d2f893e16a81e456e8d41a58bde765e6c2e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libavc1394",
+      "version": "0.5.4-5",
+      "dsc_sha256": "9faa03aa953eecfa46bc4fc98f7c8c2265a1d8cf0b26f04137e196e68b5f2176",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libayatana-indicator",
+      "version": "0.9.4-1",
+      "dsc_sha256": "2237da9c75287eb1f231ebbf9b044f4acd5166ea7ca60e8b7546f8cadfa7a2a3",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libblockdev",
+      "version": "3.3.0-2.1",
+      "dsc_sha256": "29aa2c4ab5bb7371259533bfbfa3863e527dcc7f9ac57dd352f551f6adbdd41f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libbytesize",
+      "version": "2.11-2",
+      "dsc_sha256": "4e31b753e397062614a373805c10d70671191dd437f235dcf4e69c79d4668691",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libcaca",
+      "version": "0.99.beta20-5+deb13u1",
+      "dsc_sha256": "5d38b6ace4a9de1c51a9c707680d0a939b7e1fc92ea93946fffad8e60db905aa",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libcloudproviders",
+      "version": "0.3.6-2",
+      "dsc_sha256": "9bab8e9df330301a0ecb696a6f5dcf21d5613a8855928d19c3e3730f095f537f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libconfig",
+      "version": "1.7.3-2",
+      "dsc_sha256": "0bfbefdf63a12eb40c002fa97ab5c0b35ea9ef4f661c80f3c06ed6eda9f00d2b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libdatrie",
+      "version": "0.2.13-3",
+      "dsc_sha256": "6ddcaf319da01cc044f9b335b6b01b608a0380ccdaecb06bda71710b6f4395bb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libdeflate",
+      "version": "1.23-2",
+      "dsc_sha256": "fbec7154ffff5193ef71c196e1e7348a154b1ed35c2a9ce3ece5fcc947303d77",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libdv",
+      "version": "1.0.0-17.1",
+      "dsc_sha256": "23189ef3cdca9f2a61bc7cbbcfd6b862f7c81692ce96156b23306c16fcd57d06",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libebur128",
+      "version": "1.2.6-1",
+      "dsc_sha256": "46140388068887be8fe9916e9c01f34a1117a7b37e972be512df5afb6aaa31fe",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libffado",
+      "version": "2.4.9-2",
+      "dsc_sha256": "20ddc23cd6bdb62d22192ff6797cd8e8dc4d679a71e378d9a45b8ebc39476f8a",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libfprint",
+      "version": "1:1.94.9-1",
+      "dsc_sha256": "bd515a24464b71b1d4c2ca2ffa70bd0ff7c07b0e57d59b308a0c63f6416aa18e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libglu",
+      "version": "9.0.2-1.1",
+      "dsc_sha256": "b36c23281cbc1c4c6371b81d991b3074ce28b880d46fe8a5747677495f7c55b2",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libgudev",
+      "version": "238-6",
+      "dsc_sha256": "db7bf96e74a4ea41180f1b3c658f9738f4b94e5195879ad8c4df0ec0ef38377d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libgusb",
+      "version": "0.4.9-1",
+      "dsc_sha256": "603eedb8d6249c3bff65576376e8f5411fc9bb38872930aa5f8fd5873322983b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libidn",
+      "version": "1.43-1",
+      "dsc_sha256": "f8684cc2b7712a85b290ff0bd209f48d03b1e9330158709f34d650fd8e85031e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libiec61883",
+      "version": "1.2.0-7",
+      "dsc_sha256": "deb4dfad3db3db780e74b111a20b96a84854a4ce9b1d978d3cf26be0785a2f9d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libinput",
+      "version": "1.28.1-1+deb13u1",
+      "dsc_sha256": "fdae5d15b366a6ff57dc337a7717bba80692f53cdd38ba7cab4f46b4b856f234",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libmysofa",
+      "version": "1.3.3+dfsg-1",
+      "dsc_sha256": "4132493ff13280969b8c27a12733f4ffd862c920e2c949964b826ba393965b2c",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libnvme",
+      "version": "1.13-2",
+      "dsc_sha256": "86576f8f99d4fd2a1c40456430b1c7abeda00bfde23b5bf61df6216c7b2ba147",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libogg",
+      "version": "1.3.5-3",
+      "dsc_sha256": "dd0bac7c6961f95290250f82940aba93582edc3924372afc8fd310af5db995a0",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libpaper",
+      "version": "2.2.5-0.3",
+      "dsc_sha256": "c81d68db130d6930282c46a4ce471c198193ca0e22d2659245f5bc82464931fe",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libpipeline",
+      "version": "1.5.8-1",
+      "dsc_sha256": "2d740d57232fa296975b77384c99ff52b785ad32751ce3d881a277a6490707c2",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libproxy",
+      "version": "0.5.9-1",
+      "dsc_sha256": "fcbd839658cf843f5eecdbc02a54661f4711b34ccf6ba1b443a73eb37a4a42fd",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libraw",
+      "version": "0.21.4-2+deb13u1",
+      "dsc_sha256": "d03f78115e0223fc7cf27bc3473808b5249dad29270c455bcde49e551f5a2a0d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libraw1394",
+      "version": "2.1.2-2",
+      "dsc_sha256": "682c04e351576bb77c6992af4994ed6f20e5ce5b70035a0f8774a1e613654578",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "librsvg",
+      "version": "2.60.0+dfsg-1+deb13u1",
+      "dsc_sha256": "1653a531d1e0374318197cc008c3b9a4286d5e178d34c52a38f2b867d4f56fc2",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libsamplerate",
+      "version": "0.2.2-4",
+      "dsc_sha256": "7c7569543c52f5317349fe369190e7d6b7c39c880a7fe4ee8b0c2cca7277ea34",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libshout",
+      "version": "2.4.6-1",
+      "dsc_sha256": "873b8a85dff610f807dc497258a9a894dbb5543df3411276063c0c263b9f235f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libsigc++-2.0",
+      "version": "2.12.1-3",
+      "dsc_sha256": "d9499183391d059a3da2233aca10551e5819d1527e833a7febe4b31e55710cdf",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libsoup3",
+      "version": "3.6.5-3",
+      "dsc_sha256": "3c05b5021f78aac165e4761d7c28d76b5a281c45f3cb4abaff399ca3d9d4d310",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libspectre",
+      "version": "0.2.12-1",
+      "dsc_sha256": "de38ec6241ec80c5415abf55247ca6b7c3aa9ba12e2347afc801465965ab129f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libtext-iconv-perl",
+      "version": "1.7-8",
+      "dsc_sha256": "0c108758e75f87c95d8ca8e4b75c4d41aa1cd9cca90bd71f5ce9c09db1752448",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libthai",
+      "version": "0.1.29-2",
+      "dsc_sha256": "564814dc31a466566cb50c077c5f6c5926a451594f52a0fc6b6367100445dddb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libtheora",
+      "version": "1.2.0~alpha1+dfsg-6",
+      "dsc_sha256": "86ad6c534984f746de4abccbcc0cf762afbab8848298899bd523d9df100c13a4",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libunwind",
+      "version": "1.8.1-0.1",
+      "dsc_sha256": "4b071876adf07c089437947f1a7241409527ed9a0558ee1efa3812eab0104309",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libuv1",
+      "version": "1.50.0-2",
+      "dsc_sha256": "5691ae93bdd0c9b147e76290bc8816c805f565b6a52ad23691a31b6092056abc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libvisual",
+      "version": "0.4.2-2",
+      "dsc_sha256": "366646dafcec9cb82131565965aa2d7d9a85444ca1310204a5b152cd15c70253",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libvorbis",
+      "version": "1.3.7-3",
+      "dsc_sha256": "14666d60addd93c86bbbf573ef3fbc9f17818235473514c026652073ed1b550b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libvpx",
+      "version": "1.15.0-2.1+deb13u1",
+      "dsc_sha256": "a882592ba7c6c6cd465348859307faeec5b3ce92751b700c8bf808d25e51181a",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libwacom",
+      "version": "2.14.0-1",
+      "dsc_sha256": "2f4ed190f9e74fe620cfb330e3ed4198c0f323cc0f87de134a186dd4c55e2847",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libxklavier",
+      "version": "5.4-5",
+      "dsc_sha256": "b6683bfa40cf007c2479e91f900b37f25d15a0a8036d50f8cabc0c1f8ea3a74c",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libxml++2.6",
+      "version": "2.42.3-2",
+      "dsc_sha256": "eab5da3a317ad738bbf622cbf45c3ed85ed0f7ac4c26e13bfd3e1bb86060cde3",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libxmlb",
+      "version": "0.3.22-1",
+      "dsc_sha256": "4240a180221fba14fc5c9bd4c3239e20260130dc62681ce63e9cbd3e4a917309",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libxvmc",
+      "version": "2:1.0.12-2",
+      "dsc_sha256": "83fdb36b1269d0d0d60b97de8aced47fa135b19b22e26ff40642f59d70b4e631",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libxxf86dga",
+      "version": "2:1.1.5-1",
+      "dsc_sha256": "ffaeb419bccf303edefda7efff3f7980ba3d8e04c7a50f5936cca0f6eca48ddb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "libyaml",
+      "version": "0.2.5-2",
+      "dsc_sha256": "c1c3dab54fe7b355753f46a8c783b74a0a6e1099fb3878f4963a175691351477",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lilv",
+      "version": "0.24.26-1",
+      "dsc_sha256": "71720a99fe5b2972b91aa2d24cd953b07afe3d45455f6dc7a4f6caba9b8a2f8b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "linux-base",
+      "version": "4.12.1",
+      "dsc_sha256": "4940b5cc720d791c6a8d23c7d060c4a80941707140913924c29974753baccc8b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "llvm-toolchain-19",
+      "version": "1:19.1.7-3",
+      "dsc_sha256": "1559a483908ca0c8d4124448a551da5f87ab644771352a5335b1b01d07fe732f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lsb",
+      "version": "11.6",
+      "dsc_sha256": "f8458b93872593fea88a6d7838ffe3b90764012492f6e2566c959549c5528180",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "lua5.4",
+      "version": "5.4.7-1",
+      "dsc_sha256": "40b41bc566ac7246d748a954573ca9b10afa015112541f8d957bd41d8a56f767",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "luit",
+      "version": "2.0.20240910-1",
+      "dsc_sha256": "9ce1ad4acb23906d6017641b55373ab40da03af011e7acc307e096f53904128f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "man-db",
+      "version": "2.13.1-1",
+      "dsc_sha256": "fef403307d02f4d71f6074c713a2a883d5e17acb6efba1654d2744756f46bcba",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "mpclib3",
+      "version": "1.3.1-1",
+      "dsc_sha256": "b2252a499fd0f8e92ce2cf7d8e68477ffc9dd06127803a91f0a1115822efec75",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "mpfr4",
+      "version": "4.2.2-1",
+      "dsc_sha256": "08ee7b45f8a9980570508770a9d48f70d4c1962fd7c98af4a78cbc3747002ecd",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "mpg123",
+      "version": "1.32.10-1+deb13u1",
+      "dsc_sha256": "1459a19e4c8cc7df81a6499a37eaf85041fb34af3267a5a73a4160766a71b75c",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "ntfs-3g",
+      "version": "1:2022.10.3-5+deb13u3",
+      "dsc_sha256": "d74be6b202256a74d24b5925b469299a34bdd53b05eedbbefada3525f2798727",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "opencore-amr",
+      "version": "0.1.6-1",
+      "dsc_sha256": "d5b7f7b6c811edffc76ec6197502a07b0f3b318b5e0542cd84e89f9306d104cc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "openfec",
+      "version": "1.4.2.11+dfsg-1",
+      "dsc_sha256": "871ce0379cf7d7076ccfba4ad0c4cf9e4bdf3f222b7c97303acdf3c6ab91c8a2",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "openjpeg2",
+      "version": "2.5.3-2.1~deb13u2",
+      "dsc_sha256": "7c4f7083a180f1c509c87b39dd017b857468819c7a37d188b9d269624547f58f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "opus",
+      "version": "1.5.2-2",
+      "dsc_sha256": "cffb4091c9fc81ac4320402c061845200c2c21a63470587fd10c0d08e4f59215",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "orc",
+      "version": "1:0.4.41-1",
+      "dsc_sha256": "f5beeb8f6f5e2f53ef47963631e44efa490a4faaa5b8a881968e3eab716edeef",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "packagekit",
+      "version": "1.3.1-1+deb13u1",
+      "dsc_sha256": "4e691ca49e30eae69a6439f20bef6a33f3f7acc427c2aaf7ac302d9131d3118d",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "pango1.0",
+      "version": "1.56.3-1",
+      "dsc_sha256": "173af22e6447fd24322d8ffbed4bbafd090b88ea463c416701b9aa37cae75266",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "parted",
+      "version": "3.6-5",
+      "dsc_sha256": "6900844bdc8f6a182a4842d1fb13e49b1934b14a2a5624fc61fc183f3e40d5ab",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "pci.ids",
+      "version": "0.0~2025.06.09-1",
+      "dsc_sha256": "a68e6258b196f8e6b24e31d2506a7a23778eb138fe854d39f8cd78abf6435226",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "pinentry",
+      "version": "1.3.1-2",
+      "dsc_sha256": "368802b3766c8bc619f1902b72dd2dddf3b745a92fed18a051560a211e4856a1",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "pipewire",
+      "version": "1.4.2-1",
+      "dsc_sha256": "602242d6287b6813c9c3f04307b438ad12cc257e5d7703afe22ace8b41b3645f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "plymouth",
+      "version": "24.004.60-5",
+      "dsc_sha256": "381d5538d6b1e634de0ccf80e40494a68fda92636375fb8ef6929f507408dcc6",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "poppler",
+      "version": "25.03.0-5+deb13u4",
+      "dsc_sha256": "b895e1e28568a486523f93dd5a8707ecb16767c5f134a6e23510b0597114c628",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "poppler-data",
+      "version": "0.4.12-1",
+      "dsc_sha256": "91c5aa0420409a5e5eb450a98e6bc3aa2318ee7e9066c218aca595bd9fc499fb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "pulseaudio",
+      "version": "17.0+dfsg1-2",
+      "dsc_sha256": "f3aa32ade32bf1b3bbd650ebb2ab368f1cef9300636af3b2130db3c8adb9eaca",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "roc-toolkit",
+      "version": "0.4.0+dfsg-5",
+      "dsc_sha256": "aca931e532dcf8b46ac7d50394dab7efc59fd888e10ecc9979728395baf6f577",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "rtkit",
+      "version": "0.13-5.1",
+      "dsc_sha256": "87212379f4a7d7122e2764dda366ce0388ce22aa988e73640b4ca99b7654f3bb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "rust-sequoia-sqv",
+      "version": "1.3.0-3",
+      "dsc_sha256": "98ad852ed30d42d3b0d6ce40d2f56a96fb443cc6fa2caeaa12516fe5bbe544af",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "scim",
+      "version": "1.4.18+git20211204-0.2",
+      "dsc_sha256": "0a78290f6715fc3708fb28d09d6d51f24f8fc5322660965177172a19eee25594",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "serd",
+      "version": "0.32.4-1",
+      "dsc_sha256": "698bc84a88a541655becb6cff460ec88fe980a0cdf7d8fec98a355e89dbe96b8",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "sgml-base",
+      "version": "1.31+nmu1",
+      "dsc_sha256": "b61e8ea900a6510925d5a049b76bb9218a3e54126a7d12d720cf8de388563f63",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "snowball",
+      "version": "2.2.0-4",
+      "dsc_sha256": "13631cdff92fee2a008da8d3fa7c8df6cfe6bf47214959383cc4d46e2a776a55",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "sord",
+      "version": "0.16.18-1",
+      "dsc_sha256": "5fe7bc97314f1886ce97b49d790336e57229e425df2bcc67d6e76881d27581b3",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "speex",
+      "version": "1.2.1-3",
+      "dsc_sha256": "b045514ce0dc1031b0b53a0a4321ab6e49212bdf6f37f32cbbec8e71eccac6d7",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "speexdsp",
+      "version": "1.2.1-3",
+      "dsc_sha256": "a9984758365f342ccda2d316849531c6885d376a2902a86add488986b5283ca4",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "sratom",
+      "version": "0.6.18-1",
+      "dsc_sha256": "b7a48b5dbd9a5d5ed75151c237e862e1d2c2b6d0fac166159cea1311807600ba",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "taglib",
+      "version": "2.0.2-2",
+      "dsc_sha256": "168c7a8a5cd3ae6ab767f29545bbc5094f1afcb6e44451059daf15fa47703b0b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "tiff",
+      "version": "4.7.0-3+deb13u3",
+      "dsc_sha256": "51cdbd32322b5d35ef35677ace1cb7cd6591325da4ecd470ec6ccefab47d6a29",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "twolame",
+      "version": "0.4.0-2",
+      "dsc_sha256": "b5e662bbb076be28d1de5004ba6325b2df340eb7812d5071ba9d7f5d64faf7cc",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "uchardet",
+      "version": "0.0.8-1",
+      "dsc_sha256": "ef8409892723317dd23e7e0a41f1bf17505041614514dfa1a070aa1262c8ab3b",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "usb.ids",
+      "version": "2025.07.26-1",
+      "dsc_sha256": "39c859269c61655df427a45f3ff2e063fa328b20ed84fdb1c8335d9db61c4857",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "usbutils",
+      "version": "1:018-2",
+      "dsc_sha256": "e3dbee958f2ad0eb1dd3577b355cdb4019aa74d20730f3038bb06dba79f41d4e",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "v4l-utils",
+      "version": "1.30.1-1",
+      "dsc_sha256": "a74845771eb5de24f7e5a4211e7b9b8c17109e515fe035f9a5d837db7521c499",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "volume-key",
+      "version": "0.3.12-9",
+      "dsc_sha256": "7043a3679238b9b0bce31cffb1b9c59a4ee4c823978a7e3cfe24c4bb65f6cf9f",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "vulkan-loader",
+      "version": "1.4.309.0-1",
+      "dsc_sha256": "0f0c958cf579c47b6c8da0332bb37d8dbc86320561e1ce1275238f004f0a1063",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "wavpack",
+      "version": "5.8.1-1",
+      "dsc_sha256": "45317acc47e92933c3bb806abf5edf5a7b78e66eb59fe4c9dbffb0261fe026db",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "webrtc-audio-processing",
+      "version": "1.3-3",
+      "dsc_sha256": "0d2b6a4078075052851a0913a28c1118999759b048004f61e6967e56d59f2dd8",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "wireplumber",
+      "version": "0.5.8-2",
+      "dsc_sha256": "ae558bcad62cd9eba43529436f1cb2aaccc4371f0158127fd5f8a310c007bdef",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xdg-desktop-portal",
+      "version": "1.20.3+ds-1",
+      "dsc_sha256": "2975cc9cae0046538f30d22e2cfa0b80cab5e4a589e351b05259f6b9e40f6cae",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xdg-desktop-portal-gtk",
+      "version": "1.15.3-1",
+      "dsc_sha256": "70f6ec9fdb86d45c7f33558b75e308f0e7e6037ce380f32febfd54255d0264d8",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xf86-input-wacom",
+      "version": "1.2.3-1",
+      "dsc_sha256": "b576833af1e356ffef0535b9b649b222bb11324bf08c35b7aad1259988cd2d15",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xfonts-100dpi",
+      "version": "1:1.0.5",
+      "dsc_sha256": "e1bf4657cb7685cd64719ebe16c2c1df3664c532aad1280aed65a8afc9d618bb",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xfonts-75dpi",
+      "version": "1:1.0.5",
+      "dsc_sha256": "14aeb34b7d62a2cd2f01ee59b8e648078ff9a243f33b7acd92fe709431139d60",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xfonts-scalable",
+      "version": "1:1.0.3-1.3",
+      "dsc_sha256": "e3595c5835a9a8f176800deb566738f17996b9a3e24dee604ab1c7b1c8f3ecae",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xml-core",
+      "version": "0.19",
+      "dsc_sha256": "4c036adf96bed37508eb3694ff08a2ffa1f5277c952c486a124328c42f1824ff",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xorg-docs",
+      "version": "1:1.7.3-1",
+      "dsc_sha256": "cd1361ddec6d7b21765f8674b5bd8895f82dde8d0ef91267aa892015c1c672ef",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-input-libinput",
+      "version": "1.5.0-1",
+      "dsc_sha256": "e808fbae17c94d760516205dcbe180c8a07f843695ab8a185d0dbed151131624",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-amdgpu",
+      "version": "23.0.0-1",
+      "dsc_sha256": "243d1f380591d778d4cb70f46c97b2aeac0b441da62dd9b826537cec9d6acca8",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-ati",
+      "version": "1:22.0.0-1",
+      "dsc_sha256": "da17e83f368149facbae1f70a11289b637641e8c1f2db44c16d29be0043f45af",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-fbdev",
+      "version": "1:0.5.0-2",
+      "dsc_sha256": "03e0c844b8fd05f4b91ab00883a02bb98a37488c8814b3d97c223f78416f7bf8",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-intel",
+      "version": "2:2.99.917+git20210115-1",
+      "dsc_sha256": "5b394a3726e7acee70793e5c938d5d11a6a80bdebb97b1c7e36bd4cfb8fd0503",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-nouveau",
+      "version": "1:1.0.18-1",
+      "dsc_sha256": "0a9a6c2173a1b070fbe77adffe46a6e1416ef8c9b67f19bb8218dbdf4b432676",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-qxl",
+      "version": "0.1.6-1.1",
+      "dsc_sha256": "a176db700fa9426cbf6a7eea2b2f1f0d816ed0f845e5ca2e19c0bcc01043a3fd",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-vesa",
+      "version": "1:2.6.0-2",
+      "dsc_sha256": "12a7140a23ab40a038c0cba8d7488a237a5726a69d5279b3baefa149dfeefd51",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "xserver-xorg-video-vmware",
+      "version": "1:13.4.0-1",
+      "dsc_sha256": "4bbb61f4bf1c892993459c1156355d14bb7e27d12442670bf368fe0988cfdf9c",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "z3",
+      "version": "4.13.3-1",
+      "dsc_sha256": "503d4e990e0d6e2012d4ef97e31ff6a7dcd8b0ead582e58be07c84dc6b6d0df3",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "zix",
+      "version": "0.6.2-1",
+      "dsc_sha256": "33db3e27fb5dff7798f71f6b42adc70d6732f1c650115dad64a958d6d4aaac21",
+      "source_lock": "profiles/desktop-full-desktop.lock.json",
+      "source_lock_sha256": "a232db989425dab9a1eaa76d34b41976e623f0c9da9519edcdbbc625c3a55c9d"
+    },
+    {
+      "source": "check",
+      "version": "0.15.2-3",
+      "dsc_sha256": "d777c58ca1a94495eb65b44fa18506a6594a1f5796e0afc1172cf092b3f9fa0a",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "cppunit",
+      "version": "1.15.1-4",
+      "dsc_sha256": "e5f639d7fee5463f19e0ab8dc18a2cf7575d83166921da008a9725f715621460",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "cpputest",
+      "version": "4.0-3",
+      "dsc_sha256": "8e6de506e970c7059cffa55c75933bb4547f0d3db4534732dd68d13d5d528103",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "diffstat",
+      "version": "1.67-1",
+      "dsc_sha256": "23b09ce2f61c8ad0d2275f8f77b391dff888577d7010ee8a56dd62594bc8227b",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "evolution-data-server",
+      "version": "3.56.2-0+deb13u1",
+      "dsc_sha256": "0431cf5131d988d59ea740d51eb2544f5b09b5edaee4bd468a92d91434dbb563",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "fltk1.3",
+      "version": "1.3.11-2",
+      "dsc_sha256": "4966373c8d7daf4c153966e6b41cf0da3b91d01b37498d560507d4a7a24be406",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "freeglut",
+      "version": "3.4.0-4",
+      "dsc_sha256": "d901dc6bb513de1e8beb4e4b50879b9fc7fa4df3e16ab21a048e83f0c137aee1",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "googletest",
+      "version": "1.16.0-1",
+      "dsc_sha256": "3e3998821e578548ba028f1196cb322e470e55e0fae28cdc303d2667c2c31e51",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "graphviz",
+      "version": "2.42.4-3",
+      "dsc_sha256": "ad2de2f55d9d73222aa4c47b9c3ec566a627cb25c533a268f5ffb8fcef00631f",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "heimdal",
+      "version": "7.8.git20221117.28daf24+dfsg-9+deb13u1",
+      "dsc_sha256": "6de3629bbf3da0d62556155d58c9ec19e5f4cbb58e1b584948d99a389c1e6ffa",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "i2c-tools",
+      "version": "4.4-2",
+      "dsc_sha256": "928176d39893f53c8d2295e48e661f26b37dd12c696b02d69218e44f9440e373",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "javatools",
+      "version": "0.80",
+      "dsc_sha256": "0b355c83a4eb1b2046e035c6981f7ee9577c6037cfded7a38c1d3cad95bb9924",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "lib2geom",
+      "version": "1.4-4",
+      "dsc_sha256": "ace5a2502e1577b18a57f3e24a840b8a7f910266bafa315fb8a20b3d410dcd33",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "libiberty",
+      "version": "20250315-1",
+      "dsc_sha256": "f09f1dc873f87ce4b98c06602633fa6a2add49fc4947c01628a42c221e196716",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "libwebm",
+      "version": "1.0.0.31-1",
+      "dsc_sha256": "93e061e6d8b423a1eee4661c62000a124606a11ae7b4d146e90c9ae0441a7fb0",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "llvm-toolchain-22",
+      "version": "1:22.1.8-1~deb13u4",
+      "dsc_sha256": "9880a016fccb641019cd61bd50987f1e7dcb1c387f7bd21dae09e33db89c0262",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "mako",
+      "version": "1.3.9-1",
+      "dsc_sha256": "ebafd29e4a6e06f1ff1712febfb3b16a3d82e81ab22365190213534a7961f54c",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "mpi-defaults",
+      "version": "1.18",
+      "dsc_sha256": "610dd26f2c2afb1cf810860bf296b1d98ab8eebd92992b2a32c74901e206e414",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "mpich",
+      "version": "4.3.0+really4.2.1-1",
+      "dsc_sha256": "4ee05e305abaf9d3c7109c4f5797067ce1dbd551832bd1cf96bc9e01a1f3feaf",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "mysql-defaults",
+      "version": "1.1.1",
+      "dsc_sha256": "4fd91907a56a2251e2e0dc0faa37c52299a2ae8d68e457cd250ac29d160090f1",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "nas",
+      "version": "1.9.4-9",
+      "dsc_sha256": "9938c357821efdb35fb569f2fc019bf9041f21313dd384f91f941268e499cae4",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "python3-stdlib-extensions",
+      "version": "3.13.5-1",
+      "dsc_sha256": "ab7fc5b7761e4c08fb3c7dbeecf767f41f3b5dce4ead7acda1c7194bc86f2775",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "qt6-base",
+      "version": "6.8.2+dfsg-9+deb13u2",
+      "dsc_sha256": "fd3d4e1ad5bb96dbdaf212f9edabf4dfc08b4f39b321e9325e9b5ab83826f1f8",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "qtbase-opensource-src",
+      "version": "5.15.15+dfsg-6+deb13u1",
+      "dsc_sha256": "9056413cc3ee9c5dc5d9accf2ccdfb9a28ca0ded825041de11593e855aa093e4",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "rustc",
+      "version": "1.85.1+dfsg1-1+deb13u1",
+      "dsc_sha256": "b1ad5619fd417f5a6f2ea9b80f911733bb8872e52e3b2f045fd0529417f45be2",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "rustc-web",
+      "version": "1.96.0+dfsg1-1~deb13u1",
+      "dsc_sha256": "556e9dfc61a7e9d8e5e92d7802ef5c1b92622d9e4f4862db4de33d96f3460569",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "sdl12-compat",
+      "version": "1.2.68-3",
+      "dsc_sha256": "50766074374da32af2b08eea9866ae4ab0c9b1093fbd3715a2119c69be0df7c3",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "subunit",
+      "version": "1.4.2-3",
+      "dsc_sha256": "376bdcccf2193f252b28d46c1b462f0562292c6cbce687c741d1139696fee1ba",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "vala",
+      "version": "0.56.18-2",
+      "dsc_sha256": "380f499a27a97616a439f4941f2d481c6b5fb743cc26fef27f4a1f7be0ea575b",
+      "source_lock": "profiles/desktop-full-prerequisites.lock.json",
+      "source_lock_sha256": "1ce3a81f59d15b63aacea9ace16a941c1fccb32076367bc39eebf308228eaeb1"
+    },
+    {
+      "source": "sudo",
+      "version": "1.9.16p2-3+deb13u2",
+      "dsc_sha256": "43ba6f6bad19d018e277d6a5a6cdc5245f16d58082f997fc29897081a632bfce",
+      "source_lock": "profiles/sudo-sources-20261119.lock.json",
+      "source_lock_sha256": "447eb78639a8cb40d7d1b59aaed4df48dc602b60da94fc3666cd6d0c244d5a62"
+    },
+    {
+      "source": "pciutils",
+      "version": "1:3.13.0-2",
+      "dsc_sha256": "65dd72cb76f3a49683340a5796e1e2af115aa7451fc16d12afa273e2fca8f5a9",
+      "source_lock": "profiles/pciutils-sources-20261119.lock.json",
+      "source_lock_sha256": "2e00124a8912d7bd3c756ddfc0f4f78235e96cb0260a01dff638445ff0aaebd5"
+    }
+  ]
+}

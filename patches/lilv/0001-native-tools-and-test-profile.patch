@@ -1,0 +1,12 @@
+--- a/debian/control
++++ b/debian/control
+@@ -22,7 +22,7 @@
+ Build-Depends-Indep:
+  doxygen,
+  graphviz,
+- python3-sphinx,
++ python3-sphinx:native,
+- sphinxygen
++ sphinxygen:native
+ Standards-Version: 4.7.0
+ Homepage: https://drobilla.net/software/lilv.html

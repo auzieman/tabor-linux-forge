@@ -1,0 +1,38 @@
+Description: Set RadeonSI-compatible defaults for the powerpcspe client
+ The A1222 desktop launcher can start without the session GALLIUM_THREAD
+ setting. Put the defaults in the normal game client entry point.
+Forwarded: not-needed
+
+--- a/debian/rules
++++ b/debian/rules
+@@ -77,12 +77,14 @@
+ 		-e 's!@IOQ3BINARY@!ioquake3!' \
+ 		-e 's!@IOQ3SELF@!openarena!' \
+ 		-e 's!@IOQ3ROLE@!client!' \
++		-e 's!@TABOR_CLIENT@!$(if $(filter powerpcspe,$(DEB_HOST_ARCH)),yes,no)!' \
+ 		-e 's!@FS_BASEPATH@!/usr/lib/openarena!' \
+ 		< debian/scripts/openarena.in > debian/scripts/openarena
+ 	sed \
+ 		-e 's!@IOQ3BINARY@!ioq3ded!' \
+ 		-e 's!@IOQ3SELF@!openarena-server!' \
+ 		-e 's!@IOQ3ROLE@!server!' \
++		-e 's!@TABOR_CLIENT@!no!' \
+ 		-e 's!@FS_BASEPATH@!/usr/lib/openarena-server!' \
+ 		< debian/scripts/openarena.in > debian/scripts/openarena-server
+ 	chmod +x debian/scripts/openarena
+--- a/debian/scripts/openarena.in
++++ b/debian/scripts/openarena.in
+@@ -17,6 +17,13 @@
+ CVARS="+set com_basegame baseoa"
+ CVARS="$CVARS +set fs_basepath $FS_BASEPATH"
+ CVARS="$CVARS +set com_homepath .openarena"
++
++# Use the verified RadeonSI settings for the powerpcspe client.
++# An explicit environment setting or command-line cvar still takes precedence.
++if [ '@TABOR_CLIENT@' = yes ]; then
++    export GALLIUM_THREAD="${GALLIUM_THREAD:-0}"
++    CVARS="$CVARS +set cl_renderer opengl1"
++fi
+ 
+ # OA uses a different protocol number to reflect incompatible game content.
+ # When it says "71", that's actually the legacy Quake III Arena 1.32c protocol,

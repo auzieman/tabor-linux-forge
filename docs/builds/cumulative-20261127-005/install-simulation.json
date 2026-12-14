@@ -1,0 +1,13 @@
+{
+ "ejamz": {
+  "installable": false,
+  "blockers": [
+   "ejamz : Depends: ffmpeg but it is not installable",
+   "Depends: gstreamer1.0-plugins-good but it is not installable",
+   "Depends: gstreamer1.0-plugins-bad but it is not installable",
+   "Depends: gstreamer1.0-plugins-ugly but it is not installable",
+   "Depends: gstreamer1.0-libav but it is not installable",
+   "Depends: gstreamer1.0-pulseaudio but it is not installable"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "status": "source-input-candidate-not-release-qualified",
+  "target": "powerpcspe",
+  "authoritative_project": "https://github.com/auzieman/amigaos-toolchain_patch",
+  "source_fix_commit": "ed7addb2340dde59486c3b4c19158b43f92ff8c9",
+  "source": {
+    "name": "efl",
+    "version": "1.28.1-1",
+    "dsc": "efl_1.28.1-1.dsc",
+    "files": [
+      {
+        "filename": "efl_1.28.1-1.dsc",
+        "url": "https://deb.debian.org/debian/pool/main/e/efl/efl_1.28.1-1.dsc",
+        "size": 6098,
+        "sha256": "0267b68b6e8869c904794a494d7dc9efddf0f0e98caac965b7f8b71a9ef1c34c"
+      },
+      {
+        "filename": "efl_1.28.1.orig.tar.xz",
+        "url": "https://deb.debian.org/debian/pool/main/e/efl/efl_1.28.1.orig.tar.xz",
+        "size": 168561296,
+        "sha256": "84cf6145f9cc82bfff690005be24392c8f3c52f8e00ff04d8eea371429c09424"
+      },
+      {
+        "filename": "efl_1.28.1-1.debian.tar.xz",
+        "url": "https://deb.debian.org/debian/pool/main/e/efl/efl_1.28.1-1.debian.tar.xz",
+        "size": 98080,
+        "sha256": "8e260d9ca0f5e7ac81d4862c00cc861cec3194d6166ed67cf3676950d4b40e37"
+      }
+    ]
+  },
+  "quilt_patch_series": {
+    "path": "patches/efl/series.json",
+    "sha256": "ef82c8f1bf2794bde1622ee812a996e08b43f5b625155ed80831e492268dbc72"
+  },
+  "debian_cross_patch": {
+    "path": "patches/efl/0002-debian-full-cross-tools.patch",
+    "sha256": "3a4798cbf621dc34dc18332a3b495b43f1d160f06ed57ec3844c34552cabe991",
+    "version": "1.28.1-1+spe7",
+    "changelog_entry": "Preserve Debian features and dependencies; allow matching native generators and Python for cross builds."
+  },
+  "cross_patch_provenance": "Local authoritative toolchain candidate; not yet commit-pinned",
+  "qualified_sdk_export": null,
+  "build_root_export": null,
+  "target_validation": "pending-debian-package-build-and-physical-xorg-test"
+}

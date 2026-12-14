@@ -1,0 +1,10 @@
+{
+  "package": "chromaprint",
+  "source_patch": {
+    "path": "patches/chromaprint/0001-stage1-without-fpcalc.patch",
+    "sha256": "ad852ad8ab405f6b3aad198474f110111ebc9e76d3c390ab0cdfdfe3571b2d66",
+    "version": "1.5.1-7",
+    "preserve_debian_version": true,
+    "changelog_entry": "Track stage1 cycle break; leave Multi-Arch foreign Docutils unqualified for host resolution."
+  }
+}

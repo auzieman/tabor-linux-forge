@@ -1,0 +1,43 @@
+{
+  "scope": "Observed active pass blocker review; current server receipts remain authoritative",
+  "run": "demo-preflight-complete-20261119-008",
+  "complete_sources": [
+    "a52dec",
+    "aribb24",
+    "aspell",
+    "double-conversion",
+    "hunspell"
+  ],
+  "running_workers": 8,
+  "queued_candidates": 33,
+  "blockers": {
+    "ejamz": {
+      "stage": "dependency-installation",
+      "cause": "EFL/GStreamer coinstallation and native edje/Python tool requirements",
+      "producer_chain": [
+        "graphene",
+        "gst-plugins-base1.0",
+        "efl"
+      ]
+    },
+    "vulkan-loader": {
+      "stage": "dependency-installation",
+      "cause": "Target python3.13-minimal postinst exits with QEMU illegal instruction; compile not reached"
+    },
+    "java-common": {
+      "stage": "packaging",
+      "cause": "powerpcspe default-Java mapping yields empty OpenJDK version and invalid Provides; actual JDK/Zero producer qualification required"
+    },
+    "libthai": {
+      "stage": "dependency-installation",
+      "cause": "libdatrie development/tool dependency coinstallation and native tool qualifiers need review"
+    }
+  },
+  "remaining_app_producers": {
+    "llvm-toolchain-19": "libz3-dev:powerpcspe",
+    "chromium": "libclang-rt-19-dev:powerpcspe",
+    "pluma": "libenchant-2-dev:powerpcspe"
+  },
+  "overnight": "overnight-mass-20261119-001 waiting for active pass; useful active workers preserved",
+  "target_installation": false
+}

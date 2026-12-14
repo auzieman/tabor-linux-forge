@@ -1,0 +1,3324 @@
+{
+  "scope": "Declared active full build dependencies including independent outputs and override dependencies for selected source queue; presence is NOT version/coinstallation readiness. Alternatives retained; Debian dose/APT remain authoritative.",
+  "sources": [
+    "debconf",
+    "adduser",
+    "debian-archive-keyring",
+    "media-types",
+    "tzdata",
+    "ca-certificates",
+    "xkeyboard-config",
+    "fonts-dejavu",
+    "xorgproto",
+    "xtrans",
+    "xcb-proto",
+    "publicsuffix",
+    "console-setup",
+    "adwaita-icon-theme",
+    "hicolor-icon-theme",
+    "xfonts-base",
+    "xfonts-encodings",
+    "alsa-topology-conf",
+    "alsa-ucm-conf",
+    "desktop-base",
+    "fonts-android",
+    "fonts-quicksand",
+    "fonts-urw-base35",
+    "iso-codes",
+    "linux-base",
+    "lsb",
+    "pci.ids",
+    "poppler-data",
+    "sgml-base",
+    "usb.ids",
+    "xfonts-100dpi",
+    "xfonts-75dpi",
+    "xfonts-scalable",
+    "xml-core",
+    "xorg-docs",
+    "javatools",
+    "mako",
+    "mate-submodules"
+  ],
+  "groups": [
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "dh-exec",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "dh-exec"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "dh-python",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "dh-python"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po-debconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po-debconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po4a",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po4a"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gettext",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gettext"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libintl-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libintl-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debconf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adduser",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adduser",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po4a",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po4a"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adduser",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gettext",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gettext"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debian-archive-keyring",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debian-archive-keyring",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "jetring",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "jetring"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "debian-archive-keyring",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gnupg",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gnupg2"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "media-types",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gawk",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gawk"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po-debconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po-debconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "3.9"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-debian",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python-debian"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-natsort",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "natsort"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "tzdata",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-polib",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "polib"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "ca-certificates",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "ca-certificates",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po-debconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po-debconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "ca-certificates",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "ca-certificates",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "openssl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "openssl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "ca-certificates",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-cryptography",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python-cryptography"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "meson",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "meson"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "quilt",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "quilt"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gawk",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gawk"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gettext-base",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gettext"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libxml-parser-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libxml-parser-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "x11-xkb-utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "x11-xkb-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libglib2.0-dev",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "glib2.0"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xsltproc",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libxslt"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xkeyboard-config",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "fontforge-nox",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "fontforge"
+          ]
+        },
+        {
+          "binary": "fontforge",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "fontforge"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libfont-ttf-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libfont-ttf-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "woff-tools",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "sfnt2woff-zopfli"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-dejavu",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "woff2",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "woff2"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "quilt",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "quilt"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.6+2"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xmlto",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xmlto"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xorg-sgml-doctools",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:1.8"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xorg-sgml-doctools"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "w3m",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "w3m"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorgproto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xsltproc",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libxslt"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "quilt",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "quilt"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "automake",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "automake-1.17"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.6+2"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xmlto",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "0.0.22"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xmlto"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xorg-sgml-doctools",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:1.8"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xorg-sgml-doctools"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xtrans",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "w3m",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "w3m"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xcb-proto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xcb-proto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "dh-python",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "dh-python"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xcb-proto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libxml2-utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libxml2"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xcb-proto",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "publicsuffix",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "publicsuffix",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "psl-make-dafsa",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libpsl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "publicsuffix",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-minimal",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "9.20160709"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po-debconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po-debconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libxml-parser-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libxml-parser-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "bdfresize",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "bdfresize"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "liblocale-gettext-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "liblocale-gettext-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "unifont",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "unifont"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "unifont-bin",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "unifont"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "otf2bdf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "otf2bdf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "fonts-dejavu-mono",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "fonts-dejavu"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xkb-data",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1.6"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xkeyboard-config"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "locales-all",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "glibc"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "console-setup",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "sharutils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "sharutils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gettext",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gettext"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libgtk-3-bin",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "3.24.13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "gtk+3.0"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "librsvg2-bin",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "librsvg"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "librsvg2-common",
+          "qualifier": "native",
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "librsvg"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "meson",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "0.64.0"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "meson"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkgconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "adwaita-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": "native",
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "hicolor-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "hicolor-icon-theme",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "meson",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "meson"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "10.8"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xfonts-utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xfonts-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xfonts-utils",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.6~"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xfonts-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "autoconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "autoconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "automake",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "automake-1.17"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-encodings",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.5+1"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "alsa-topology-conf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "alsa-topology-conf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "alsa-utils",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1.2.1"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "alsa-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "alsa-ucm-conf",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "desktop-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "desktop-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "inkscape",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "inkscape"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "desktop-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "librsvg2-bin",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "librsvg"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "desktop-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "optipng",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "optipng"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "desktop-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "fonts-quicksand",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "fonts-quicksand"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-android",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-quicksand",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "11"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-urw-base35",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "fonts-urw-base35",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "t1utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "t1utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "iso-codes",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "iso-codes",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "gettext",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "gettext"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "iso-codes",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "linux-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "linux-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "po4a",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "po4a"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "lsb",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "pci.ids",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "poppler-data",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "sgml-base",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "usb.ids",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-100dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-100dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-100dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xfonts-utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xfonts-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-75dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-75dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-75dpi",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xfonts-utils",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xfonts-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xfonts-utils",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.6~"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xfonts-utils"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "automake",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "automake-1.17"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "autoconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "autoconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1:7.5+1"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xfonts-scalable",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkg-config",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xml-core",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "12"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xml-core",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "pkgconf",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "pkgconf"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xorg-sgml-doctools",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xorg-sgml-doctools"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "docbook-xml",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "docbook-xml"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xutils-dev",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xutils-dev"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "xmlto",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "xmlto"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "fop",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "fop"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "xorg-docs",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "w3m",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "w3m"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "default-jdk",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "java-common"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libarchive-zip-perl",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1.30-6~"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "libarchive-zip-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libtest-minimumversion-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libtest-minimumversion-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libtest-perl-critic-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libtest-perl-critic-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "libtest-strict-perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "libtest-strict-perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-markdown",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python-markdown"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "javatools",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "perl",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "perl"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "dh-python",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "dh-python"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-all",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python3-defaults"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-changelog",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "python-changelog"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-setuptools",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "setuptools"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-sphinx",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "sphinx"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-sphinx-paramlinks",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "sphinx-paramlinks"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-sphinxcontrib.jquery",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "sphinxcontrib-jquery"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mako",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "python3-zzzeeksphinx",
+          "qualifier": null,
+          "version": null,
+          "inventory_present": true,
+          "producer_candidates": [
+            "zzzeeksphinx"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mate-submodules",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "debhelper-compat",
+          "qualifier": null,
+          "version": [
+            "=",
+            "13"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "debhelper"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    },
+    {
+      "consumer": "mate-submodules",
+      "host_architecture": "amd64",
+      "profiles": [
+        "nocheck"
+      ],
+      "alternatives": [
+        {
+          "binary": "tar",
+          "qualifier": null,
+          "version": [
+            ">=",
+            "1.28"
+          ],
+          "inventory_present": true,
+          "producer_candidates": [
+            "tar"
+          ]
+        }
+      ],
+      "missing_from_inventory": false
+    }
+  ],
+  "missing_producers_not_queued": {},
+  "alternative_or_unmapped_review": [],
+  "sources_without_current_request": [],
+  "input_sha256": {
+    "Sources": "207c0ed9eff04eb7574d9764e520793b088a6d86b3cc88b438dbb62d2123508a",
+    "NativePackages": "abd89e1b1ddcc4b0ecf56e22f20557fce3006da31e449d3dfe71ba1f5705b445",
+    "SpePackages": "e7d9bc251dad9e2acef9793b6f1d2a215d945583f2018dca283d24fb71558635",
+    "workstation-data-queue.json": "66641891fefedef840c0b363c4549ef43569f9110e7f0cee565187e2bbea703c",
+    "port-package-overrides-demo-native-tools-20261119.json": "b33e7c88ad18ae3958bba4589d96e0e4c55e80e6ea1e2b52f645f910f31e2ed1",
+    "build-requests.json": "0ca58a283d84ab76ba58970a2b91cc4f13d551826d71a8b99caea37dfcdd0574"
+  }
+}

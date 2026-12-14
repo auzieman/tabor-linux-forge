@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "status": "assembly-attempted-dependency-closure-incomplete",
+  "architecture": "powerpcspe",
+  "required_gcc_major": 14,
+  "distribution": "trixie",
+  "repository_suite": "tabor-trixie",
+  "repository_components": [
+    "main"
+  ],
+  "bootstrap_tool": "mmdebstrap",
+  "variant": "minbase",
+  "parent_deliverable": "profiles/debian-netinstall.json",
+  "delivery": {
+    "priority": "As soon as the installed base closure is available; do not wait for desktop builds",
+    "model": "installed base for full netinstall media, with persistent progressive apt installs",
+    "first_target": "QEMU e500v2 on the build server",
+    "second_target": "PNY USB with separate A1222 kernel, DTB and boot configuration",
+    "shared_inputs": [
+      "signed package repository",
+      "base package manifest",
+      "package provenance"
+    ],
+    "instance_specific": [
+      "machine-id",
+      "SSH host keys",
+      "network configuration",
+      "filesystem UUIDs"
+    ],
+    "guest_check": "scripts/check-installed-base.sh",
+    "later_package_layers": "profiles/workstation-targets.json"
+  },
+  "runtime_dependency_authority": "Debian apt Depends/Pre-Depends",
+  "installation_policy": "Normal Debian package installation, PAM/account setup, maintainer scripts, conffiles and triggers; port-specific patches stay in reviewed source packages",
+  "include": [
+    "apt",
+    "bash",
+    "coreutils",
+    "dpkg",
+    "base-passwd",
+    "passwd",
+    "login",
+    "debconf",
+    "perl-base",
+    "libpam-runtime",
+    "libpam-modules",
+    "libpam-modules-bin",
+    "systemd-sysv",
+    "udev",
+    "util-linux",
+    "mount",
+    "e2fsprogs",
+    "kmod",
+    "initramfs-tools",
+    "ifupdown",
+    "iproute2",
+    "dhcpcd-base",
+    "openssh-server",
+    "gpgv",
+    "ca-certificates",
+    "locales",
+    "less",
+    "nano"
+  ],
+  "required_acceptance": [
+    "qualified GCC14 SDK and target-runtime provenance",
+    "signed target archive resolves minbase and selected runtime closure",
+    "normal package configuration and triggers complete",
+    "PAM-backed console authentication and normal account/password management work",
+    "package upgrades preserve conffiles and execute maintainer scripts and triggers",
+    "dpkg --audit is empty and apt-get check succeeds",
+    "boot to working console login and bash",
+    "persistent filesystem mounts and device setup",
+    "DHCP or explicit network setup and key-authenticated SSH",
+    "apt installs and configures an additional signed package",
+    "normal initramfs generation completes for each selected platform kernel",
+    "clean shutdown and repeat boot preserve installation"
+  ],
+  "later_layers": [
+    "software X11",
+    "Enlightenment",
+    "desktop utilities"
+  ],
+  "not_required_for_base": [
+    "3D acceleration",
+    "AmigaOS partition resizing",
+    "all development packages"
+  ],
+  "standard_reference": "profiles/debian-standard-base.json"
+}

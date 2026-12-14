@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "architecture": "powerpcspe",
+  "required_gcc_major": 14,
+  "packaging": "Debian Trixie sources and normal Debian paths/lifecycle",
+  "status": "selected-targets-not-installed",
+  "base": "profiles/debian-base-image.json",
+  "dependency_authority": "Source Build-Depends/profiles through dose/sbuild; runtime Depends/Pre-Depends through apt/dpkg",
+  "layers": [
+    {
+      "name": "x11",
+      "after": "installed-base",
+      "binaries": [
+        "xserver-xorg-core",
+        "xserver-xorg-input-libinput",
+        "xserver-xorg-video-all",
+        "x11-xserver-utils",
+        "x11-xkb-utils",
+        "x11-utils",
+        "xinit",
+        "xfonts-base",
+        "mesa-utils",
+        "dbus-x11"
+      ],
+      "acceptance": [
+        "Install the entire selected binary list through apt without dependency errors",
+        "Start X with working keyboard/mouse and a terminal",
+        "Verify software GL renderer and a simple Mesa display test"
+      ],
+      "status": "build-queue-preparing-after-base-batch",
+      "graphics": "2D/software rendering; hardware acceleration is a separate gate",
+      "package_name_policy": "Resolve exact binary names against frozen Debian metadata; retain missing names as explicit mapping decisions"
+    },
+    {
+      "name": "enlightenment-workstation",
+      "after": "x11",
+      "binaries": [
+        "enlightenment",
+        "enlightenment-data",
+        "terminology",
+        "terminology-data",
+        "libevas-loaders",
+        "udisks2",
+        "acpid",
+        "bluez",
+        "pipewire-audio",
+        "wireplumber",
+        "libpam-fprintd",
+        "xdg-utils",
+        "xdg-desktop-portal-gtk",
+        "fonts-dejavu",
+        "fonts-noto-color-emoji",
+        "arandr",
+        "pcmanfm",
+        "mousepad",
+        "ristretto",
+        "evince",
+        "pavucontrol",
+        "network-manager"
+      ],
+      "acceptance": [
+        "Start and log out of an Enlightenment session normally",
+        "Open a usable shell in Terminology",
+        "Validate networking, desktop portals, removable storage and audio services",
+        "Launch file manager, editor, image viewer and PDF reader"
+      ],
+      "status": "build-queue-preparing-after-base-batch",
+      "graphics": "2D/software rendering; hardware acceleration is a separate gate",
+      "package_name_policy": "Resolve exact binary names against frozen Debian metadata; retain missing names as explicit mapping decisions",
+      "vmid132_reference": "docs/builds/vmid132-e-desktop-reference-20261115.json",
+      "efl_porting_reference": "/srv/data1/tabor-build/linux-live-001/work/efl-session-004/receipt.json (GCC8-era staged build; rebuild with qualified GCC14)"
+    },
+    {
+      "name": "editor-and-images",
+      "sources": [
+        "geany",
+        "gimp"
+      ],
+      "frozen_versions": {
+        "geany": "2.0-2",
+        "gimp": "3.0.4-3+deb13u11"
+      },
+      "status": "sources-pinned-and-cached-not-built",
+      "acceptance": [
+        "Geany opens, edits and saves a text file",
+        "GIMP opens, edits and exports a PNG"
+      ]
+    },
+    {
+      "name": "office",
+      "sources": [
+        "libreoffice"
+      ],
+      "frozen_versions": {
+        "libreoffice": "4:25.2.3-2+deb13u8"
+      },
+      "binaries": [
+        "libreoffice-writer",
+        "libreoffice-calc",
+        "libreoffice-impress"
+      ],
+      "status": "sources-pinned-and-cached-not-built",
+      "architecture_evidence": "Authenticated frozen source Architecture explicitly includes powerpcspe",
+      "profile_policy": "Review source-supported profiles and selected outputs; no invented target Java replacement",
+      "acceptance": [
+        "Writer opens and saves ODT",
+        "Calc edits and saves a spreadsheet",
+        "Impress opens a presentation"
+      ]
+    }
+  ],
+  "requested_ports": [
+    {
+      "name": "web-browser",
+      "alternatives": [
+        "chromium",
+        "midori",
+        "firefox-esr"
+      ],
+      "status": "architecture-and-toolchain-review-needed",
+      "frozen_evidence": "firefox-esr is present and requests rustc-web/cargo-web/LLVM; Midori source is absent from the inspected authenticated source indexes",
+      "rule": "Retain request; verify SPE target-code generation and browser runtime requirements before scheduling a full build",
+      "acceptance": [
+        "Launch in the desktop session",
+        "Load a local page and an HTTPS page",
+        "Run JavaScript and validate browser extensions"
+      ]
+    },
+    {
+      "name": "zed-editor",
+      "status": "source-and-architecture-review-needed",
+      "package_name_collision": "Frozen Debian source zed 3.2.3-1 is an OCaml text library, not the requested Zed editor",
+      "rule": "Do not enqueue the unrelated Debian zed source; identify the actual editor and its target requirements"
+    },
+    {
+      "name": "e-uae",
+      "status": "requested-source-and-packaging-intake-needed",
+      "features": [
+        "graphical configuration interface",
+        "SDL display and input",
+        "audio playback",
+        "controller input"
+      ],
+      "acceptance": [
+        "Launch GUI in Enlightenment",
+        "Select configuration and user-provided Amiga media",
+        "Boot a test session with working display, input and audio"
+      ],
+      "architecture_policy": "Qualify portable CPU emulation and any available optimized backend on powerpcspe; GUI must remain enabled"
+    },
+    {
+      "name": "amiga-shell-aliases",
+      "status": "requested-existing-auzix-alias-set-review-needed",
+      "rule": "Reuse applicable interactive command aliases with normal Debian paths; do not import AUZiX filesystem redirection or change noninteractive build shells"
+    }
+  ],
+  "build_scheduling": {
+    "order": [
+      "standard-base",
+      "x11",
+      "enlightenment-workstation"
+    ],
+    "failure_policy": "Retain failed/blocked sources and continue independent Debian-dependency-ready builds; retry with corrected inputs when reviewed",
+    "compiler": "Qualified GCC14 SPE6 for new target compilation",
+    "parallel_sources": 4,
+    "installation_policy": "Normal configured base before X11 installation, then Enlightenment; build attempts may finish with fallout without claiming installed acceptance"
+  }
+}

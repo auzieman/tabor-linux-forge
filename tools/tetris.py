@@ -93,6 +93,12 @@ def built_versions():
         # Indep-only receipts (Architecture: all data packages) don't make a source's libraries exist.
         if d.get('binary_output_mode') == 'indep-only' or d.get('host_architecture') == 'amd64':
             continue
+        # Stage outputs can satisfy explicit build dependencies, but never finish
+        # the normal source request or cancel its required full rebuild.
+        if any(d.get(key) for key in ('bootstrap', 'bootstrap_assembly', 'build_root_only', 'required_full_rebuild')):
+            continue
+        if {'stage1', 'stage2'} & set(d.get('build_profiles', '').split(',')):
+            continue
         if d.get('status') == 'debian-packages-built-not-target-installed' and d.get('package_set', {}).get('complete'):
             done.setdefault(d.get('package'), set()).add((d.get('source_version'), int(d.get('binary_nmu') or 0)))
     return done

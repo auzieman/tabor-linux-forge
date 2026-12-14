@@ -1,0 +1,300 @@
+{
+  "scope": "Selected frozen/published prepared source metadata; pending new source patches are not assumed applied",
+  "sources_reviewed": 628,
+  "findings": [
+    {
+      "package": "llvm-toolchain-19",
+      "source_version": "1:19.1.7-3+spe1",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "gobject-introspection",
+      "source_version": "1.84.0-1",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "python3-stdlib-extensions",
+      "source_version": "3.13.5-1",
+      "issues": [
+        {
+          "dependency": "python3.13-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3.13-dev:native",
+          "target_library": "libpython3.13-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "dbus-python",
+      "source_version": "1.4.0-1",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libpeas",
+      "source_version": "1.36.0-3",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lxml",
+      "source_version": "5.4.0-1",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "pygobject",
+      "source_version": "3.50.0-4",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "cython",
+      "source_version": "3.0.11+dfsg-2",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "glade",
+      "source_version": "3.40.0-6",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lirc",
+      "source_version": "0.10.2-0.10",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "zbar",
+      "source_version": "0.23.93-8",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "apparmor",
+      "source_version": "4.1.0-1",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libseccomp",
+      "source_version": "2.6.0-2",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "lvm2",
+      "source_version": "2.03.31-2",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libreoffice",
+      "source_version": "4:25.2.3-2+deb13u8",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "boost1.83",
+      "source_version": "1.83.0-4.2",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libpwquality",
+      "source_version": "1.4.5-5",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "gpgme1.0",
+      "source_version": "1.24.2-3",
+      "issues": [
+        {
+          "dependency": "python3-all-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-all-dev:native",
+          "target_library": "libpython3-all-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "libnvme",
+      "source_version": "1.13-2",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "volume-key",
+      "source_version": "0.3.12-9",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": "any",
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    },
+    {
+      "package": "graphviz",
+      "source_version": "2.42.4-3",
+      "issues": [
+        {
+          "dependency": "python3-dev",
+          "qualifier": null,
+          "reason": "Development wrapper pulls a target Python interpreter into native generator dependencies",
+          "native_tool": "python3-dev:native",
+          "target_library": "libpython3-dev",
+          "action": "Review source configuration, split native tools from target headers/libraries, and preserve version constraints"
+        }
+      ]
+    }
+  ]
+}

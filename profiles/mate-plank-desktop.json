@@ -1,0 +1,47 @@
+{
+  "scope": "MATE desktop and Plank for the A1222; Debian source packages and complete binary/development/data outputs",
+  "sources": {
+    "mate-common": "Native MATE build macros required by the selected desktop sources",
+    "mate-desktop": "MATE desktop library and desktop integration",
+    "mate-menus": "Menu library required by mate-panel",
+    "mate-session-manager": "MATE X11 session management",
+    "mate-settings-daemon": "Display, keyboard, font and desktop settings integration",
+    "mate-panel": "MATE desktop panel",
+    "marco": "Window manager; first hardware test uses compositing disabled",
+    "caja": "Desktop and file manager",
+    "plank": "User-requested bottom application launcher",
+    "libmatekbd": "Keyboard library required by mate-settings-daemon",
+    "libmatemixer": "Mixer library required by mate-settings-daemon",
+    "mate-polkit": "Desktop authentication agent",
+    "mate-submodules": "Debian mate-submodules-source build input for Caja, panel and session manager",
+    "libmateweather": "Weather library required by mate-panel",
+    "librda": "Remote desktop awareness library required by mate-panel and settings daemon"
+  },
+  "build_jobs": 4,
+  "concurrency": 2,
+  "max_intake": 0,
+  "max_rounds": 6,
+  "native_sources": ["mate-common", "mate-submodules", "yelp-tools"],
+  "reviewed_dependencies": {
+    "bamf": "Plank requires libbamf3-dev",
+    "gnome-menus": "Plank requires libgnome-menu-3-dev",
+    "gtk-layer-shell": "MATE panel requires libgtk-layer-shell-dev",
+    "libcanberra": "Marco and settings daemon require libcanberra-gtk3-dev",
+    "libdbusmenu": "Plank requires libdbusmenu-gtk3-dev",
+    "libgee-0.8": "Plank requires libgee-0.8-dev",
+    "libwnck3": "Plank and MATE panel require libwnck-3-dev",
+    "yelp-tools": "Native documentation tools required by Marco and MATE panel",
+    "zenity": "Marco requires the dialog helper"
+  },
+  "architecture": "powerpcspe",
+  "binary_outputs": "arch-any and arch-all, including development packages",
+  "initial_session": "Marco without compositing; Plank transparency requires hardware acceptance",
+  "native_build_on_board": "Not ready: gcc, g++, dpkg-buildpackage absent; /srv/build mounted read-only",
+  "guards": [
+    "Use authenticated frozen Sources and retained complete package receipts",
+    "User authorizes legacy-style regeneration by Debian rules inside sbuild; never invoke autoconf manually on the host",
+    "Do not omit ordinary features or dependencies to pass the build",
+    "Do not replace the current desktop session automatically",
+    "Only deliver receipt-verified complete packages with an installable dependency closure"
+  ]
+}

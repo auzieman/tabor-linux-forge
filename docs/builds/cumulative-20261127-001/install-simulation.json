@@ -1,0 +1,12 @@
+{
+ "mousepad": {
+  "installable": false,
+  "blockers": [
+   "mousepad : Depends: libxfce4ui-2-0 (>= 4.11.0) but it is not installable"
+  ]
+ },
+ "mpg123": {
+  "installable": true,
+  "new_packages": 6
+ }
+}

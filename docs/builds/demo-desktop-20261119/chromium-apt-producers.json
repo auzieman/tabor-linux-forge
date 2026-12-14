@@ -1,0 +1,251 @@
+{
+  "scope": "APT candidate producers; solver conflicts and source eligibility require validation; inclusion is not a claim a package is absent",
+  "source_version": "150.0.7871.181-1~deb13u1",
+  "candidates": [
+    {
+      "binary": "libglib2.0-dev",
+      "candidate_sources": [
+        "glib2.0"
+      ],
+      "sources_in_plan": [
+        "glib2.0"
+      ]
+    },
+    {
+      "binary": "libgtk-3-dev",
+      "candidate_sources": [
+        "gtk+3.0"
+      ],
+      "sources_in_plan": [
+        "gtk+3.0"
+      ]
+    },
+    {
+      "binary": "esbuild",
+      "candidate_sources": [
+        "golang-github-evanw-esbuild"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libc++-19-dev",
+      "candidate_sources": [
+        "llvm-toolchain-19"
+      ],
+      "sources_in_plan": [
+        "llvm-toolchain-19"
+      ]
+    },
+    {
+      "binary": "libclang-rt-19-dev",
+      "candidate_sources": [
+        "llvm-toolchain-19"
+      ],
+      "sources_in_plan": [
+        "llvm-toolchain-19"
+      ]
+    },
+    {
+      "binary": "libcups2-dev",
+      "candidate_sources": [
+        "cups"
+      ],
+      "sources_in_plan": [
+        "cups"
+      ]
+    },
+    {
+      "binary": "libcurl4-openssl-dev",
+      "candidate_sources": [
+        "curl"
+      ],
+      "sources_in_plan": [
+        "curl"
+      ]
+    },
+    {
+      "binary": "libdouble-conversion-dev",
+      "candidate_sources": [
+        "double-conversion"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libegl1-mesa-dev",
+      "candidate_sources": [
+        "mesa"
+      ],
+      "sources_in_plan": [
+        "mesa"
+      ]
+    },
+    {
+      "binary": "libgbm-dev",
+      "candidate_sources": [
+        "mesa"
+      ],
+      "sources_in_plan": [
+        "mesa"
+      ]
+    },
+    {
+      "binary": "libgl-dev",
+      "candidate_sources": [
+        "libglvnd"
+      ],
+      "sources_in_plan": [
+        "libglvnd"
+      ]
+    },
+    {
+      "binary": "libgles2-mesa-dev",
+      "candidate_sources": [
+        "mesa"
+      ],
+      "sources_in_plan": [
+        "mesa"
+      ]
+    },
+    {
+      "binary": "libglu1-mesa-dev",
+      "candidate_sources": [
+        "libglu"
+      ],
+      "sources_in_plan": [
+        "libglu"
+      ]
+    },
+    {
+      "binary": "libharfbuzz-dev",
+      "candidate_sources": [
+        "harfbuzz"
+      ],
+      "sources_in_plan": [
+        "harfbuzz"
+      ]
+    },
+    {
+      "binary": "libhunspell-dev",
+      "candidate_sources": [
+        "hunspell"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "liblcms2-dev",
+      "candidate_sources": [
+        "lcms2"
+      ],
+      "sources_in_plan": [
+        "lcms2"
+      ]
+    },
+    {
+      "binary": "libnss3-dev",
+      "candidate_sources": [
+        "nss"
+      ],
+      "sources_in_plan": [
+        "nss"
+      ]
+    },
+    {
+      "binary": "libopenh264-dev",
+      "candidate_sources": [
+        "openh264"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libopenjp2-7-dev",
+      "candidate_sources": [
+        "openjpeg2"
+      ],
+      "sources_in_plan": [
+        "openjpeg2"
+      ]
+    },
+    {
+      "binary": "libpipewire-0.3-dev",
+      "candidate_sources": [
+        "pipewire"
+      ],
+      "sources_in_plan": [
+        "pipewire"
+      ]
+    },
+    {
+      "binary": "libpthreadpool-dev",
+      "candidate_sources": [
+        "pthreadpool"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libpulse-dev",
+      "candidate_sources": [
+        "pulseaudio"
+      ],
+      "sources_in_plan": [
+        "pulseaudio"
+      ]
+    },
+    {
+      "binary": "libsecret-1-dev",
+      "candidate_sources": [
+        "libsecret"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libspeechd-dev",
+      "candidate_sources": [
+        "speech-dispatcher"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "libstd-rust-dev",
+      "candidate_sources": [
+        "rustc"
+      ],
+      "sources_in_plan": [
+        "rustc"
+      ]
+    },
+    {
+      "binary": "libva-dev",
+      "candidate_sources": [
+        "libva"
+      ],
+      "sources_in_plan": [
+        "libva"
+      ]
+    },
+    {
+      "binary": "libxnvctrl-dev",
+      "candidate_sources": [
+        "libxnvctrl"
+      ],
+      "sources_in_plan": []
+    },
+    {
+      "binary": "mesa-common-dev",
+      "candidate_sources": [
+        "mesa"
+      ],
+      "sources_in_plan": [
+        "mesa"
+      ]
+    },
+    {
+      "binary": "rustfmt",
+      "candidate_sources": [
+        "rustc"
+      ],
+      "sources_in_plan": [
+        "rustc"
+      ]
+    }
+  ]
+}
